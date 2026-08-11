@@ -1,7 +1,23 @@
 import type { NextConfig } from "next";
+import createMDX from "@next/mdx";
+import remarkGfm from "remark-gfm";
+import remarkMath from "remark-math";
+import rehypeKatex from "rehype-katex";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  pageExtensions: ["ts", "tsx", "js", "jsx", "md", "mdx"],
 };
 
-export default nextConfig;
+const withMDX = createMDX({
+  options: {
+    // remark-gfm — jadval, chiziq, ro'yxatlar
+    // remark-math — $...$ va $$...$$ ni matematika deb taniydi
+    remarkPlugins: [remarkGfm, remarkMath],
+
+    // output: "html" — MathML nusxasi chiqarilmaydi.
+    // Aks holda har formula ikki marta ko'rinadi.
+    rehypePlugins: [[rehypeKatex, { output: "html", strict: false }]],
+  },
+});
+
+export default withMDX(nextConfig);

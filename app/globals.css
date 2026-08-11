@@ -1,26 +1,179 @@
 @import "tailwindcss";
+@import "katex/dist/katex.min.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ============================================================
+   DIZAYN TOKENLARI — PROJECT.md, 14-bo'lim
+   ============================================================ */
+@theme {
+  --color-paper: #f7f8fa;
+  --color-ink: #16202e;
+  --color-ink60: #4e5866;
+  --color-ink40: #7c8593;
+  --color-rule: #c8d1dc;
+  --color-hair: #e6ebf1;
+  --color-grid: #d5dce5;
+
+  --color-force: #c0392b;      /* tashqi kuch */
+  --color-reaction: #1f6fb2;   /* bog'lanish reaksiyasi */
+  --color-result: #2e8b57;     /* natija, to'g'ri javob */
+
+  --font-sans: var(--font-plex-condensed), system-ui, sans-serif;
+  --font-serif: var(--font-source-serif), Georgia, serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* ============================================================
+   KATEX — Tailwind bilan ziddiyatni bartaraf etish
+
+   Tailwind barcha elementga border-box qo'yadi. KaTeX esa
+   aksentlar (vektor strelkasi), darajalar va indekslarni
+   content-box hisobiga joylashtiradi. Shuning uchun KaTeX
+   ichida uni qaytaramiz.
+   ============================================================ */
+.katex,
+.katex * {
+  box-sizing: content-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* MathML nusxasi next.config.ts da o'chirilgan.
+   Bu — zaxira chora, agar u baribir chiqsa. */
+.katex-mathml {
+  display: none !important;
+}
+
+/* ============================================================
+   ASOS
+   ============================================================ */
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-serif);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* ============================================================
+   DARS SAHIFASI TIPOGRAFIKASI
+   ============================================================ */
+.lesson {
+  max-width: 72ch;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+.lesson h1 {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 34px;
+  line-height: 1.12;
+  letter-spacing: -0.012em;
+  margin: 0 0 24px;
+}
+
+.lesson h2 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 23px;
+  margin: 42px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--color-hair);
+}
+
+.lesson h3 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 18px;
+  margin: 26px 0 7px;
+}
+
+.lesson p {
+  margin: 0 0 15px;
+}
+
+.lesson ul,
+.lesson ol {
+  margin: 0 0 15px;
+  padding-left: 24px;
+}
+
+.lesson ul { list-style: disc; }
+.lesson ol { list-style: decimal; }
+.lesson li { margin-bottom: 8px; }
+.lesson li::marker { color: var(--color-ink40); }
+
+.lesson strong { font-weight: 600; }
+.lesson hr { border: 0; border-top: 1px solid var(--color-rule); margin: 32px 0; }
+
+.lesson code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+/* Displey formula — oq kartochkada */
+.lesson .katex-display {
+  background: #fff;
+  border: 1px solid var(--color-rule);
+  padding: 24px 18px;
+  margin: 0 0 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* Jadval */
+.lesson table {
+  border-collapse: collapse;
+  width: 100%;
+  background: #fff;
+  border: 1px solid var(--color-rule);
+  font-size: 15.5px;
+  margin: 0 0 18px;
+}
+
+.lesson th {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-ink40);
+  font-weight: 600;
+  text-align: left;
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.lesson td {
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--color-hair);
+  vertical-align: top;
+}
+
+.lesson tr:last-child td { border-bottom: 0; }
+
+/* ============================================================
+   SIFAT MINIMUMI
+   ============================================================ */
+:focus-visible {
+  outline: 2px solid var(--color-reaction);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  .lesson { padding: 32px 16px 64px; }
+  .lesson h1 { font-size: 27px; }
+  .lesson h2 { font-size: 20px; }
+  .lesson .katex-display { padding: 18px 12px; }
 }
