@@ -1,0 +1,27 @@
+{
+  "site": {
+    "name": "Engineering Academy",
+    "tagline": "Fundamentals of mechanics",
+    "lede": "Theory, interactive simulations and graded exercises in a single lesson. For materials, mechanical, civil, robotics and aerospace engineering.",
+    "description": "Interactive learning platform for the fundamental disciplines of mechanics"
+  },
+  "nav": {
+    "home": "Home",
+    "language": "Language",
+    "backToSubject": "Back to subject",
+    "prevTopic": "Previous topic",
+    "nextTopic": "Next topic",
+    "sections": "In this topic"
+  },
+  "subject": {
+    "topicCount": "{count} topics",
+    "readyCount": "{count} ready",
+    "inProgress": "in preparation",
+    "soon": "in preparation"
+  },
+  "lesson": {
+    "topic": "topic",
+    "notTranslated": "This topic is currently available in Uzbek only. A translation is in preparation.",
+    "readInUzbek": "Read in Uzbek"
+  }
+}

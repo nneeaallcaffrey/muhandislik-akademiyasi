@@ -1,0 +1,27 @@
+{
+  "site": {
+    "name": "Muhandislik Akademiyasi",
+    "tagline": "Mexanikaning fundamental fanlari",
+    "lede": "Nazariya, interaktiv simulyatsiya va tekshiriluvchi mashqlar bir darsda. Materialshunoslik, mashinasozlik, qurilish, robototexnika va aerokosmik yo'nalishlar uchun.",
+    "description": "Mexanikaning fundamental fanlari bo'yicha interaktiv o'quv platformasi"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "language": "Til",
+    "backToSubject": "Fanga qaytish",
+    "prevTopic": "Oldingi mavzu",
+    "nextTopic": "Keyingi mavzu",
+    "sections": "Mavzu bo'limlari"
+  },
+  "subject": {
+    "topicCount": "{count} mavzu",
+    "readyCount": "{count} tayyor",
+    "inProgress": "tayyorlanmoqda",
+    "soon": "tayyorlanmoqda"
+  },
+  "lesson": {
+    "topic": "mavzu",
+    "notTranslated": "Ushbu mavzu hozircha faqat o'zbek tilida mavjud. Tarjima tayyorlanmoqda.",
+    "readInUzbek": "O'zbek tilida o'qish"
+  }
+}

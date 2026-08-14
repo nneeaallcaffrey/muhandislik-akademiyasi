@@ -26,17 +26,11 @@
    KATEX — Tailwind bilan ziddiyatni bartaraf etish
    ============================================================ */
 .katex,
-.katex * {
-  box-sizing: content-box;
-}
+.katex * { box-sizing: content-box; }
 
-.katex-mathml {
-  display: none !important;
-}
+.katex-mathml { display: none !important; }
 
-.katex .msupsub {
-  font-size: 0.85em;
-}
+.katex .msupsub { font-size: 0.85em; }
 
 /* ============================================================
    ASOS
@@ -58,16 +52,48 @@ a { color: inherit; text-decoration: none; }
   font-size: 11.5px;
   letter-spacing: 0.2em;
   color: var(--color-ink40);
-  margin: 0 0 10px;
+  margin: 0;
 }
 
 /* ============================================================
-   UMUMIY SAHIFA (bosh sahifa, fan sahifasi)
+   TIL ALMASHTIRGICH
+   ============================================================ */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.locale-switch {
+  display: flex;
+  border: 1px solid var(--color-rule);
+  background: #fff;
+}
+
+.locale-item {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.1em;
+  padding: 6px 11px;
+  color: var(--color-ink40);
+  border-right: 1px solid var(--color-hair);
+}
+.locale-item:last-child { border-right: 0; }
+.locale-item:hover { color: var(--color-ink); }
+.locale-item.is-active {
+  background: var(--color-ink);
+  color: #fff;
+}
+
+/* ============================================================
+   UMUMIY SAHIFA
    ============================================================ */
 .shell {
   max-width: 940px;
   margin: 0 auto;
-  padding: 56px 24px 96px;
+  padding: 40px 24px 96px;
 }
 
 .crumbs {
@@ -76,7 +102,6 @@ a { color: inherit; text-decoration: none; }
   font-family: var(--font-mono);
   font-size: 12px;
   color: var(--color-ink40);
-  margin-bottom: 28px;
 }
 .crumbs a:hover { color: var(--color-ink); }
 
@@ -88,7 +113,7 @@ a { color: inherit; text-decoration: none; }
   font-size: 40px;
   line-height: 1.1;
   letter-spacing: -0.015em;
-  margin: 0 0 14px;
+  margin: 8px 0 14px;
   max-width: 22ch;
 }
 
@@ -176,7 +201,6 @@ a { color: inherit; text-decoration: none; }
 }
 
 .topic-title { font-size: 17.5px; }
-
 .topic-arrow { color: var(--color-ink40); }
 .topic-row > a:hover .topic-arrow { color: var(--color-ink); }
 
@@ -194,7 +218,6 @@ a { color: inherit; text-decoration: none; }
 .lesson-shell {
   display: grid;
   grid-template-columns: 270px minmax(0, 1fr) 220px;
-  gap: 0;
   max-width: 1400px;
   margin: 0 auto;
   align-items: start;
@@ -283,10 +306,20 @@ a { color: inherit; text-decoration: none; }
 /* ---- markaz ---- */
 .lesson-main { min-width: 0; }
 
+.lesson-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 72ch;
+  margin: 0 auto;
+  padding: 32px 32px 0;
+}
+
 .lesson {
   max-width: 72ch;
   margin: 0 auto;
-  padding: 48px 32px 40px;
+  padding: 24px 32px 40px;
 }
 
 .lesson h1 {
@@ -332,6 +365,13 @@ a { color: inherit; text-decoration: none; }
   margin: 32px 0;
 }
 
+.lesson blockquote {
+  border-left: 3px solid var(--color-rule);
+  padding-left: 16px;
+  color: var(--color-ink60);
+  margin: 0 0 15px;
+}
+
 .lesson code {
   font-family: var(--font-mono);
   font-size: 0.9em;
@@ -373,6 +413,21 @@ a { color: inherit; text-decoration: none; }
   vertical-align: top;
 }
 .lesson tr:last-child td { border-bottom: 0; }
+
+/* ---- tarjima yo'q xabari ---- */
+.notice {
+  background: #fff;
+  border: 1px solid var(--color-rule);
+  border-left: 3px solid var(--color-reaction);
+  padding: 20px 22px;
+}
+.notice p { margin: 0 0 12px; color: var(--color-ink60); }
+.notice-link {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: var(--color-reaction);
+}
+.notice-link:hover { text-decoration: underline; }
 
 /* ---- oldingi / keyingi ---- */
 .lesson-nav {
@@ -445,9 +500,10 @@ a { color: inherit; text-decoration: none; }
     padding: 24px 16px;
   }
   .subject-grid { grid-template-columns: 1fr; }
-  .shell { padding: 36px 16px 72px; }
+  .shell { padding: 28px 16px 72px; }
   .masthead h1 { font-size: 30px; }
-  .lesson { padding: 32px 16px 32px; }
+  .lesson-top { padding: 24px 16px 0; }
+  .lesson { padding: 20px 16px 32px; }
   .lesson h1 { font-size: 27px; }
   .lesson h2 { font-size: 20px; }
   .lesson .katex-display { padding: 18px 12px; }
@@ -459,4 +515,5 @@ a { color: inherit; text-decoration: none; }
   .topic-row > a,
   .topic-row.is-soon { grid-template-columns: 36px 1fr; }
   .topic-arrow, .topic-flag { display: none; }
+  .top-bar { flex-wrap: wrap; }
 }

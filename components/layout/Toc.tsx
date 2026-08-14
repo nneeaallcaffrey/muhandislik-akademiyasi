@@ -1,10 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useTranslations } from "next-intl";
 
 type Head = { id: string; text: string; level: number };
 
 export default function Toc() {
+  const t = useTranslations("nav");
   const [items, setItems] = useState<Head[]>([]);
   const [active, setActive] = useState<string>("");
 
@@ -39,8 +41,8 @@ export default function Toc() {
   if (items.length === 0) return null;
 
   return (
-    <nav className="toc" aria-label="Dars bo'limlari">
-      <p className="toc-head">Mavzu bo'limlari</p>
+    <nav className="toc" aria-label={t("sections")}>
+      <p className="toc-head">{t("sections")}</p>
       <ul>
         {items.map((it) => (
           <li
