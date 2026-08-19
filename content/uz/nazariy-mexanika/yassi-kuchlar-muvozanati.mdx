@@ -1,0 +1,334 @@
+# Tekislikda joylashgan kuchlar sistemasining muvozanat shartlari
+
+Oldingi mavzuda ixtiyoriy kuchlar sistemasi bosh vektor va bosh momentga
+keltirilishini ko'rdik. Endi asosiy savolga javob beramiz: jism qachon
+muvozanatda bo'ladi va bu shartni qanday tenglamalar bilan yozish mumkin?
+
+## Muvozanat sharti
+
+<Teorema nomi="Yassi kuchlar sistemasining muvozanat sharti" raqam="6.1">
+
+Yassi kuchlar sistemasi ta'sirida jism muvozanatda bo'lishi uchun zarur
+va yetarli shart — bosh vektor va ixtiyoriy nuqtaga nisbatan bosh
+momentning bir vaqtda nolga teng bo'lishi:
+
+$$
+\overrightarrow{R} = 0, \qquad M_O = 0
+$$
+
+</Teorema>
+
+<Isbot>
+
+**Zarurligi.** Jism muvozanatda bo'lsin. 5.2-teoremaga ko'ra sistema
+bosh vektor va bosh momentga ekvivalent. Agar $\overrightarrow{R} \neq 0$
+bo'lsa, jism ilgarilanma harakatga keladi; agar $M_O \neq 0$ bo'lsa,
+buriladi. Ikkala holda ham muvozanat buziladi.
+
+**Yetarliligi.** Aksincha, ikkala kattalik ham nolga teng bo'lsa,
+keltirishning 1-xususiy holati yuz beradi: sistema muvozanatlashgan
+sistemaga ekvivalent, ya'ni jismga hech qanday ta'sir qolmaydi.
+
+</Isbot>
+
+## Muvozanat tenglamalarining shakllari
+
+Vektor shartlarni skalyar tenglamalarga o'tkazish uch xil usulda mumkin.
+Barchasi teng kuchli, lekin turli masalalarda turlichasi qulay bo'ladi.
+
+### Birinchi shakl — asosiy
+
+$$
+\sum F_x = 0, \qquad \sum F_y = 0, \qquad \sum M_A = 0
+$$
+
+Ikkita proyeksiya tenglamasi va bitta moment tenglamasi. Eng ko'p
+qo'llaniladigan shakl.
+
+### Ikkinchi shakl — ikki momentli
+
+$$
+\sum F_x = 0, \qquad \sum M_A = 0, \qquad \sum M_B = 0
+$$
+
+<Eslatma>
+**Shart:** $AB$ to'g'ri chizig'i $x$ o'qiga perpendikulyar bo'lmasligi
+kerak. Aks holda tenglamalar bir-biriga bog'liq bo'lib qoladi va sistema
+yechilmaydi.
+</Eslatma>
+
+### Uchinchi shakl — uch momentli
+
+$$
+\sum M_A = 0, \qquad \sum M_B = 0, \qquad \sum M_C = 0
+$$
+
+<Eslatma>
+**Shart:** $A$, $B$, $C$ nuqtalar bitta to'g'ri chiziqda yotmasligi
+kerak.
+</Eslatma>
+
+Uchala shaklda ham tenglamalar soni **uchta** — bu tasodif emas. Yassi
+jismning uchta erkinlik darajasi bor: ikkita yo'nalishda siljish va
+burilish. Har bir erkinlik darajasiga bittadan tenglama to'g'ri keladi.
+
+<Natija nomi="Statik aniqlanish sharti">
+
+Yassi masalada uchtagacha noma'lumni aniqlash mumkin. Noma'lumlar soni
+uchtadan ortiq bo'lsa, masala **statik aniqlanmas** bo'ladi va uni
+yechish uchun deformatsiyalarga oid qo'shimcha tenglamalar talab
+etiladi.
+
+</Natija>
+
+## Yoyilgan yuk
+
+Amalda kuch ko'pincha bir nuqtaga emas, uzunlik bo'ylab taqsimlangan
+holda tushadi: balkaning o'z og'irligi, plita bosimi, qor qatlami.
+
+<Tarif nomi="Yoyilgan yuk intensivligi" raqam="6.1">
+
+Uzunlik birligiga to'g'ri keladigan yuk **yoyilgan yuk intensivligi**
+deb ataladi va $q$ bilan belgilanadi. O'lchov birligi — N/m.
+
+</Tarif>
+
+Muvozanat tenglamalarini tuzishda yoyilgan yuk o'zining **natijaviy
+kuchi** bilan almashtiriladi. Tekis taqsimlangan yuk uchun:
+
+$$
+Q = q \cdot l
+$$
+
+Natijaviy kuch yoyilma uchastkasining o'rtasiga qo'yiladi. Uchburchak
+shaklidagi yoyilma uchun esa:
+
+$$
+Q = \frac{1}{2} q_{\max} \cdot l
+$$
+
+va u uchburchakning og'irlik markaziga, ya'ni asosdan $l/3$ masofaga
+qo'yiladi.
+
+## Balka reaksiyalari
+
+Quyidagi chizmada yukni balka bo'ylab surib, tayanch reaksiyalari qanday
+qayta taqsimlanishini kuzatish mumkin.
+
+<BeamReactions />
+
+## Masala yechish tartibi
+
+1. Erkin jism diagrammasi tuziladi: bog'lanishlar olib tashlanib,
+   o'rniga reaksiyalar qo'yiladi.
+2. Yoyilgan yuklar natijaviy kuchlari bilan almashtiriladi.
+3. Koordinata o'qlari va ishora konvensiyasi tanlanadi.
+4. Moment markazi shunday tanlanadiki, unda **ko'proq noma'lum kuch
+   kesishsin** — ularning momenti nolga aylanadi va tenglama soddalashadi.
+5. Tenglamalar yechiladi va natija tekshiriladi.
+
+<Eslatma>
+Tekshirish uchun ishlatilmagan to'rtinchi tenglamani tuzish qulay:
+masalan boshqa nuqtaga nisbatan moment. Agar u ham nolga teng chiqsa,
+yechim to'g'ri.
+</Eslatma>
+
+## Namunaviy masala
+
+Uzunligi $l$ bo'lgan balkaning $A$ uchi sharnirli-qo'zg'almas, $B$ uchi
+rolikli tayanchda. Chap uchdan $a$ masofada vertikal $F$ kuch qo'yilgan.
+Tayanch reaksiyalarini toping.
+
+**Erkin jism diagrammasi.** Uchta noma'lum: $R_{Ax}$, $R_{Ay}$, $R_B$.
+Tenglamalar ham uchta — masala statik aniqlanadigan.
+
+**Gorizontal proyeksiyalar.** Gorizontal aktiv kuch yo'q:
+
+$$
+\sum F_x = R_{Ax} = 0
+$$
+
+**$A$ nuqtaga nisbatan moment.** Bu nuqtada ikkita noma'lum kesishadi,
+demak ularning momenti nolga teng:
+
+$$
+\sum M_A = R_B \cdot l - F \cdot a = 0
+$$
+
+$$
+R_B = \frac{F a}{l}
+$$
+
+**Vertikal proyeksiyalar.**
+
+$$
+\sum F_y = R_{Ay} + R_B - F = 0
+$$
+
+$$
+R_{Ay} = F - \frac{F a}{l} = F\left(1 - \frac{a}{l}\right) = \frac{F b}{l}
+$$
+
+bu yerda $b = l - a$ — yukdan o'ng tayanchgacha bo'lgan masofa.
+
+**Tekshirish.** $B$ nuqtaga nisbatan moment:
+
+$$
+\sum M_B = -R_{Ay} \cdot l + F \cdot b
+= -\frac{Fb}{l} \cdot l + F b = 0
+$$
+
+Yechim to'g'ri.
+
+### Natijalarning tahlili
+
+Olingan ifodalar oddiy va simmetrik:
+
+$$
+R_A = \frac{F b}{l}, \qquad R_B = \frac{F a}{l}
+$$
+
+Har bir reaksiya **qarama-qarshi** masofaga proportsional. Bu richag
+qoidasining o'zi: yuk qaysi tayanchga yaqin bo'lsa, o'sha tayanch
+ko'proq yuk oladi. Yuk o'rtada bo'lganda ($a = b = l/2$) reaksiyalar
+tenglashadi va har biri $F/2$ ga aylanadi.
+
+Yig'indi esa har doim o'zgarmaydi: $R_A + R_B = F$.
+
+## Amaliy tatbiqlar
+
+**Ko'prik oraliqlari.** Yuk avtomobili ko'prik bo'ylab harakatlanganda
+tayanchlardagi reaksiya doimiy o'zgaradi. Loyihalashda eng noqulay holat
+— reaksiya maksimal bo'lgan vaziyat qidiriladi.
+
+**Kran ustuvorligi.** Yuk strela bo'ylab uzoqlashganda orqa tayanchdagi
+reaksiya kamayadi. U nolga yaqinlashganda kran ag'darilish arafasida
+bo'ladi — shu sababdan yuk ko'tarish diagrammasi cheklovlar bilan
+beriladi.
+
+**Tokchali javon.** Kitoblar bir chekkaga to'planganda javonning bir
+tomonidagi mahkamlagichga yuk keskin ortadi. Bu ham richag qoidasining
+maishiy ko'rinishi.
+
+<Eslatma>
+Keltirilgan modellar o'quv xarakteriga ega. Real konstruksiyalarni
+hisoblashda foydalanilmasin; bunday hisoblar sertifikatlangan muhandis
+tomonidan, amaldagi normativ hujjatlarga muvofiq bajarilishi shart.
+</Eslatma>
+
+## Mustahkamlash mashqlari
+
+<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+
+<Exercise type="numeric" answer={40} tolerance={0.5} unit="N" label="1-mashq · balka reaksiyasi">
+
+<Question>
+Uzunligi $l = 4$ m bo'lgan balkaning chap uchidan $a = 1$ m masofada
+$F = 160$ N vertikal yuk qo'yilgan. O'ng tayanchdagi reaksiyani
+aniqlang.
+</Question>
+
+<Hint>
+Chap tayanchga nisbatan moment tenglamasini tuzing — unda o'ng
+tayanchdagi reaksiya yagona noma'lum bo'lib qoladi.
+</Hint>
+
+<Solution>
+Chap tayanch $A$ ga nisbatan moment tenglamasi:
+
+$$
+\sum M_A = R_B \cdot l - F \cdot a = 0
+$$
+
+$$
+R_B = \frac{F a}{l} = \frac{160 \cdot 1}{4} = 40{,}0 \ \text{N}
+$$
+
+Yuk chap tayanchga yaqin bo'lgani uchun o'ng tayanch kam yuk oldi.
+Chap tayanchdagi reaksiya esa $R_A = 160 - 40 = 120$ N bo'ladi.
+</Solution>
+
+</Exercise>
+
+<Exercise type="numeric" answer={120} tolerance={1} unit="N" label="2-mashq · yoyilgan yuk">
+
+<Question>
+Uzunligi $l = 6$ m bo'lgan balkaga butun uzunligi bo'ylab tekis
+taqsimlangan $q = 40$ N/m yuk tushmoqda. Har bir tayanchdagi reaksiyani
+aniqlang.
+</Question>
+
+<Hint>
+Avval yoyilgan yukning natijaviy kuchini toping. Yuk simmetrik
+taqsimlangani uchun reaksiyalar teng bo'ladi.
+</Hint>
+
+<Solution>
+Yoyilgan yukning natijaviy kuchi:
+
+$$
+Q = q \cdot l = 40 \cdot 6 = 240 \ \text{N}
+$$
+
+U yoyilma o'rtasiga, ya'ni balka markaziga qo'yiladi. Yuk simmetrik
+bo'lgani uchun reaksiyalar teng:
+
+$$
+R_A = R_B = \frac{Q}{2} = \frac{240}{2} = 120{,}0 \ \text{N}
+$$
+
+Tekshirish: $R_A + R_B = 240$ N — natijaviy kuchga teng.
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="3-mashq · moment markazini tanlash">
+
+<Question>
+Balkada uchta noma'lum reaksiya bor. Moment tenglamasini tuzishda
+markazni qayerga tanlash eng qulay?
+</Question>
+
+<Choice why="Ixtiyoriy nuqta ham to'g'ri natija beradi, lekin tenglamada uchala noma'lum ham qatnashadi va yechish murakkablashadi.">
+Balkaning o'rtasiga
+</Choice>
+
+<Choice correct>
+Ikkita noma'lum kesishadigan nuqtaga
+</Choice>
+
+<Choice why="Yuk qo'yilgan nuqta moment markazining tanlanishiga hech qanday afzallik bermaydi — noma'lumlar baribir tenglamada qoladi.">
+Yuk qo'yilgan nuqtaga
+</Choice>
+
+<Solution>
+Kuchning ta'sir chizig'i moment markazidan o'tsa, uning momenti nolga
+teng bo'ladi:
+
+$$
+d = 0 \quad \Rightarrow \quad M_O = 0
+$$
+
+Ikkita noma'lum kesishadigan nuqtani tanlasak, ikkalasining ham momenti
+yo'qoladi va tenglamada bitta noma'lum qoladi. U darhol topiladi.
+
+Bu usul hisobni sezilarli soddalashtiradi va xato ehtimolini kamaytiradi.
+Sharnirli-qo'zg'almas tayanch ikkita noma'lum beradi — shuning uchun
+moment markazi odatda aynan shu tayanchga tanlanadi.
+</Solution>
+
+</Exercise>
+
+</Reveal>
+
+## Atamalar
+
+| O'zbekcha | Ruscha | Inglizcha |
+|---|---|---|
+| Muvozanat tenglamalari | Уравнения равновесия | Equilibrium equations |
+| Erkinlik darajasi | Степень свободы | Degree of freedom |
+| Yoyilgan yuk | Распределённая нагрузка | Distributed load |
+| Yuk intensivligi | Интенсивность нагрузки | Load intensity |
+| To'plangan yuk | Сосредоточенная нагрузка | Concentrated load |
+| Tayanch reaksiyasi | Опорная реакция | Support reaction |
+| Statik aniqlanadigan | Статически определимая | Statically determinate |

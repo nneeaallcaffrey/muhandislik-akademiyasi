@@ -1,0 +1,327 @@
+# Tekis shakl nuqtalarining tezlanishi. Tezlanishlarning oniy markazi
+
+Tezliklar oniy markaz orqali oson topildi. Tezlanishlar bilan holat
+murakkabroq: oniy markazning tezlanishi nolga teng emas, shuning uchun
+uni to'g'ridan-to'g'ri ishlatib bo'lmaydi.
+
+## Tezlanishlarni taqsimlash teoremasi
+
+<Teorema nomi="Nuqta tezlanishi haqidagi teorema" raqam="16.1">
+
+Tekis shaklning ixtiyoriy $B$ nuqtasining tezlanishi qutb tezlanishi va
+shu nuqtaning qutb atrofida aylanishdagi tezlanishi yig'indisiga teng:
+
+$$
+\overrightarrow{a_B} = \overrightarrow{a_A}
++ \overrightarrow{a_{BA}^{\,n}} + \overrightarrow{a_{BA}^{\,\tau}}
+$$
+
+bu yerda:
+
+$$
+a_{BA}^{\,n} = \omega^2 \cdot AB, \qquad
+a_{BA}^{\,\tau} = \varepsilon \cdot AB
+$$
+
+</Teorema>
+
+<Isbot>
+
+Tezliklar teoremasidan boshlaymiz:
+
+$$
+\overrightarrow{v_B} = \overrightarrow{v_A} + \overrightarrow{v_{BA}}
+$$
+
+Vaqt bo'yicha differensiallaymiz:
+
+$$
+\overrightarrow{a_B} = \overrightarrow{a_A}
++ \frac{d\overrightarrow{v_{BA}}}{dt}
+$$
+
+Ikkinchi had — $B$ nuqtaning $A$ atrofidagi aylanma harakatidagi
+tezlanishi. Aylanma harakat uchun u ikkita tashkil etuvchiga yoyiladi:
+
+- **normal** — $A$ tomon yo'nalgan, moduli $\omega^2 \cdot AB$;
+- **urinma** — $AB$ ga perpendikulyar, moduli $\varepsilon \cdot AB$.
+
+</Isbot>
+
+Bu vektor tenglama **tezlanishlar rejasi** deb ataladigan grafik usul
+bilan yechiladi, yoki o'qlarga proyeksiyalanadi.
+
+<Eslatma>
+Normal tashkil etuvchining yo'nalishi har doim ma'lum — u qutb tomon
+yo'nalgan. Urinma tashkil etuvchining yo'nalishi esa $\varepsilon$
+ishorasiga bog'liq va odatda noma'lum bo'ladi. Uni ixtiyoriy qabul
+qilib, oxirida ishorani tekshirish qabul qilingan.
+</Eslatma>
+
+## Tezlanishlarning oniy markazi
+
+<Tarif nomi="Tezlanishlarning oniy markazi" raqam="16.1">
+
+Berilgan vaqt lahzasida tezlanishi nolga teng bo'lgan nuqta
+**tezlanishlarning oniy markazi** deb ataladi va odatda $Q$ bilan
+belgilanadi.
+
+</Tarif>
+
+<Teorema nomi="Oniy markazning o'rni" raqam="16.2">
+
+Agar $\omega$ va $\varepsilon$ bir vaqtda nolga teng bo'lmasa,
+tezlanishlarning oniy markazi mavjud. U qutbdan quyidagi masofada
+joylashadi:
+
+$$
+AQ = \frac{a_A}{\sqrt{\omega^4 + \varepsilon^2}}
+$$
+
+Qutb tezlanishi bilan $AQ$ kesma orasidagi burchak:
+
+$$
+\tan\mu = \frac{\varepsilon}{\omega^2}
+$$
+
+</Teorema>
+
+Oniy markaz topilgach, har bir nuqtaning tezlanishi shu markazgacha
+bo'lgan masofaga proportsional bo'ladi:
+
+$$
+a_B = QB \cdot \sqrt{\omega^4 + \varepsilon^2}
+$$
+
+<Eslatma>
+**Tezliklar va tezlanishlar oniy markazlari — turli nuqtalar.** Ular
+faqat maxsus hollarda ustma-ust tushadi. Dumalayotgan g'ildirakning
+tegish nuqtasida tezlik nolga teng, lekin tezlanish $\omega^2 R$ ga
+teng va markazga yo'nalgan.
+</Eslatma>
+
+Bu farq amalda muhim: aynan shu tezlanish sababli g'ildirak sirtga
+bosim ko'rsatadi va dinamik yuklar paydo bo'ladi.
+
+## Xususiy hollar
+
+**Tekis aylanish** ($\varepsilon = 0$). Urinma tashkil etuvchi
+yo'qoladi:
+
+$$
+a_{BA} = \omega^2 \cdot AB
+$$
+
+Tezlanish qutb tomon yo'nalgan, $\mu = 0$.
+
+**Oniy to'xtash** ($\omega = 0$). Normal tashkil etuvchi yo'qoladi:
+
+$$
+a_{BA} = \varepsilon \cdot AB
+$$
+
+Bu holat krivoship-polzun mexanizmida o'lik nuqtalarda yuz beradi.
+
+<MechanismAnimator initial="tezlanish" />
+
+## Masala yechish tartibi
+
+1. Tezliklar tahlil qilinadi va $\omega$ topiladi — odatda tezliklar
+   oniy markazi orqali.
+2. Qutb tanlanadi. Uning tezlanishi ma'lum bo'lgan nuqta olinadi.
+3. Vektor tenglama yoziladi va har bir hadning yo'nalishi belgilanadi.
+4. Tenglama ikkita o'qqa proyeksiyalanadi.
+5. Ikkita noma'lum topiladi: odatda $\varepsilon$ va izlanayotgan
+   nuqtaning tezlanishi.
+
+<Eslatma>
+O'qlarni shunday tanlash kerakki, noma'lum vektorlardan biri o'qqa
+perpendikulyar tushsin — u holda uning proyeksiyasi nolga aylanadi va
+tenglama soddalashadi.
+</Eslatma>
+
+## Namunaviy masala
+
+Radiusi $R$ bo'lgan g'ildirak gorizontal sirtda sirpanmasdan tekis
+dumalaydi, markazining tezligi $v_C = \text{const}$. Tegish nuqtasining
+tezlanishini toping.
+
+**Burchak kattaliklar.** Sirpanish yo'q:
+
+$$
+\omega = \frac{v_C}{R}
+$$
+
+Harakat tekis, demak $v_C$ o'zgarmas va
+
+$$
+\varepsilon = \frac{d\omega}{dt} = 0
+$$
+
+**Qutb — markaz $C$.** Uning tezlanishi nolga teng, chunki $C$ to'g'ri
+chiziq bo'ylab tekis harakatlanadi:
+
+$$
+a_C = 0
+$$
+
+**Tegish nuqtasi $P$.** Vektor tenglamani yozamiz:
+
+$$
+\overrightarrow{a_P} = \overrightarrow{a_C}
++ \overrightarrow{a_{PC}^{\,n}} + \overrightarrow{a_{PC}^{\,\tau}}
+$$
+
+$\varepsilon = 0$ bo'lgani uchun urinma tashkil etuvchi yo'q,
+$a_C = 0$ bo'lgani uchun birinchi had ham yo'q:
+
+$$
+a_P = a_{PC}^{\,n} = \omega^2 R = \frac{v_C^2}{R}
+$$
+
+Tezlanish $C$ tomon, ya'ni **vertikal yuqoriga** yo'nalgan.
+
+### Natijalarning tahlili
+
+Natija muhim xulosaga olib keladi: tegish nuqtasining **tezligi nolga
+teng, lekin tezlanishi noldan farqli**.
+
+Bu ikki tushuncha o'rtasidagi farqni yaxshi ko'rsatadi. Nuqta shu
+lahzada qimirlamayapti, lekin uning tezligi keyingi lahzada o'zgaradi —
+aynan shu o'zgarish tezlanish bilan o'lchanadi.
+
+Amaliy oqibati ham bor: bu tezlanish g'ildirak materialida davriy
+kuchlanishlar hosil qiladi. Yuqori tezlikda ular charchoq
+buzilishlariga olib kelishi mumkin.
+
+## Amaliy tatbiqlar
+
+**Porshen tezlanishi.** Dvigatelda porshenning tezlanishi o'lik
+nuqtalarda maksimal bo'ladi. Inersiya kuchlari aynan shu joyda eng
+katta va shatun-porshen guruhi hisobida hal qiluvchi bo'ladi.
+
+**Muvozanatlashtirish.** Aylanuvchi detallarning tezlanishi
+$\omega^2 r$ ga proportsional. Muvozanatsizlik yuqori aylanishlarda
+keskin ortadi — shu sababdan g'ildirak va rotorlar maxsus
+muvozanatlashtiriladi.
+
+**Tebranishlar.** Mexanizm zvenolarining tezlanishi davriy
+o'zgarganda inersiya kuchlari ham davriy bo'ladi va konstruksiyada
+tebranish qo'zg'atadi.
+
+## Mustahkamlash mashqlari
+
+<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+
+<Exercise type="numeric" answer={25} tolerance={0.5} unit="m/s²" label="1-mashq · tegish nuqtasi">
+
+<Question>
+Radiusi $R = 0{,}4$ m bo'lgan g'ildirak sirpanmasdan tekis dumalaydi,
+markazining tezligi $v_C = \sqrt{10}$ m/s. Tegish nuqtasining
+tezlanishini aniqlang.
+</Question>
+
+<Hint>
+Harakat tekis, demak burchak tezlanishi nolga teng. Markazning
+tezlanishi ham nolga teng — u to'g'ri chiziq bo'ylab tekis
+harakatlanadi.
+</Hint>
+
+<Solution>
+Burchak tezligi:
+
+$$
+\omega = \frac{v_C}{R} = \frac{\sqrt{10}}{0{,}4}
+$$
+
+Harakat tekis: $\varepsilon = 0$ va $a_C = 0$.
+
+Tegish nuqtasining tezlanishi faqat normal tashkil etuvchidan iborat:
+
+$$
+a_P = \omega^2 R = \frac{v_C^2}{R} = \frac{10}{0{,}4} = 25{,}0 \ \text{m/s}^2
+$$
+
+Tezlanish g'ildirak markazi tomon, ya'ni vertikal yuqoriga yo'nalgan.
+</Solution>
+
+</Exercise>
+
+<Exercise type="numeric" answer={0.5} tolerance={0.02} unit="m/s²" label="2-mashq · urinma tashkil etuvchi">
+
+<Question>
+Tekis shaklning burchak tezlanishi $\varepsilon = 2{,}5$ rad/s².
+Qutbdan $AB = 0{,}2$ m masofadagi nuqtaning aylanma harakatdagi urinma
+tezlanishini aniqlang.
+</Question>
+
+<Hint>
+Urinma tashkil etuvchi burchak tezlanishi va masofaning ko'paytmasiga
+teng.
+</Hint>
+
+<Solution>
+$$
+a_{BA}^{\,\tau} = \varepsilon \cdot AB = 2{,}5 \cdot 0{,}2 = 0{,}50 \ \text{m/s}^2
+$$
+
+Bu tashkil etuvchi $AB$ kesmaga perpendikulyar yo'nalgan. Uning
+yo'nalishi $\varepsilon$ ishorasi bilan belgilanadi.
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="3-mashq · ikki markazning farqi">
+
+<Question>
+Sirpanmasdan dumalayotgan g'ildirakning tegish nuqtasi haqida qaysi
+tasdiq to'g'ri?
+</Question>
+
+<Choice why="Tezlanish nolga teng emas — u markazga yo'nalgan va ω²R ga teng.">
+Tezligi ham, tezlanishi ham nolga teng
+</Choice>
+
+<Choice correct>
+Tezligi nolga teng, tezlanishi esa noldan farqli
+</Choice>
+
+<Choice why="Tezlik nolga teng — bu sirpanmaslik shartining o'zi.">
+Tezligi noldan farqli, tezlanishi nolga teng
+</Choice>
+
+<Solution>
+Sirpanmaslik sharti tegish nuqtasining tezligi nolga tengligini
+bildiradi:
+
+$$
+v_P = 0
+$$
+
+Tezlanish esa boshqacha hisoblanadi. Tekis dumalashda:
+
+$$
+a_P = \omega^2 R \neq 0
+$$
+
+va u g'ildirak markazi tomon yo'nalgan.
+
+**Asosiy g'oya:** tezliklar oniy markazi va tezlanishlar oniy markazi
+turli nuqtalar. Tezligi nolga teng bo'lgan nuqta keyingi lahzada
+harakatga keladi — aynan shu o'zgarish tezlanish bilan o'lchanadi.
+</Solution>
+
+</Exercise>
+
+</Reveal>
+
+## Atamalar
+
+| O'zbekcha | Ruscha | Inglizcha |
+|---|---|---|
+| Tezlanishlarning oniy markazi | Мгновенный центр ускорений | Instantaneous centre of acceleration |
+| Tezlanishlar rejasi | План ускорений | Acceleration diagram |
+| Normal tashkil etuvchi | Нормальная составляющая | Normal component |
+| Urinma tashkil etuvchi | Касательная составляющая | Tangential component |
+| Oniy to'xtash | Мгновенная остановка | Instantaneous rest |
+| O'lik nuqta | Мёртвая точка | Dead centre |

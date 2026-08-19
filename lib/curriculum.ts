@@ -61,7 +61,7 @@ export const subjects: Subject[] = [
           ru: "Связи и их реакции; аксиомы статики",
           en: "Constraints and their reactions; axioms of statics",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "kesishuvchi-kuchlar-muvozanati",
@@ -74,22 +74,40 @@ export const subjects: Subject[] = [
         prerequisites: ["boglanishlar-va-reaksiyalar"],
       },
       {
+        slug: "kesishuvchi-kuchlar-muvozanati-v2",
+        title: {
+          uz: "TM-02 — yangi variant (solishtirish uchun)",
+          ru: "TM-02 — новый вариант",
+          en: "TM-02 — new version",
+        },
+        published: true,
+      },
+      {
+        slug: "kesishuvchi-kuchlar-muvozanati-v3",
+        title: {
+          uz: "TM-02 — yangi variant (solishtirish uchun)",
+          ru: "TM-02 — новый вариант",
+          en: "TM-02 — new version",
+        },
+        published: true,
+      },
+      {
         slug: "kuch-momenti",
         title: {
           uz: "Kuchning nuqtaga va o'qqa nisbatan momenti",
           ru: "Момент силы относительно точки и оси",
           en: "Moment of a force about a point and an axis",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "juft-kuch",
         title: {
-          uz: "Juft kuch; juft kuch momenti",
+          uz: "Juft kuch. juft kuch momenti",
           ru: "Пара сил; момент пары сил",
           en: "Couple; moment of a couple",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "kuchlarni-bir-nuqtaga-keltirish",
@@ -98,7 +116,7 @@ export const subjects: Subject[] = [
           ru: "Приведение произвольной пространственной системы сил к точке; инварианты приведения",
           en: "Reduction of an arbitrary spatial force system to a point; invariants of reduction",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "yassi-kuchlar-muvozanati",
@@ -107,7 +125,7 @@ export const subjects: Subject[] = [
           ru: "Условия равновесия плоской системы сил",
           en: "Equilibrium conditions for a coplanar force system",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "fazoviy-kuchlar-muvozanati",
@@ -116,25 +134,25 @@ export const subjects: Subject[] = [
           ru: "Условия равновесия пространственной системы сил",
           en: "Equilibrium conditions for a spatial force system",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "ogirlik-markazi",
         title: {
-          uz: "Parallel kuchlar markazi; og'irlik markazi",
+          uz: "Parallel kuchlar markazi: og'irlik markazi",
           ru: "Центр параллельных сил; центр тяжести",
           en: "Centre of parallel forces; centre of gravity",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "sirpanishdagi-ishqalanish",
         title: {
-          uz: "Sirpanishdagi ishqalanish; Kulon qonuni",
+          uz: "Sirpanishdagi ishqalanish: Kulon qonuni",
           ru: "Трение скольжения; закон Кулона",
           en: "Sliding friction; Coulomb's law",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "fermalar-hisobi",
@@ -143,16 +161,16 @@ export const subjects: Subject[] = [
           ru: "Расчёт ферм: методы вырезания узлов и Риттера",
           en: "Analysis of trusses: method of joints and Ritter's method",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "nuqta-kinematikasi",
         title: {
-          uz: "Nuqta kinematikasi; harakatning berilish usullari; traektoriya",
+          uz: "Nuqta kinematikasi: harakatning berilish usullari va traektoriya",
           ru: "Кинематика точки; способы задания движения; траектория",
           en: "Kinematics of a particle; methods of describing motion; trajectory",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "tezlik-va-tezlanish",
@@ -161,7 +179,7 @@ export const subjects: Subject[] = [
           ru: "Скорость и ускорение материальной точки",
           en: "Velocity and acceleration of a particle",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "egri-chiziqli-koordinatalar",
@@ -170,7 +188,7 @@ export const subjects: Subject[] = [
           ru: "Скорость и ускорение в криволинейных координатах",
           en: "Velocity and acceleration in curvilinear coordinates",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "qattiq-jism-kinematikasi",
@@ -179,7 +197,7 @@ export const subjects: Subject[] = [
           ru: "Кинематика твёрдого тела; поступательное и вращательное движение",
           en: "Kinematics of a rigid body; translation and rotation",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "tezliklar-oniy-markazi",
@@ -188,7 +206,7 @@ export const subjects: Subject[] = [
           ru: "Скорости точек плоской фигуры; мгновенный центр скоростей",
           en: "Velocities in plane motion; instantaneous centre of velocity",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "tezlanishlar-oniy-markazi",
@@ -197,7 +215,7 @@ export const subjects: Subject[] = [
           ru: "Ускорения точек плоской фигуры; мгновенный центр ускорений",
           en: "Accelerations in plane motion; instantaneous centre of acceleration",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "qozgalmas-nuqta-atrofida-harakat",
@@ -206,7 +224,7 @@ export const subjects: Subject[] = [
           ru: "Движение твёрдого тела вокруг неподвижной точки; ускорение Кориолиса",
           en: "Motion of a rigid body about a fixed point; Coriolis acceleration",
         },
-        published: false,
+        published: true,
       },
     ],
   },

@@ -1,0 +1,341 @@
+# Fermalar hisobi: tugun va Ritter usullari
+
+Ferma — muhandislikdagi eng keng tarqalgan konstruksiyalardan biri.
+Ko'prik, tom, kran strelasi, elektr uzatish minorasi — hammasi shu
+sxemada quriladi. Fermaning afzalligi shundaki, u kam material bilan
+katta oraliqni qoplaydi.
+
+## Asosiy tushunchalar
+
+<Tarif nomi="Ferma" raqam="10.1">
+
+Uchlari sharnirlar orqali birlashtirilgan to'g'ri sterjenlardan iborat,
+geometrik o'zgarmas konstruksiya **ferma** deb ataladi. Sterjenlarning
+birikish nuqtalari **tugunlar** deb yuritiladi.
+
+</Tarif>
+
+Ferma hisobida quyidagi soddalashtirishlar qabul qilinadi:
+
+1. Barcha tugunlar **ideal sharnirli** — ular moment uzatmaydi.
+2. Sterjenlar **to'g'ri**, uchlari tugunlarga birikkan.
+3. Tashqi yuklar **faqat tugunlarga** qo'yiladi.
+4. Sterjenlarning **og'irligi hisobga olinmaydi** yoki tugunlarga
+   taqsimlanadi.
+
+<Natija nomi="Sterjenlardagi zo'riqish">
+
+Yuqoridagi shartlar bajarilganda har bir sterjen ikkita kuch ta'sirida
+bo'ladi va ikki kuch aksiomasiga ko'ra zo'riqish faqat **o'q bo'ylab**
+yotadi. Demak sterjen faqat cho'ziladi yoki siqiladi, egilmaydi.
+
+</Natija>
+
+<Eslatma>
+**Ishora konvensiyasi.** Cho'zilish musbat, siqilish manfiy deb qabul
+qilinadi. Hisobda barcha sterjenlar cho'zilgan deb faraz qilinadi;
+manfiy natija sterjen aslida siqilganini bildiradi va xato hisoblanmaydi.
+</Eslatma>
+
+## Statik aniqlanish sharti
+
+Har bir tugun uchun kesishuvchi kuchlar sistemasining ikkita muvozanat
+tenglamasi yoziladi. Agar tugunlar soni $n$ bo'lsa, jami $2n$ ta
+tenglama hosil bo'ladi.
+
+Noma'lumlar: $S$ ta sterjen zo'riqishi va $R$ ta tayanch reaksiyasi.
+
+<Teorema nomi="Yassi fermaning statik aniqlanish sharti" raqam="10.1">
+
+Yassi ferma statik aniqlanadigan bo'lishi uchun quyidagi shart
+bajarilishi kerak:
+
+$$
+S + R = 2n
+$$
+
+Odatdagi ikki tayanchli fermada $R = 3$, shuning uchun shart
+soddalashadi:
+
+$$
+S = 2n - 3
+$$
+
+</Teorema>
+
+Shart bajarilmasa:
+
+- $S + R < 2n$ — konstruksiya **o'zgaruvchan**, ya'ni ferma emas,
+  mexanizm;
+- $S + R > 2n$ — ferma **statik aniqlanmas**, ortiqcha bog'lanishlarga
+  ega.
+
+## Nol sterjenlar
+
+Hisobni boshlashdan oldin nol sterjenlarni aniqlash foydali — bu
+tenglamalar sonini keskin kamaytiradi.
+
+<Natija nomi="Nol sterjen belgilari">
+
+1. Tugunga **ikkita** sterjen birikkan va tashqi yuk yo'q bo'lsa —
+   ikkalasi ham nol sterjen.
+2. Tugunga **uchta** sterjen birikkan, ulardan ikkitasi bir chiziqda
+   yotadi va tashqi yuk yo'q bo'lsa — uchinchisi nol sterjen.
+3. Tugunga ikkita sterjen birikkan va tashqi yuk ulardan biri bo'ylab
+   yo'nalgan bo'lsa — ikkinchisi nol sterjen.
+
+</Natija>
+
+Nol sterjen **keraksiz** degani emas. U berilgan yuklanishda ishlamaydi,
+lekin yuk o'zgarganda kuch qabul qiladi va siqilgan sterjenlarning
+ustuvorligini ta'minlaydi.
+
+## Tugunlar usuli
+
+Usul mohiyati: har bir tugun alohida ajratiladi va uning uchun
+kesishuvchi kuchlar sistemasining muvozanat tenglamalari yoziladi.
+
+$$
+\sum F_x = 0, \qquad \sum F_y = 0
+$$
+
+**Tartib:**
+
+1. Tayanch reaksiyalari topiladi — butun ferma bitta jism sifatida
+   qaraladi.
+2. Nol sterjenlar aniqlanadi.
+3. Ikkitadan ortiq bo'lmagan noma'lum sterjen birikkan tugundan
+   boshlanadi.
+4. Har bir topilgan zo'riqish keyingi tugunda ma'lum kattalik sifatida
+   ishlatiladi.
+
+**Afzalligi:** barcha sterjenlarni ketma-ket topish mumkin.
+**Kamchiligi:** o'rtadagi bitta sterjenni topish uchun butun zanjirni
+o'tish kerak.
+
+## Ritter usuli
+
+Kesimlar usuli deb ham ataladi. Bitta sterjenning zo'riqishini butun
+zanjirsiz topish imkonini beradi.
+
+**Tartib:**
+
+1. Ferma uchtadan ortiq bo'lmagan sterjenni kesadigan kesim bilan ikkiga
+   bo'linadi.
+2. Bir qismi tashlab yuboriladi, uning o'rniga kesilgan sterjenlardagi
+   zo'riqishlar qo'yiladi.
+3. Qolgan qism uchun muvozanat tenglamalari tuziladi.
+
+**Ritter nuqtasi** — kesilgan uchta sterjendan ikkitasining kesishgan
+nuqtasi. Shu nuqtaga nisbatan moment tenglamasi tuzilsa, ikkita noma'lum
+yo'qoladi va uchinchisi bir tenglamadan topiladi.
+
+<Eslatma>
+Ritter usuli ko'prik va tom fermalarida ayniqsa qulay: eng zo'riqqan
+sterjen odatda o'rtada bo'ladi va uni butun zanjirni hisoblamasdan
+tekshirish mumkin.
+</Eslatma>
+
+## Ferma hisobi
+
+Quyidagi chizmada yukni turli tugunlarga qo'yib, zo'riqishlar qanday
+qayta taqsimlanishini kuzatish mumkin. Ranglar sterjen turini
+ko'rsatadi.
+
+<TrussViewer />
+
+## Namunaviy masala
+
+Oraliq $l$, balandligi $h$ bo'lgan uchburchak fermaning yuqori tuguniga
+vertikal $P$ kuch qo'yilgan. Yon sterjenlardagi zo'riqishlarni toping.
+
+**Tayanch reaksiyalari.** Simmetriya tufayli:
+
+$$
+R_A = R_B = \frac{P}{2}
+$$
+
+**Chap tugun.** Unga ikkita sterjen birikkan: yon sterjen $S_1$ va
+pastki payanda $S_2$. Yon sterjen gorizontga $\alpha$ burchak tashkil
+etadi, bunda $\tan\alpha = 2h/l$.
+
+Vertikal proyeksiyalar tenglamasi:
+
+$$
+\sum F_y = R_A + S_1 \sin\alpha = 0
+\quad \Rightarrow \quad
+S_1 = -\frac{P}{2\sin\alpha}
+$$
+
+Manfiy natija chiqdi — demak yon sterjen **siqilgan**.
+
+Gorizontal proyeksiyalar tenglamasi:
+
+$$
+\sum F_x = S_2 + S_1 \cos\alpha = 0
+\quad \Rightarrow \quad
+S_2 = \frac{P\cos\alpha}{2\sin\alpha} = \frac{P}{2}\cot\alpha
+$$
+
+Musbat natija — pastki payanda **cho'zilgan**.
+
+### Natijalarning tahlili
+
+Ikkala ifodada ham $\sin\alpha$ maxrajda turibdi. Ferma pasayganda,
+ya'ni $\alpha$ kichrayganda, zo'riqishlar keskin ortadi. Bu ikkita
+arqonga osilgan yuk masalasidagi bilan bir xil qonuniyat.
+
+Amaliy xulosa: past ferma yengil ko'rinsa ham, undagi zo'riqishlar
+katta bo'ladi va sterjenlar yo'g'onroq talab qilinadi. Ferma
+balandligini tanlash aynan shu ikki omil o'rtasidagi murosaga asoslanadi.
+
+Yana bir qonuniyat ko'rinadi: yuqori payanda odatda **siqiladi**, pastki
+payanda esa **cho'ziladi**. Shuning uchun yuqori payanda sterjenlari
+bukilishga tekshiriladi va ular ko'proq kesimga ega bo'ladi.
+
+## Amaliy tatbiqlar
+
+**Ko'prik fermalari.** Yuk ko'prik bo'ylab harakatlanganda har bir
+sterjendagi zo'riqish o'zgaradi. Loyihalashda har bir sterjen uchun eng
+noqulay yuk holati alohida qidiriladi.
+
+**Tom fermasi.** Qor yuki notekis tushishi mumkin, shuning uchun
+assimetrik yuklanish holatlari ham tekshiriladi.
+
+**Kran strelasi.** Fazoviy ferma sifatida hisoblanadi, lekin
+soddalashtirilgan yassi model dastlabki baholash uchun yetarli bo'ladi.
+
+<Eslatma>
+Keltirilgan model o'quv xarakteriga ega: tugunlar ideal sharnirli deb
+qabul qilingan, sterjenlar og'irligi va bukilish ustuvorligi hisobga
+olinmagan. Real ferma konstruksiyalari sertifikatlangan muhandis
+tomonidan, amaldagi normativ hujjatlarga muvofiq hisoblanishi shart.
+</Eslatma>
+
+## Mustahkamlash mashqlari
+
+<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+
+<Exercise type="numeric" answer={11} tolerance={0} unit="ta" label="1-mashq · statik aniqlanish">
+
+<Question>
+Fermada $n = 7$ ta tugun bor va u ikkita tayanchda (sharnirli-qo'zg'almas
+va rolikli) turibdi. Ferma statik aniqlanadigan bo'lishi uchun nechta
+sterjen kerak?
+</Question>
+
+<Hint>
+Statik aniqlanish sharti: sterjenlar va reaksiyalar soni tugunlar sonining
+ikki barobariga teng bo'lishi kerak.
+</Hint>
+
+<Solution>
+Tayanch reaksiyalari soni: sharnirli-qo'zg'almas 2 ta, rolikli 1 ta,
+jami $R = 3$.
+
+Statik aniqlanish shartidan:
+
+$$
+S = 2n - R = 2 \cdot 7 - 3 = 11
+$$
+
+Demak fermada **11 ta** sterjen bo'lishi kerak. Kamroq bo'lsa
+konstruksiya o'zgaruvchan, ko'proq bo'lsa statik aniqlanmas bo'ladi.
+</Solution>
+
+</Exercise>
+
+<Exercise type="numeric" answer={50} tolerance={0.5} unit="kN" label="2-mashq · tayanch reaksiyasi">
+
+<Question>
+Oraliq $l = 8$ m bo'lgan simmetrik fermaning o'rtasidagi yuqori tuguniga
+$P = 100$ kN vertikal yuk qo'yilgan. Chap tayanchdagi reaksiyani
+aniqlang.
+</Question>
+
+<Hint>
+Yuk simmetriya o'qida joylashgan. Bunday holatda reaksiyalar orasidagi
+munosabat qanday bo'ladi?
+</Hint>
+
+<Solution>
+Yuk ferma o'rtasida joylashgan, konstruksiya simmetrik. Chap tayanchga
+nisbatan moment tenglamasi:
+
+$$
+\sum M_A = R_B \cdot 8 - 100 \cdot 4 = 0
+\quad \Rightarrow \quad
+R_B = 50 \ \text{kN}
+$$
+
+Vertikal proyeksiyalardan:
+
+$$
+R_A = 100 - 50 = 50{,}0 \ \text{kN}
+$$
+
+Simmetrik yuklanishda reaksiyalar teng bo'lishi kutilgan natija —
+buni hisobsiz ham aytish mumkin edi.
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="3-mashq · nol sterjen">
+
+<Question>
+Fermaning bir tuguniga uchta sterjen birikkan, ulardan ikkitasi bitta
+to'g'ri chiziqda yotadi. Tugunga tashqi yuk qo'yilmagan. Uchinchi
+sterjendagi zo'riqish qanday?
+</Question>
+
+<Choice why="Zo'riqish faqat bir chiziqda yotgan ikkita sterjende teng bo'ladi. Uchinchisi ular bilan tenglashmaydi.">
+Qolgan ikkitasining yig&apos;indisiga teng
+</Choice>
+
+<Choice correct>
+Nolga teng
+</Choice>
+
+<Choice why="Zo'riqishni aniqlash uchun qo'shimcha ma'lumot kerak emas — javob tugunning muvozanat tenglamasidan bevosita kelib chiqadi.">
+Yuk berilmagani uchun aniqlab bo&apos;lmaydi
+</Choice>
+
+<Solution>
+Koordinata o'qini bir chiziqda yotgan ikkita sterjen bo'ylab
+yo'naltiramiz. U holda ularning ikkalasi ham $y$ o'qiga proyeksiya
+bermaydi.
+
+Tugun uchun $y$ o'qi bo'yicha muvozanat tenglamasi:
+
+$$
+\sum F_y = S_3 \sin\alpha = 0
+$$
+
+$\sin\alpha \neq 0$ bo'lgani uchun (uchinchi sterjen boshqa yo'nalishda):
+
+$$
+S_3 = 0
+$$
+
+Bu **nol sterjen belgilarining ikkinchisi**. Uni hisob boshida
+aniqlash tenglamalar sonini kamaytiradi va ishni sezilarli
+soddalashtiradi.
+</Solution>
+
+</Exercise>
+
+</Reveal>
+
+## Atamalar
+
+| O'zbekcha | Ruscha | Inglizcha |
+|---|---|---|
+| Ferma | Ферма | Truss |
+| Tugun | Узел | Joint |
+| Sterjen | Стержень | Member |
+| Payanda | Пояс | Chord |
+| Tugunlar usuli | Метод вырезания узлов | Method of joints |
+| Ritter usuli, kesimlar usuli | Метод Риттера, метод сечений | Method of sections |
+| Ritter nuqtasi | Точка Риттера | Ritter point |
+| Nol sterjen | Нулевой стержень | Zero-force member |
+| Geometrik o'zgarmas | Геометрически неизменяемая | Geometrically stable |

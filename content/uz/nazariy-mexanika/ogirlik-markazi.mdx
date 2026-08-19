@@ -1,0 +1,285 @@
+# Parallel kuchlar markazi. Og'irlik markazi
+
+Jismning har bir zarrasiga og'irlik kuchi ta'sir qiladi. Bu kuchlar
+o'zaro parallel va son-sanoqsiz. Ularni bitta kuch bilan almashtirish
+mumkinmi va bu kuch qayerga qo'yiladi?
+
+## Parallel kuchlar markazi
+
+<Teorema nomi="Parallel kuchlar markazining mavjudligi" raqam="8.1">
+
+Bosh vektori noldan farqli parallel kuchlar sistemasi bitta natijaviy
+kuchga keltiriladi. Bu kuchning ta'sir chizig'i barcha kuchlarni
+o'zgarmas burchakka burganda ham o'zgarmaydigan bitta nuqtadan o'tadi.
+
+</Teorema>
+
+<Tarif nomi="Parallel kuchlar markazi" raqam="8.1">
+
+Barcha kuchlarni birdaniga bir xil burchakka burganda natijaviy kuchning
+ta'sir chizig'i o'zgarmaydigan nuqta **parallel kuchlar markazi** deb
+ataladi.
+
+</Tarif>
+
+Markaz koordinatalari kuchlar bo'yicha og'irlangan o'rtacha qiymat
+sifatida topiladi:
+
+$$
+x_C = \frac{\sum F_i x_i}{\sum F_i}, \qquad
+y_C = \frac{\sum F_i y_i}{\sum F_i}, \qquad
+z_C = \frac{\sum F_i z_i}{\sum F_i}
+$$
+
+## Og'irlik markazi
+
+<Tarif nomi="Og'irlik markazi" raqam="8.2">
+
+Jism zarralariga ta'sir qiluvchi og'irlik kuchlarining markazi jismning
+**og'irlik markazi** deb ataladi. Bu nuqta jism bilan qat'iy bog'langan
+va jism qanday burilishidan qat'i nazar o'z joyida qoladi.
+
+</Tarif>
+
+Og'irlik kuchlari amalda parallel deb qaraladi — Yer radiusiga nisbatan
+jism o'lchamlari juda kichik. Bir jinsli jism uchun og'irlik markazi
+faqat geometriyaga bog'liq bo'ladi va **massa markazi** bilan ustma-ust
+tushadi.
+
+Bir jinsli yassi shakl uchun:
+
+$$
+x_C = \frac{\sum A_i x_i}{\sum A_i}, \qquad
+y_C = \frac{\sum A_i y_i}{\sum A_i}
+$$
+
+<Tarif nomi="Statik moment" raqam="8.3">
+
+Maydonning o'qqa nisbatan **statik momenti** deb, maydon va uning
+markazidan o'qqacha bo'lgan masofa ko'paytmasiga aytiladi:
+
+$$
+S_x = \sum A_i y_i, \qquad S_y = \sum A_i x_i
+$$
+
+</Tarif>
+
+<Natija nomi="Markaziy o'qlar">
+
+Og'irlik markazidan o'tuvchi o'qqa nisbatan statik moment nolga teng.
+Aksincha ham to'g'ri: statik momenti nolga teng bo'lgan o'q albatta
+og'irlik markazidan o'tadi.
+
+</Natija>
+
+Bu xossa amalda tekshirish usuli sifatida ishlatiladi.
+
+## Og'irlik markazini topish usullari
+
+**Simmetriya usuli.** Jismning simmetriya o'qi bo'lsa, markaz albatta
+shu o'qda yotadi. Ikkita simmetriya o'qi bo'lsa — ularning kesishgan
+nuqtasida.
+
+**Bo'laklarga bo'lish usuli.** Murakkab shakl markazi ma'lum bo'lgan
+oddiy figuralarga bo'linadi va yig'indi formulasi qo'llaniladi.
+
+**Manfiy maydonlar usuli.** Teshik yoki o'yiq bo'lsa, uning maydoni
+formulaga **minus ishora** bilan kiritiladi.
+
+**Tajriba usuli.** Jism ketma-ket ikkita turli nuqtadan osiladi. Har
+gal osilma chizig'i og'irlik markazidan o'tadi, ikkala chiziqning
+kesishgan nuqtasi izlangan markaz bo'ladi.
+
+### Ba'zi shakllar uchun markaz
+
+| Shakl | Og'irlik markazi |
+|---|---|
+| To'g'ri to'rtburchak | Diagonallar kesishmasi |
+| Uchburchak | Medianalar kesishmasi, asosdan $h/3$ |
+| Doira sektori | Markazdan $\dfrac{2R\sin\alpha}{3\alpha}$ |
+| Yarim doira | Markazdan $\dfrac{4R}{3\pi}$ |
+| Yoy (chiziq) | Markazdan $\dfrac{R\sin\alpha}{\alpha}$ |
+
+<CentroidDiagram />
+
+## Masala yechish tartibi
+
+1. Shakl markazi ma'lum bo'lgan oddiy figuralarga bo'linadi. Teshiklar
+   manfiy maydon sifatida belgilanadi.
+2. Koordinata sistemasi tanlanadi — qulaylik uchun uni shakl
+   chekkasidan o'tkazish maqsadga muvofiq.
+3. Har bir bo'lakning maydoni va markaz koordinatalari jadvalga
+   yoziladi.
+4. Statik momentlar hisoblanadi va yig'iladi.
+5. Markaz koordinatalari topiladi va natija chizmada tekshiriladi —
+   markaz shakl ichida yoki mantiqiy joyda bo'lishi kerak.
+
+## Namunaviy masala
+
+Tomoni $a$ bo'lgan kvadrat plastinadan tomoni $a/2$ bo'lgan kvadrat
+o'yib olingan. O'yiq plastinaning bir burchagida joylashgan. Og'irlik
+markazini toping.
+
+Koordinata boshini plastinaning chap pastki burchagiga joylashtiramiz.
+
+**Bo'laklar.** Butun kvadrat musbat, o'yiq manfiy:
+
+$$
+A_1 = a^2, \qquad x_1 = \frac{a}{2}, \qquad y_1 = \frac{a}{2}
+$$
+
+$$
+A_2 = -\frac{a^2}{4}, \qquad x_2 = \frac{3a}{4}, \qquad y_2 = \frac{3a}{4}
+$$
+
+**Umumiy maydon.**
+
+$$
+A = a^2 - \frac{a^2}{4} = \frac{3a^2}{4}
+$$
+
+**Statik moment va markaz.**
+
+$$
+x_C = \frac{a^2 \cdot \dfrac{a}{2} - \dfrac{a^2}{4} \cdot \dfrac{3a}{4}}
+{\dfrac{3a^2}{4}}
+= \frac{\dfrac{a^3}{2} - \dfrac{3a^3}{16}}{\dfrac{3a^2}{4}}
+= \frac{5a}{12}
+$$
+
+Simmetriya tufayli $y_C = \dfrac{5a}{12}$.
+
+### Natijalarning tahlili
+
+O'yiqsiz kvadratda markaz $a/2 = 0{,}5a$ da bo'lardi. O'yiqdan keyin u
+$5a/12 \approx 0{,}417a$ ga siljidi, ya'ni **o'yiqdan uzoqlashdi**. Bu
+mantiqiy: material olib tashlangan tomon yengillashdi.
+
+Diagonal bo'ylab siljish esa simmetriya o'qi saqlanganini tasdiqlaydi —
+bu natijani tekshirishning oson usuli.
+
+## Amaliy tatbiqlar
+
+**Ustuvorlik.** Jism ag'darilmasligi uchun og'irlik markazidan
+o'tkazilgan vertikal chiziq tayanch yuzasi ichiga tushishi kerak. Yuk
+mashinasi burilishda ag'darilishi mumkin, chunki yuk markazni
+yuqoriga ko'taradi.
+
+**Kran qarshi yuki.** Krana orqa qismiga qo'yiladigan qarshi yuk umumiy
+og'irlik markazini tayanch konturi ichida saqlaydi.
+
+**Kema metasentri.** Kemaning ustuvorligi og'irlik markazi va
+suzuvchanlik markazining o'zaro joylashuviga bog'liq. Yuk noto'g'ri
+taqsimlanganda kema qiyshayadi.
+
+<Eslatma>
+Keltirilgan modellar o'quv xarakteriga ega. Real konstruksiyalar va
+transport vositalarining ustuvorligini hisoblashda foydalanilmasin;
+bunday hisoblar sertifikatlangan muhandis tomonidan, amaldagi normativ
+hujjatlarga muvofiq bajarilishi shart.
+</Eslatma>
+
+## Mustahkamlash mashqlari
+
+<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+
+<Exercise type="numeric" answer={3} tolerance={0.1} unit="sm" label="1-mashq · ikki bo'lak">
+
+<Question>
+Ikkita to'g'ri to'rtburchakdan iborat shakl: birinchisining maydoni
+$A_1 = 20$ sm², markazi $x_1 = 2$ sm; ikkinchisiniki $A_2 = 20$ sm²,
+markazi $x_2 = 4$ sm. Umumiy markazning $x$ koordinatasini aniqlang.
+</Question>
+
+<Hint>
+Maydonlar teng bo'lganda markaz ularning o'rtasida yotadi. Umumiy
+formuladan ham shu natija chiqishini tekshiring.
+</Hint>
+
+<Solution>
+$$
+x_C = \frac{A_1 x_1 + A_2 x_2}{A_1 + A_2}
+= \frac{20 \cdot 2 + 20 \cdot 4}{40} = \frac{120}{40} = 3{,}0 \ \text{sm}
+$$
+
+Maydonlar teng bo'lgani uchun markaz aynan o'rtada chiqdi. Agar birinchi
+bo'lak kattaroq bo'lsa, markaz unga tomon siljigan bo'lardi.
+</Solution>
+
+</Exercise>
+
+<Exercise type="numeric" answer={4} tolerance={0.1} unit="sm" label="2-mashq · uchburchak">
+
+<Question>
+Balandligi $h = 12$ sm bo'lgan uchburchakning og'irlik markazi asosidan
+qanday masofada joylashgan?
+</Question>
+
+<Hint>
+Uchburchak markazi medianalar kesishmasida bo'ladi va bu nuqta asosdan
+balandlikning uchdan bir qismida yotadi.
+</Hint>
+
+<Solution>
+Uchburchakning og'irlik markazi asosdan balandlikning uchdan bir
+qismida joylashadi:
+
+$$
+y_C = \frac{h}{3} = \frac{12}{3} = 4{,}0 \ \text{sm}
+$$
+
+Uchidan hisoblaganda esa $2h/3 = 8$ sm bo'ladi. Markaz kengroq qismga
+yaqinroq — bu og'irlangan o'rtachaning tabiiy natijasi.
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="3-mashq · teshikli shakl">
+
+<Question>
+Doiraviy plastinaning markazidan chetroqda kichik teshik o'yildi.
+Og'irlik markazi qayerga siljiydi?
+</Question>
+
+<Choice why="Material olib tashlangan tomon yengillashadi, demak markaz aksincha yo'nalishda siljiydi.">
+Teshik tomonga
+</Choice>
+
+<Choice correct>
+Teshikdan qarama-qarshi tomonga
+</Choice>
+
+<Choice why="Teshik simmetriyani buzadi, shuning uchun markaz o'z joyida qololmaydi.">
+O&apos;z joyida qoladi
+</Choice>
+
+<Solution>
+Teshik manfiy maydon sifatida hisobga olinadi:
+
+$$
+x_C = \frac{A_1 x_1 - A_2 x_2}{A_1 - A_2}
+$$
+
+Suratdagi minus ishora markazni teshikdan **uzoqlashtiradi**. Fizik
+ma'nosi oddiy: material olib tashlangan tomon yengillashdi, qolgan qism
+esa og'irroq bo'lib qoldi.
+
+Bu tamoyil g'ildirak muvozanatlashda ishlatiladi: og'ir tomonga qarama-qarshi
+tomonga yuk qo'shiladi yoki og'ir tomondan material olinadi.
+</Solution>
+
+</Exercise>
+
+</Reveal>
+
+## Atamalar
+
+| O'zbekcha | Ruscha | Inglizcha |
+|---|---|---|
+| Parallel kuchlar markazi | Центр параллельных сил | Centre of parallel forces |
+| Og'irlik markazi | Центр тяжести | Centre of gravity |
+| Massa markazi | Центр масс | Centre of mass |
+| Statik moment | Статический момент | First moment of area |
+| Markaziy o'q | Центральная ось | Centroidal axis |
+| Manfiy maydon | Отрицательная площадь | Negative area |
+| Bo'laklarga bo'lish | Разбиение на части | Composite-body method |

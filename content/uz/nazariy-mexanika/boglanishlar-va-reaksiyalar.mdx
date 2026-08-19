@@ -1,0 +1,354 @@
+# Bog'lanishlar va ularning reaksiyalari. Statika aksiomalari
+
+Statika — mexanikaning kuchlar ta'siridagi jismlar muvozanatini o'rganuvchi
+bo'limi. Ushbu mavzuda butun kurs davomida ishlatiladigan asosiy tushunchalar
+va aksiomalar keltiriladi.
+
+## Asosiy tushunchalar
+
+<Tarif nomi="Absolyut qattiq jism" raqam="1.1">
+
+Ixtiyoriy ikki nuqtasi orasidagi masofa har qanday ta'sirda o'zgarmaydigan
+jism **absolyut qattiq jism** deb ataladi.
+
+</Tarif>
+
+Real jismlar kuch ta'sirida deformatsiyalanadi, lekin statika masalalarida bu
+deformatsiyalar odatda jism o'lchamlariga nisbatan juda kichik bo'ladi.
+Shuning uchun ularni hisobga olmaslik natijani sezilarli o'zgartirmaydi va
+masalani ancha soddalashtiradi.
+
+<Tarif nomi="Kuch" raqam="1.2">
+
+**Kuch** — jismlarning bir-biriga mexanik ta'sirining o'lchovi. U vektor
+kattalik bo'lib, uchta element bilan to'liq aniqlanadi: **moduli**
+(son qiymati), **yo'nalishi** va **qo'yilish nuqtasi**.
+
+</Tarif>
+
+Kuchning qo'yilish nuqtasidan yo'nalishi bo'ylab o'tuvchi to'g'ri chiziq
+kuchning **ta'sir chizig'i** deb ataladi.
+
+Quyidagi chizmada kuchning uchta elementini alohida o'zgartirib ko'rish
+mumkin. Namunalar tugmalari real masalalarda uchraydigan kuchlarni
+ko'rsatadi.
+
+<ForceAnatomy />
+
+<Tarif nomi="Kuchlar sistemasi" raqam="1.3">
+
+Jismga bir vaqtda ta'sir qiluvchi kuchlar majmuasi **kuchlar sistemasi**
+deyiladi. Agar ikkita sistema jismga bir xil mexanik ta'sir ko'rsatsa, ular
+**ekvivalent** deb ataladi. Jismni muvozanat holatiga keltiruvchi sistema
+**muvozanatlashgan** sistema deyiladi.
+
+</Tarif>
+
+## Statika aksiomalari
+
+Aksiomalar — tajriba orqali tasdiqlangan, isbotsiz qabul qilinadigan da'volar.
+Statikaning butun nazariyasi shu beshta aksiomaga tayanadi.
+
+<Aksioma nomi="Ikki kuch aksiomasi" raqam="I">
+
+Erkin qattiq jism ikkita kuch ta'sirida muvozanatda bo'lishi uchun zarur va
+yetarli shart — bu kuchlarning modul jihatdan teng, bitta to'g'ri chiziq
+bo'ylab va qarama-qarshi tomonga yo'nalgan bo'lishidir:
+
+$$
+\overrightarrow{F_1} = -\overrightarrow{F_2}
+$$
+
+</Aksioma>
+
+<Aksioma nomi="Muvozanatlashgan sistemani qo'shish aksiomasi" raqam="II">
+
+Jismga ta'sir qiluvchi kuchlar sistemasiga muvozanatlashgan kuchlar
+sistemasini qo'shish yoki undan chiqarib tashlash jismning holatini
+o'zgartirmaydi.
+
+</Aksioma>
+
+<Natija nomi="Kuchni ta'sir chizig'i bo'ylab ko'chirish">
+
+Qattiq jismga qo'yilgan kuchni uning ta'sir chizig'i bo'ylab ixtiyoriy
+nuqtaga ko'chirish mumkin — bunda jismning muvozanat holati o'zgarmaydi.
+Demak, **qattiq jism statikasida kuch — sirpanuvchi vektor**.
+
+</Natija>
+
+<Isbot>
+
+$A$ nuqtaga qo'yilgan $\overrightarrow{F}$ kuch berilgan bo'lsin. Uning
+ta'sir chizig'idagi $B$ nuqtaga ikkita muvozanatlashgan kuchni qo'yamiz:
+
+$$
+\overrightarrow{F'} = \overrightarrow{F}, \qquad
+\overrightarrow{F''} = -\overrightarrow{F}
+$$
+
+II aksiomaga ko'ra bu jismning holatini o'zgartirmadi. Endi
+$\overrightarrow{F}$ va $\overrightarrow{F''}$ kuchlarga e'tibor beramiz:
+ular modul jihatdan teng, bitta chiziq bo'ylab va qarama-qarshi yo'nalgan,
+demak I aksiomaga ko'ra muvozanatlashgan sistema tashkil etadi. Ularni
+chiqarib tashlaymiz.
+
+Natijada $B$ nuqtaga qo'yilgan $\overrightarrow{F'} = \overrightarrow{F}$
+kuch qoladi. Kuch $A$ dan $B$ ga ko'chdi, jismning holati esa o'zgarmadi.
+
+</Isbot>
+
+<Eslatma>
+Bu xossa faqat **qattiq jism** uchun o'rinli. Deformatsiyalanuvchi jismda
+kuchning qo'yilish nuqtasi muhim: sterjenni uchidan tortish va o'rtasidan
+tortish turlicha deformatsiya beradi.
+</Eslatma>
+
+<Aksioma nomi="Parallelogramm aksiomasi" raqam="III">
+
+Bir nuqtaga qo'yilgan ikkita kuch shu nuqtaga qo'yilgan bitta kuchga
+ekvivalent. Bu kuch berilgan kuchlar ustiga qurilgan parallelogrammning
+diagonali bilan ifodalanadi:
+
+$$
+\overrightarrow{R} = \overrightarrow{F_1} + \overrightarrow{F_2}
+$$
+
+</Aksioma>
+
+<Aksioma nomi="Ta'sir va aks ta'sir aksiomasi" raqam="IV">
+
+Ikki jismning bir-biriga ta'siri modul jihatdan teng, bitta to'g'ri chiziq
+bo'ylab va qarama-qarshi tomonga yo'nalgan bo'ladi.
+
+</Aksioma>
+
+<Eslatma>
+Ta'sir va aks ta'sir kuchlari **turli jismlarga** qo'yiladi, shuning uchun
+ular muvozanatlashgan sistema tashkil etmaydi. Bu eng ko'p uchraydigan
+xatolardan biri.
+</Eslatma>
+
+<Aksioma nomi="Qotirish aksiomasi" raqam="V">
+
+Deformatsiyalanuvchi jism muvozanatda bo'lsa, uni qotirilgan (absolyut
+qattiq) deb hisoblaganda ham muvozanat buzilmaydi.
+
+</Aksioma>
+
+Bu aksioma statika natijalarini real konstruksiyalarga qo'llash imkonini
+beradi: avval jism qattiq deb hisoblanadi va reaksiyalar topiladi, keyin
+deformatsiyalar alohida hisoblanadi.
+
+## Bog'lanishlar va reaksiyalar
+
+<Tarif nomi="Erkin va erkin bo'lmagan jism" raqam="1.4">
+
+Fazoda ixtiyoriy ko'chishi mumkin bo'lgan jism **erkin** deb ataladi.
+Ko'chishlariga cheklov qo'yilgan jism **erkin bo'lmagan** jism deyiladi.
+
+</Tarif>
+
+<Tarif nomi="Bog'lanish va uning reaksiyasi" raqam="1.5">
+
+Jismning ko'chishiga cheklov qo'yuvchi jismlar **bog'lanishlar** deb ataladi.
+Bog'lanish jismga ta'sir qiluvchi kuch **bog'lanish reaksiyasi** deyiladi.
+
+</Tarif>
+
+Reaksiyaning yo'nalishi bo'yicha umumiy qoida bor: **reaksiya bog'lanish
+to'sqinlik qilayotgan ko'chish yo'nalishiga qarama-qarshi yo'naladi.** Bu
+qoida barcha bog'lanish turlari uchun ishlaydi va uni yodlashdan ko'ra
+tushunish afzal.
+
+Jismga ta'sir qiluvchi kuchlar ikki turga bo'linadi:
+
+- **Aktiv kuchlar** — jismni harakatga keltirishga intiladi. Ularning
+  qiymati oldindan ma'lum: og'irlik, yuk, bosim.
+- **Reaktiv kuchlar** (bog'lanish reaksiyalari) — aktiv kuchlarga javoban
+  paydo bo'ladi. Ularning qiymati oldindan noma'lum va masala yechish
+  natijasida topiladi.
+
+### Bog'lanish turlari
+
+Quyidagi chizmada asosiy bog'lanish turlari va ularning reaksiyalari
+keltirilgan. Har birini tanlab, sxemasi va noma'lumlar sonini ko'rish mumkin.
+
+<SupportTypes />
+
+Noma'lumlar soni masalaning yechilishi mumkinligini oldindan baholashga
+imkon beradi. Yassi masalada uchtagacha noma'lum topiladi; agar bog'lanishlar
+undan ko'p noma'lum bersa, masala **statik aniqlanmas** bo'ladi.
+
+## Bog'lanishlardan ozod qilish prinsipi
+
+<Teorema nomi="Bog'lanishlardan ozod qilish prinsipi" raqam="1.1">
+
+Erkin bo'lmagan jismning muvozanatini o'rganishda bog'lanishlarni fikran
+olib tashlab, ularning o'rniga mos reaksiyalarni qo'yish mumkin. Bunda jism
+erkin deb qaraladi va unga erkin jism uchun o'rinli barcha muvozanat
+shartlari qo'llaniladi.
+
+</Teorema>
+
+Bu prinsip statikaning eng muhim ish quroli. Aynan shu asosda **erkin jism
+diagrammasi** tuziladi.
+
+<Tarif nomi="Erkin jism diagrammasi" raqam="1.6">
+
+Bog'lanishlardan ozod qilingan jismning barcha aktiv kuchlar va bog'lanish
+reaksiyalari qo'yilgan sxemasi **erkin jism diagrammasi** deb ataladi.
+
+</Tarif>
+
+### Diagramma tuzish tartibi
+
+1. Ko'rilayotgan jism yoki tugun ajratib olinadi va alohida chiziladi.
+2. Barcha **aktiv kuchlar** qo'yiladi: og'irlik, yuklar, berilgan kuchlar.
+3. Har bir bog'lanish olib tashlanadi va o'rniga **reaksiya** qo'yiladi.
+   Yo'nalishi ma'lum bo'lsa — aniq qo'yiladi; noma'lum bo'lsa —
+   tashkil etuvchilarga yoyiladi.
+4. Koordinata sistemasi tanlanadi va ishora konvensiyasi belgilanadi.
+5. Noma'lumlar soni sanaladi va mustaqil tenglamalar soni bilan
+   solishtiriladi.
+
+<Eslatma>
+Erkin jism diagrammasida **faqat tashqi kuchlar** ko'rsatiladi. Jismning
+ichki kuchlari qarama-qarshi juftliklar sifatida o'zaro yo'qoladi va
+diagrammaga kirmaydi.
+</Eslatma>
+
+## Amaliy tatbiqlar
+
+**Ko'prik tayanchlari.** Bir uchi sharnirli-qo'zg'almas, ikkinchisi rolikli
+qilib loyihalanadi. Sabab: harorat o'zgarganda ko'prik uzunligi o'zgaradi, va
+agar ikkala uchi ham qat'iy bog'langan bo'lsa, konstruksiyada juda katta
+qo'shimcha kuchlanishlar paydo bo'ladi.
+
+**Konsol balka.** Devorga o'rnatilgan kronshteyn qistirma sifatida
+modellashtiriladi: uchta noma'lum, shundan biri reaktiv moment. Aynan shu
+moment kronshteynni devordan sug'urib chiqarishga intiladi va mahkamlash
+boltlarini hisoblashda hal qiluvchi bo'ladi.
+
+**Kran arqoni.** Tros faqat cho'zilishga ishlaydi — bu ipli bog'lanishning
+klassik holati. Shuning uchun reaksiyaning yo'nalishi oldindan ma'lum va bu
+masalani sezilarli soddalashtiradi.
+
+<Eslatma>
+Keltirilgan modellar o'quv xarakteriga ega. Real konstruksiyalarni
+hisoblashda foydalanilmasin; bunday hisoblar sertifikatlangan muhandis
+tomonidan bajarilishi va amaldagi normativ hujjatlarga muvofiq bo'lishi
+shart.
+</Eslatma>
+
+## Mustahkamlash mashqlari
+
+<Exercise type="choice" label="1-mashq · reaksiya yo'nalishi">
+
+<Question>
+Silliq gorizontal sirtda turgan sharga faqat og'irlik ta'sir qiladi.
+Sirtning reaksiyasi qanday yo'naladi?
+</Question>
+
+<Choice correct>
+Vertikal yuqoriga, sirtga perpendikulyar
+</Choice>
+
+<Choice why="Bog'lanish reaksiyasi u to'sqinlik qilayotgan ko'chishga qarama-qarshi yo'naladi. Sirt sharning pastga tushishiga to'sqinlik qiladi.">
+Vertikal pastga, og'irlik bilan bir tomonga
+</Choice>
+
+<Choice why="Silliq sirt ishqalanishsiz deb qaraladi, shuning uchun gorizontal tashkil etuvchi paydo bo'lmaydi.">
+Gorizontal yo'nalishda
+</Choice>
+
+<Solution>
+Silliq sirt jismning faqat sirtga botishiga to'sqinlik qiladi. Reaksiya
+urinma tekislikka perpendikulyar bo'lib, har doim jism tomon yo'naladi.
+Sirt jismni tortmaydi — faqat itaradi.
+</Solution>
+
+</Exercise>
+
+<Exercise type="numeric" answer={3} tolerance={0} unit="ta" label="2-mashq · noma'lumlar soni">
+
+<Question>
+Balkaning chap uchi qistirma bilan devorga o'rnatilgan, o'ng uchi erkin.
+Bog'lanish reaksiyalarining noma'lum tashkil etuvchilari nechta?
+</Question>
+
+<Hint>
+Qistirma jismning na siljishiga, na burilishiga yo'l qo'yadi. Har bir
+to'sqinlik qilingan ko'chish turi bittadan noma'lum beradi.
+</Hint>
+
+<Solution>
+Qistirma uchta ko'chishga to'sqinlik qiladi: gorizontal siljish, vertikal
+siljish va burilish. Ularning har biriga bittadan reaksiya mos keladi:
+
+$$
+R_x, \qquad R_y, \qquad M
+$$
+
+Erkin uch esa hech qanday reaksiya bermaydi. Demak jami **uchta** noma'lum.
+
+Yassi masalada mustaqil tenglamalar soni ham uchta, shuning uchun bunday
+masala statik aniqlanadigan bo'ladi.
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="3-mashq · ta'sir va aks ta'sir">
+
+<Question>
+Stol ustida turgan kitobga og'irlik kuchi $G$ ta'sir qiladi, stol esa unga
+$N$ reaksiya bilan javob beradi. $G$ va $N$ kuchlari ta'sir va aks ta'sir
+juftligini tashkil etadimi?
+</Question>
+
+<Choice why="Ta'sir va aks ta'sir kuchlari har doim TURLI jismlarga qo'yiladi. Bu yerda ikkala kuch ham kitobga qo'yilgan.">
+Ha, chunki ular teng va qarama-qarshi
+</Choice>
+
+<Choice correct>
+Yo'q, chunki ikkala kuch ham kitobga qo'yilgan
+</Choice>
+
+<Choice why="Kuchlarning kattaligi bu yerda muhim emas — masala ularning qaysi jismga qo'yilganida.">
+Yo'q, chunki ularning kattaligi har xil
+</Choice>
+
+<Solution>
+$G$ va $N$ modul jihatdan teng va qarama-qarshi yo'nalgan, lekin ikkalasi
+ham **bitta jismga** — kitobga qo'yilgan. Demak ular muvozanatlashgan
+sistema tashkil etadi, ta'sir va aks ta'sir juftligi emas.
+
+Haqiqiy juftliklar boshqacha:
+
+- Yer kitobni $G$ kuch bilan tortadi — kitob Yerni $G$ kuch bilan tortadi
+- Stol kitobga $N$ kuch bilan ta'sir qiladi — kitob stolga $N$ kuch bilan
+  bosadi
+
+Har bir juftlikda kuchlar **turli jismlarga** qo'yilgan.
+</Solution>
+
+</Exercise>
+
+## Atamalar
+
+| O'zbekcha | Ruscha | Inglizcha |
+|---|---|---|
+| Absolyut qattiq jism | Абсолютно твёрдое тело | Rigid body |
+| Kuch | Сила | Force |
+| Ta'sir chizig'i | Линия действия | Line of action |
+| Kuchlar sistemasi | Система сил | Force system |
+| Ekvivalent sistemalar | Эквивалентные системы | Equivalent systems |
+| Bog'lanish | Связь | Constraint |
+| Bog'lanish reaksiyasi | Реакция связи | Constraint reaction |
+| Aktiv kuch | Активная сила | Active force |
+| Erkin jism diagrammasi | Схема свободного тела | Free body diagram |
+| Sirpanuvchi vektor | Скользящий вектор | Sliding vector |
+| Sharnirli-qo'zg'almas tayanch | Неподвижная шарнирная опора | Pin support |
+| Sharnirli-harakatlanuvchi tayanch | Подвижная шарнирная опора | Roller support |
+| Qistirma | Заделка | Fixed support |
+| Statik aniqlanmas | Статически неопределимая | Statically indeterminate |

@@ -480,6 +480,718 @@ a { color: inherit; text-decoration: none; }
     transition-duration: 0.01ms !important;
   }
 }
+/* ============================================================
+   SIMULYATSIYALAR
+   Bu blok globals.css fayliga, @media bloklaridan OLDIN qo'yiladi.
+   ============================================================ */
+
+.sim {
+  margin: 24px 0 28px;
+  /* dars ustunidan kengroq — chizmalar joyi bo'lsin */
+  width: calc(100% + 96px);
+  margin-left: -48px;
+}
+
+.sim .cols {
+  display: grid;
+  grid-template-columns: 254px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.sim .cols.narrow {
+  grid-template-columns: 254px minmax(0, 580px);
+}
+
+/* ---------- boshqaruv paneli ---------- */
+.panel {
+  border: 1px solid var(--color-rule);
+  background: #fff;
+  padding: 18px;
+}
+
+.panel h5 {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--color-ink40);
+  margin: 0 0 16px;
+  text-transform: uppercase;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--color-hair);
+}
+
+.fld { margin-bottom: 17px; }
+.fld:last-child { margin-bottom: 0; }
+
+.lab {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.lab .nm { font-family: var(--font-serif); }
+.lab .nm i { font-style: italic; }
+.lab .nm sub { font-size: 0.66em; font-style: italic; }
+
+.val {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-ink60);
+}
+
+.tag {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 8px;
+  vertical-align: 0.06em;
+}
+
+/* ---------- slayder ---------- */
+.panel input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 22px;
+  background: transparent;
+  margin: 0;
+  cursor: pointer;
+}
+.panel input[type="range"]::-webkit-slider-runnable-track {
+  height: 2px;
+  background: var(--color-grid);
+}
+.panel input[type="range"]::-moz-range-track {
+  height: 2px;
+  background: var(--color-grid);
+}
+.panel input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  margin-top: -5.5px;
+  background: var(--color-ink);
+  border: 0;
+  border-radius: 0;
+  transform: rotate(45deg);
+}
+.panel input[type="range"]::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  background: var(--color-ink);
+  border: 0;
+  border-radius: 0;
+}
+
+/* ---------- namunaviy holatlar ---------- */
+.presets {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-hair);
+}
+
+.presets p {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  color: var(--color-ink40);
+  margin: 0 0 10px;
+  text-transform: uppercase;
+}
+
+.panel .btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font-family: var(--font-serif);
+  font-size: 15.5px;
+  padding: 9px 11px;
+  margin-bottom: 6px;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  border: 1px solid var(--color-hair);
+  cursor: pointer;
+  transition: border-color 0.12s;
+}
+.panel .btn:hover { border-color: var(--color-ink40); background: #fff; }
+.panel .btn[aria-pressed="true"] {
+  border-color: var(--color-ink);
+  background: #fff;
+  font-weight: 600;
+}
+
+/* ---------- chizmalar ---------- */
+.sim .plots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.sim .plots.wide { grid-template-columns: 1.35fr 1fr; }
+.sim .plots.one { grid-template-columns: 1fr; }
+
+.sim .plot {
+  border: 1px solid var(--color-rule);
+  background: #fff;
+  margin: 0;
+}
+
+.sim .plot figcaption { padding: 12px 15px 9px; }
+
+.sim .cap {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  color: var(--color-ink40);
+  text-transform: uppercase;
+}
+
+.sim .note {
+  display: block;
+  font-size: 15px;
+  color: var(--color-ink60);
+  margin-top: 4px;
+}
+
+.sim svg { display: block; width: 100%; height: auto; }
+
+/* ---------- natija kataklari ---------- */
+.out {
+  margin-top: 16px;
+  border: 1px solid var(--color-rule);
+  background: #fff;
+  display: grid;
+}
+.out.cols-2 { grid-template-columns: 1fr 1fr; }
+.out.cols-3 { grid-template-columns: 1fr 1fr 1fr; }
+
+.out .cell {
+  padding: 14px 16px;
+  border-right: 1px solid var(--color-hair);
+}
+.out .cell:last-child { border-right: 0; }
+
+.out .k {
+  font-size: 14.5px;
+  color: var(--color-ink60);
+  margin: 0 0 5px;
+}
+.out .k i { font-style: italic; }
+.out .k sub { font-size: 0.7em; font-style: italic; }
+
+.out .n {
+  font-family: var(--font-mono);
+  font-size: 23px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+}
+
+/* ---------- holat izohi ---------- */
+.state {
+  margin-top: 14px;
+  padding: 14px 17px;
+  background: #fff;
+  border: 1px solid var(--color-rule);
+  border-left: 3px solid var(--color-rule);
+  font-size: 16.5px;
+}
+.state b { font-family: var(--font-sans); font-weight: 600; }
+.state sub { font-size: 0.7em; }
+.state.tone-force { border-left-color: var(--color-force); }
+.state.tone-reaction { border-left-color: var(--color-reaction); }
+.state.tone-result { border-left-color: var(--color-result); }
+
+/* ---------- jonli hisob ---------- */
+.work {
+  margin-top: 16px;
+  border: 1px solid var(--color-rule);
+  background: #fff;
+  padding: 16px 18px;
+}
+
+.work h6 {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  color: var(--color-ink40);
+  margin: 0 0 11px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.work .sys {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: auto;
+}
+
+.work .ln {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  align-items: center;
+  column-gap: 0.5em;
+  margin-bottom: 8px;
+  white-space: nowrap;
+}
+.work .ln:last-child { margin-bottom: 0; }
+.work .lh { text-align: right; }
+.work .rl { color: var(--color-ink60); }
+.work i { font-style: italic; }
+.work sub { font-size: 0.66em; font-style: italic; }
+.work b { color: var(--color-reaction); font-weight: 600; }
+
+/* ---------- telefon ---------- */
+@media (max-width: 1024px) {
+  .sim { width: 100%; margin-left: 0; }
+  .sim .cols,
+  .sim .cols.narrow,
+  .sim .plots,
+  .sim .plots.wide { grid-template-columns: 1fr; }
+  .out.cols-2,
+  .out.cols-3 { grid-template-columns: 1fr; }
+  .out .cell {
+    border-right: 0;
+    border-bottom: 1px solid var(--color-hair);
+  }
+  .out .cell:last-child { border-bottom: 0; }
+}
+
+/* ============================================================
+   JONLI SXEMALAR — tortiladigan tutqich
+   Bu qatorlarni globals.css dagi .sim bo'limiga qo'shing.
+   ============================================================ */
+
+/* ============================================================
+   OCHISH / YOPISH BLOKI
+   globals.css ga, @media bloklaridan OLDIN qo'shiladi.
+   ============================================================ */
+
+.reveal {
+  margin: 16px 0;
+}
+
+.reveal-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.reveal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 15.5px;
+  padding: 9px 16px;
+  border: 1px solid var(--color-rule);
+  background: #fff;
+  color: var(--color-ink60);
+  cursor: pointer;
+  border-radius: 0;
+  transition: border-color 0.12s, color 0.12s;
+}
+.reveal-btn:hover {
+  border-color: var(--color-ink);
+  color: var(--color-ink);
+}
+
+.reveal-mark {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  line-height: 1;
+  width: 13px;
+  text-align: center;
+  color: var(--color-ink40);
+}
+.reveal-btn:hover .reveal-mark { color: var(--color-ink); }
+
+.reveal.is-open .reveal-btn {
+  border-color: var(--color-ink);
+  color: var(--color-ink);
+}
+
+.reveal-note {
+  font-size: 14.5px;
+  color: var(--color-ink40);
+}
+
+.reveal-body { margin-top: 14px; }
+
+/* natija kataklari ochilganda tepadagi bo'shliq kerak emas */
+.reveal .out { margin-top: 12px; }
+
+/* ============================================================
+   SEGMENT TUGMA — chizma ustidagi rejim almashtirgich
+   ============================================================ */
+
+.plot-toolbar {
+  padding: 0 15px 12px;
+}
+
+.seg {
+  display: inline-flex;
+  border: 1px solid var(--color-rule);
+}
+
+.seg-btn {
+  font-family: var(--font-serif);
+  font-size: 14.5px;
+  padding: 7px 14px;
+  background: var(--color-paper);
+  color: var(--color-ink60);
+  border: 0;
+  border-right: 1px solid var(--color-hair);
+  cursor: pointer;
+}
+.seg-btn:last-child { border-right: 0; }
+.seg-btn:hover { color: var(--color-ink); }
+.seg-btn[aria-pressed="true"] {
+  background: var(--color-ink);
+  color: #fff;
+}
+
+/* ============================================================
+   JONLI SXEMALAR
+   ============================================================ */
+
+.drag-tip {
+  margin: 16px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-hair);
+  font-size: 14.5px;
+  line-height: 1.45;
+  color: var(--color-ink40);
+}
+
+.sim svg {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+
+/* ============================================================
+   MASHQLAR
+   Bu blok globals.css fayliga, @media bloklaridan OLDIN qo'yiladi.
+   ============================================================ */
+
+.ex {
+  background: #fff;
+  border: 1px solid var(--color-rule);
+  border-left: 3px solid var(--color-grid);
+  padding: 20px 22px;
+  margin: 0 0 16px;
+  transition: border-left-color 0.15s;
+}
+
+.ex.tone-result { border-left-color: var(--color-result); }
+.ex.tone-reaction { border-left-color: var(--color-reaction); }
+.ex.tone-force { border-left-color: var(--color-force); }
+
+.ex-label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  color: var(--color-ink40);
+  text-transform: uppercase;
+  margin: 0 0 12px;
+}
+
+/* ------------------------------------------------------------
+   JOYLASHUV TARTIBI
+
+   MDX faylda bo'limlar qanday tartibda yozilishidan qat'i nazar,
+   ekranda quyidagi tartibda ko'rinadi:
+   savol → variantlar → javob maydoni → ishora → yechim → javob
+   ------------------------------------------------------------ */
+.ex-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.ex-question { order: 1; }
+.ex-opt      { order: 2; }
+.ex-controls { order: 3; }
+.ex-hint     { order: 4; }
+.ex-solution { order: 5; }
+.ex-answer   { order: 6; }
+
+.ex-question > :last-child { margin-bottom: 0; }
+.ex-question p { margin: 0 0 10px; }
+
+/* ---------- javob maydoni ---------- */
+.ex-controls { margin-top: 14px; }
+
+.ex-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.ex-row input[type="text"] {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  padding: 10px 12px;
+  width: 132px;
+  border: 1px solid var(--color-rule);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  border-radius: 0;
+}
+
+.ex-unit {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 16px;
+  color: var(--color-ink60);
+}
+
+.ex-check {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 15.5px;
+  padding: 10px 20px;
+  border: 1px solid var(--color-ink);
+  background: var(--color-ink);
+  color: #fff;
+  cursor: pointer;
+  border-radius: 0;
+}
+.ex-check:hover { background: #0c141f; }
+
+.ex-ghost {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 15px;
+  padding: 10px 16px;
+  border: 1px solid var(--color-rule);
+  background: transparent;
+  color: var(--color-ink60);
+  cursor: pointer;
+  border-radius: 0;
+}
+.ex-ghost:hover { border-color: var(--color-ink); color: var(--color-ink); }
+
+.ex-reveal { margin-top: 12px; align-self: flex-start; }
+
+/* ---------- xabarlar ---------- */
+.ex-msg {
+  margin: 12px 0 0;
+  font-size: 16.5px;
+  color: var(--color-ink60);
+}
+.ex-msg b { font-family: var(--font-sans); font-weight: 600; }
+.ex-msg.is-ok b { color: var(--color-result); }
+.ex-msg.is-close b { color: var(--color-reaction); }
+.ex-msg.is-wrong b { color: var(--color-force); }
+
+/* ---------- ishora va yechim ---------- */
+.ex-block {
+  margin-top: 15px;
+  padding: 15px 17px;
+  background: var(--color-paper);
+  border-left: 2px solid var(--color-grid);
+}
+
+.ex-block p { margin: 0 0 10px; }
+.ex-block > :last-child { margin-bottom: 0; }
+
+.ex-block-head {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-ink40);
+  margin: 0 0 10px !important;
+}
+
+.ex-hint { border-left-color: var(--color-reaction); }
+.ex-solution { border-left-color: var(--color-result); }
+
+/* yechim ichidagi formulalar ramkasiz */
+.ex-block .katex-display {
+  background: transparent;
+  border: 0;
+  padding: 8px 0;
+  margin: 0 0 10px;
+}
+
+.ex-answer {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-result);
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-hair);
+}
+
+/* ---------- tanlovli javob ---------- */
+.ex-opt {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  gap: 12px;
+  align-items: baseline;
+  width: 100%;
+  text-align: left;
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  line-height: 1.5;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  background: var(--color-paper);
+  border: 1px solid var(--color-hair);
+  color: var(--color-ink);
+  cursor: pointer;
+  border-radius: 0;
+}
+.ex-opt:hover { border-color: var(--color-ink40); }
+
+.ex-opt-mark {
+  width: 12px;
+  height: 12px;
+  border: 1.5px solid var(--color-ink40);
+  border-radius: 50%;
+  display: inline-block;
+  transform: translateY(2px);
+}
+
+.ex-opt.is-correct {
+  border-color: var(--color-result);
+  background: #fff;
+}
+.ex-opt.is-correct .ex-opt-mark {
+  border-color: var(--color-result);
+  background: var(--color-result);
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+.ex-opt.is-wrong {
+  border-color: var(--color-force);
+  background: #fff;
+}
+.ex-opt.is-wrong .ex-opt-mark {
+  border-color: var(--color-force);
+  background: var(--color-force);
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+/* tanlanmagan, lekin to'g'ri variant — javobdan keyin ko'rsatiladi */
+.ex-opt.is-answer {
+  border-color: var(--color-result);
+  border-style: dashed;
+}
+
+/* ============================================================
+   NAZARIY BLOKLAR — ta'rif, aksioma, teorema, isbot
+   Bu blok globals.css fayliga, @media bloklaridan OLDIN qo'yiladi.
+   ============================================================ */
+
+.blk {
+  margin: 0 0 20px;
+  padding: 18px 20px;
+  background: #fff;
+  border: 1px solid var(--color-rule);
+  border-left: 3px solid var(--color-ink);
+  position: relative;
+}
+
+.blk-head {
+  margin: 0 0 10px !important;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.blk-kind {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-ink40);
+}
+
+.blk-no {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-ink40);
+}
+
+.blk-name {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 17px;
+  color: var(--color-ink);
+}
+
+.blk-body > :last-child { margin-bottom: 0 !important; }
+.blk-body p { margin: 0 0 12px; }
+
+/* blok ichidagi formulalar ramkasiz — blokning o'zi ramka */
+.blk .katex-display {
+  background: transparent;
+  border: 0;
+  padding: 10px 0;
+  margin: 0 0 12px;
+}
+
+/* ---------- turlar ---------- */
+
+/* Ta'rif — asosiy, qora chekka */
+.blk-tarif { border-left-color: var(--color-ink); }
+
+/* Aksioma — isbotsiz qabul qilinadi */
+.blk-aksioma {
+  border-left-color: var(--color-ink40);
+  border-left-style: double;
+  border-left-width: 4px;
+}
+
+/* Teorema — ko'k, kursivda */
+.blk-teorema { border-left-color: var(--color-reaction); }
+.blk-teorema .blk-body { font-style: italic; }
+.blk-teorema .blk-body strong { font-style: normal; }
+.blk-teorema .blk-name { color: var(--color-reaction); }
+
+/* Isbot — fonsiz, yengil */
+.blk-isbot {
+  background: transparent;
+  border: 0;
+  border-left: 1px solid var(--color-rule);
+  padding: 4px 0 4px 20px;
+  margin-top: -8px;
+}
+.blk-isbot .blk-head { margin-bottom: 8px !important; }
+
+.blk-end {
+  display: block;
+  text-align: right;
+  color: var(--color-ink40);
+  font-size: 15px;
+  margin-top: -8px;
+}
+
+/* Natija — yashil, xulosa */
+.blk-natija { border-left-color: var(--color-result); }
+.blk-natija .blk-name { color: var(--color-result); }
+
+/* Eslatma — qizil, ogohlantirish */
+.blk-eslatma {
+  border-left-color: var(--color-force);
+  font-size: 16.5px;
+  color: var(--color-ink60);
+}
 
 /* ============================================================
    TELEFON
@@ -516,4 +1228,515 @@ a { color: inherit; text-decoration: none; }
   .topic-row.is-soon { grid-template-columns: 36px 1fr; }
   .topic-arrow, .topic-flag { display: none; }
   .top-bar { flex-wrap: wrap; }
+}
+/* ============================================================
+   PEDAGOGIK BLOKLAR
+   globals.css ga, @media bloklaridan OLDIN qo'shiladi.
+   ============================================================ */
+
+/* ---------- umumiy sarlavha uslubi ---------- */
+.guess-kind,
+.mistake-kind,
+.derive-kind,
+.check-kind {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-ink40);
+  margin: 0 0 12px !important;
+}
+
+/* ============================================================
+   TAXMIN
+   ============================================================ */
+.guess {
+  background: #fff;
+  border: 1px solid var(--color-rule);
+  border-left: 3px solid var(--color-ink);
+  padding: 20px 22px;
+  margin: 0 0 22px;
+}
+
+.guess-q {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 19px;
+  line-height: 1.4;
+  margin: 0 0 16px !important;
+}
+
+.guess-opts { display: block; margin-bottom: 4px; }
+
+.guess-opt {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  line-height: 1.45;
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  background: var(--color-paper);
+  border: 1px solid var(--color-hair);
+  color: var(--color-ink);
+  cursor: pointer;
+  border-radius: 0;
+}
+.guess-opt:hover { border-color: var(--color-ink40); }
+.guess-opt.is-correct { border-color: var(--color-result); background: #fff; }
+.guess-opt.is-wrong { border-color: var(--color-force); background: #fff; }
+.guess-opt.is-answer { border-color: var(--color-result); border-style: dashed; }
+
+.guess-verdict {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 16.5px;
+  margin: 14px 0 8px !important;
+}
+.guess-verdict.is-ok { color: var(--color-result); }
+.guess-verdict.is-wrong { color: var(--color-force); }
+
+.guess-note {
+  font-size: 16.5px;
+  color: var(--color-ink60);
+  margin: 0 0 4px !important;
+}
+
+.guess-locked {
+  font-size: 14.5px;
+  color: var(--color-ink40);
+  margin: 12px 0 0 !important;
+  padding-top: 12px;
+  border-top: 1px dashed var(--color-hair);
+}
+
+.guess-body { margin-top: 18px; }
+.guess-body .sim { margin-top: 0; }
+
+/* ============================================================
+   TIPIK XATO
+   ============================================================ */
+.mistake {
+  background: #fff;
+  border: 1px solid var(--color-rule);
+  border-left: 3px solid var(--color-force);
+  padding: 18px 20px;
+  margin: 0 0 20px;
+}
+
+.mistake-claim {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.45;
+  color: var(--color-force);
+  margin: 0 0 14px !important;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--color-hair);
+}
+
+.mistake-body > :last-child { margin-bottom: 0 !important; }
+.mistake-body p { margin: 0 0 12px; }
+.mistake-body .katex-display {
+  background: transparent;
+  border: 0;
+  padding: 8px 0;
+  margin: 0 0 12px;
+}
+
+/* ============================================================
+   QADAMLI CHIQARISH
+   ============================================================ */
+.derive {
+  background: #fff;
+  border: 1px solid var(--color-rule);
+  border-left: 3px solid var(--color-reaction);
+  padding: 20px 22px;
+  margin: 0 0 20px;
+}
+
+.derive-list {
+  list-style: none;
+  counter-reset: qadam;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.derive-step {
+  counter-increment: qadam;
+  position: relative;
+  padding-left: 38px;
+  padding-bottom: 18px;
+  margin-bottom: 0 !important;
+  border-left: 1px solid var(--color-hair);
+  margin-left: 11px;
+}
+.derive-step:last-child { border-left-color: transparent; padding-bottom: 0; }
+
+.derive-step::before {
+  content: counter(qadam);
+  position: absolute;
+  left: -11px;
+  top: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1.5px solid var(--color-reaction);
+  color: var(--color-reaction);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.derive-why {
+  font-size: 16.5px;
+  color: var(--color-ink60);
+  margin: 0 0 8px !important;
+  padding-top: 1px;
+}
+
+.derive-math > :last-child { margin-bottom: 0 !important; }
+.derive-math .katex-display {
+  background: var(--color-paper);
+  border: 0;
+  border-left: 2px solid var(--color-grid);
+  padding: 14px 16px;
+  margin: 0 0 10px;
+}
+
+/* ============================================================
+   TEKSHIRUV
+   ============================================================ */
+.check {
+  background: var(--color-paper);
+  border: 1px solid var(--color-hair);
+  border-left: 3px solid var(--color-grid);
+  padding: 16px 18px;
+  margin: 0 0 22px;
+}
+.check.is-ok { border-left-color: var(--color-result); }
+.check.is-wrong { border-left-color: var(--color-force); }
+
+.check-q {
+  font-size: 17px;
+  line-height: 1.45;
+  margin: 0 0 12px !important;
+}
+
+.check-opts { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.check-opt {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  padding: 9px 14px;
+  background: #fff;
+  border: 1px solid var(--color-hair);
+  color: var(--color-ink);
+  cursor: pointer;
+  border-radius: 0;
+}
+.check-opt:hover { border-color: var(--color-ink40); }
+.check-opt.is-correct { border-color: var(--color-result); font-weight: 600; }
+.check-opt.is-wrong { border-color: var(--color-force); }
+.check-opt.is-answer { border-color: var(--color-result); border-style: dashed; }
+
+.check-body {
+  margin-top: 14px;
+  padding-top: 13px;
+  border-top: 1px solid var(--color-hair);
+  font-size: 16.5px;
+}
+.check-body > :last-child { margin-bottom: 0 !important; }
+.check-body p { margin: 0 0 10px; }
+.check-body .katex-display {
+  background: #fff;
+  border: 0;
+  padding: 8px 0;
+  margin: 0 0 10px;
+}
+/* ============================================================
+   PEDAGOGIK BLOKLAR
+   globals.css ga, @media bloklaridan OLDIN qo'shiladi.
+   ============================================================ */
+
+.guess-kind,
+.check-kind,
+.core-kind {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-ink40);
+  margin: 0 0 12px !important;
+}
+
+/* ============================================================
+   TAXMIN
+   ============================================================ */
+.guess {
+  background: #fff;
+  border: 1px solid var(--color-rule);
+  border-left: 3px solid var(--color-ink);
+  padding: 20px 22px;
+  margin: 0 0 22px;
+}
+
+.guess-q {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 19px;
+  line-height: 1.4;
+  margin: 0 0 16px !important;
+}
+
+.guess-opt {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  line-height: 1.45;
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  background: var(--color-paper);
+  border: 1px solid var(--color-hair);
+  color: var(--color-ink);
+  cursor: pointer;
+  border-radius: 0;
+}
+.guess-opt:hover { border-color: var(--color-ink40); }
+.guess-opt.is-correct { border-color: var(--color-result); background: #fff; }
+.guess-opt.is-wrong { border-color: var(--color-force); background: #fff; }
+.guess-opt.is-answer { border-color: var(--color-result); border-style: dashed; }
+
+.guess-verdict {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 16.5px;
+  margin: 14px 0 8px !important;
+}
+.guess-verdict.is-ok { color: var(--color-result); }
+.guess-verdict.is-wrong { color: var(--color-force); }
+
+.guess-note { font-size: 16.5px; color: var(--color-ink60); margin: 0 !important; }
+
+.guess-locked {
+  font-size: 14.5px;
+  color: var(--color-ink40);
+  margin: 12px 0 0 !important;
+  padding-top: 12px;
+  border-top: 1px dashed var(--color-hair);
+}
+
+.guess-body { margin-top: 18px; }
+.guess-body .sim { margin-top: 0; }
+
+/* ============================================================
+   OCHILADIGAN BLOK
+   ============================================================ */
+.deep {
+  margin: 0 0 16px;
+  border: 1px solid var(--color-hair);
+  background: #fff;
+}
+
+.deep-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  padding: 14px 17px;
+  background: transparent;
+  border: 0;
+  border-left: 3px solid var(--color-grid);
+  cursor: pointer;
+  font-family: var(--font-serif);
+}
+.deep-head:hover { background: var(--color-paper); }
+
+.deep-mark {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  line-height: 1;
+  color: var(--color-ink40);
+  width: 12px;
+  flex: 0 0 auto;
+}
+
+.deep-text { flex: 1 1 auto; min-width: 0; }
+
+.deep-kind {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-ink40);
+  margin-bottom: 4px;
+}
+
+.deep-title {
+  display: block;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 1.35;
+  color: var(--color-ink);
+}
+
+.deep-size {
+  flex: 0 0 auto;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-ink40);
+}
+
+.deep-body {
+  padding: 4px 20px 20px 32px;
+  border-left: 3px solid var(--color-grid);
+}
+.deep-body > :last-child { margin-bottom: 0 !important; }
+.deep-body p { margin: 0 0 13px; }
+.deep-body .katex-display {
+  background: var(--color-paper);
+  border: 0;
+  border-left: 2px solid var(--color-grid);
+  padding: 14px 16px;
+  margin: 0 0 13px;
+}
+
+/* rang variantlari */
+.deep.tone-force .deep-head,
+.deep.tone-force .deep-body { border-left-color: var(--color-force); }
+.deep.tone-force .deep-title { color: var(--color-force); font-style: italic; }
+
+.deep.tone-reaction .deep-head,
+.deep.tone-reaction .deep-body { border-left-color: var(--color-reaction); }
+
+.deep.tone-result .deep-head,
+.deep.tone-result .deep-body { border-left-color: var(--color-result); }
+
+.deep-end {
+  text-align: right;
+  color: var(--color-ink40);
+  font-size: 15px;
+  margin: 0 !important;
+}
+
+/* ============================================================
+   QADAMLI CHIQARISH — ochilgan blok ichida
+   ============================================================ */
+.derive-list {
+  list-style: none;
+  counter-reset: qadam;
+  margin: 6px 0 0 !important;
+  padding: 0 !important;
+}
+
+.derive-step {
+  counter-increment: qadam;
+  position: relative;
+  padding-left: 34px;
+  padding-bottom: 18px;
+  margin-bottom: 0 !important;
+  border-left: 1px solid var(--color-hair);
+  margin-left: 10px;
+}
+.derive-step:last-child { border-left-color: transparent; padding-bottom: 0; }
+
+.derive-step::before {
+  content: counter(qadam);
+  position: absolute;
+  left: -10px;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1.5px solid var(--color-reaction);
+  color: var(--color-reaction);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.derive-why {
+  font-size: 16px;
+  color: var(--color-ink60);
+  margin: 0 0 8px !important;
+}
+.derive-math > :last-child { margin-bottom: 0 !important; }
+
+/* ============================================================
+   ASOSIY G'OYA
+   ============================================================ */
+.core {
+  background: var(--color-paper);
+  border: 1px solid var(--color-ink);
+  border-left-width: 3px;
+  padding: 18px 20px;
+  margin: 0 0 22px;
+}
+
+.core-body {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 19px;
+  line-height: 1.5;
+}
+.core-body > :last-child { margin-bottom: 0 !important; }
+.core-body p { margin: 0 0 10px; }
+
+/* ============================================================
+   TEKSHIRUV
+   ============================================================ */
+.check {
+  background: var(--color-paper);
+  border: 1px solid var(--color-hair);
+  border-left: 3px solid var(--color-grid);
+  padding: 16px 18px;
+  margin: 0 0 22px;
+}
+.check.is-ok { border-left-color: var(--color-result); }
+.check.is-wrong { border-left-color: var(--color-force); }
+
+.check-q { font-size: 17px; line-height: 1.45; margin: 0 0 12px !important; }
+
+.check-opts { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.check-opt {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  padding: 9px 14px;
+  background: #fff;
+  border: 1px solid var(--color-hair);
+  color: var(--color-ink);
+  cursor: pointer;
+  border-radius: 0;
+}
+.check-opt:hover { border-color: var(--color-ink40); }
+.check-opt.is-correct { border-color: var(--color-result); font-weight: 600; }
+.check-opt.is-wrong { border-color: var(--color-force); }
+.check-opt.is-answer { border-color: var(--color-result); border-style: dashed; }
+
+.check-body {
+  margin-top: 14px;
+  padding-top: 13px;
+  border-top: 1px solid var(--color-hair);
+  font-size: 16.5px;
+}
+.check-body > :last-child { margin-bottom: 0 !important; }
+.check-body p { margin: 0 0 10px; }
+.check-body .katex-display {
+  background: #fff;
+  border: 0;
+  padding: 8px 0;
+  margin: 0 0 10px;
 }

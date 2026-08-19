@@ -1,0 +1,293 @@
+# Nuqta kinematikasi. Harakatning berilish usullari. Traektoriya
+
+Statikada jismlar harakatsiz edi va biz kuchlar muvozanatini
+o'rgandik. Kinematika esa harakatning **geometriyasini** o'rganadi:
+jism qayerda, qanday tez va qaysi yo'nalishda harakat qiladi. Bunda
+harakatning sabablari — kuchlar — hisobga olinmaydi.
+
+## Asosiy tushunchalar
+
+<Tarif nomi="Moddiy nuqta" raqam="11.1">
+
+O'lchamlari ko'rilayotgan masala doirasida hisobga olinmaydigan jism
+**moddiy nuqta** deb ataladi.
+
+</Tarif>
+
+Bir jism turli masalalarda turlicha qaralishi mumkin. Yer quyosh
+atrofida aylanganda moddiy nuqta hisoblanadi; uning o'z o'qi atrofidagi
+aylanishini o'rganganda esa hajmli jism sifatida qaraladi.
+
+<Tarif nomi="Sanoq sistemasi" raqam="11.2">
+
+Harakat kuzatilayotgan jism va u bilan bog'langan koordinata sistemasi
+hamda vaqt hisoblagichi birgalikda **sanoq sistemasi** deb ataladi.
+
+</Tarif>
+
+<Eslatma>
+Harakat har doim **nisbiy**: u qaysi sanoq sistemasida kuzatilayotganiga
+bog'liq. Vagonda o'tirgan yo'lovchi vagonga nisbatan tinch holatda,
+perronga nisbatan esa harakatda bo'ladi. Shu sababdan har bir masalada
+sanoq sistemasi aniq ko'rsatiladi.
+</Eslatma>
+
+<Tarif nomi="Traektoriya" raqam="11.3">
+
+Harakatlanuvchi nuqta fazoda chizadigan chiziq **traektoriya** deb
+ataladi. Traektoriya shakliga qarab harakat **to'g'ri chiziqli** va
+**egri chiziqli** turlarga bo'linadi.
+
+</Tarif>
+
+Traektoriya ham sanoq sistemasiga bog'liq. Uchayotgan samolyotdan
+tashlangan yuk uchuvchi uchun vertikal chiziq bo'ylab, yerdagi
+kuzatuvchi uchun esa parabola bo'ylab tushadi.
+
+## Harakatni berish usullari
+
+Nuqtaning har bir vaqt lahzasidagi holatini aniqlash uchun uchta usul
+mavjud.
+
+### Vektor usuli
+
+Nuqtaning holati qo'zg'almas markazdan o'tkazilgan **radius-vektor**
+bilan beriladi:
+
+$$
+\overrightarrow{r} = \overrightarrow{r}(t)
+$$
+
+Bu usul nazariy mulohazalar uchun eng qulay, chunki formulalar ixcham
+chiqadi.
+
+### Koordinata usuli
+
+Nuqtaning holati koordinatalari orqali beriladi:
+
+$$
+x = x(t), \qquad y = y(t), \qquad z = z(t)
+$$
+
+Bu tenglamalar **harakat tenglamalari** deb ataladi. Ular
+traektoriyaning parametrik tenglamalari bo'lib xizmat qiladi:
+$t$ ni yo'qotsak, traektoriya tenglamasi hosil bo'ladi.
+
+### Tabiiy usul
+
+Traektoriya oldindan ma'lum bo'lganda qo'llaniladi. Traektoriyada boshi
+va musbat yo'nalish tanlanadi, nuqtaning holati esa **yoy koordinatasi**
+bilan beriladi:
+
+$$
+s = s(t)
+$$
+
+Bu usul poyezd, lift, konveyer kabi traektoriyasi qat'iy belgilangan
+harakatlarni tavsiflashda qulay.
+
+<Eslatma>
+Yoy koordinatasi $s$ va **bosib o'tilgan yo'l** har xil kattaliklar.
+Nuqta ortga qaytsa, yo'l o'sishda davom etadi, $s$ esa kamayadi.
+</Eslatma>
+
+## Traektoriya tenglamasini topish
+
+Harakat tenglamalaridan traektoriya tenglamasini olish uchun vaqtni
+yo'qotish kerak.
+
+**Misol.** Harakat tenglamalari berilgan:
+
+$$
+x = 2t, \qquad y = 4t - t^2
+$$
+
+Birinchi tenglamadan $t = x/2$. Uni ikkinchisiga qo'yamiz:
+
+$$
+y = 4 \cdot \frac{x}{2} - \left(\frac{x}{2}\right)^2 = 2x - \frac{x^2}{4}
+$$
+
+Traektoriya — parabola. Diqqat qiling: traektoriya tenglamasi vaqtni
+o'z ichiga olmaydi, ya'ni u faqat **geometriyani** beradi, harakat
+qanday tez sodir bo'lishini emas.
+
+<MotionDiagram initial="parabola" />
+
+## Masala yechish tartibi
+
+1. Sanoq sistemasi tanlanadi va chizmada ko'rsatiladi.
+2. Harakatni berish usuli aniqlanadi.
+3. Traektoriya tenglamasi topiladi — vaqt yo'qotiladi.
+4. Traektoriyaning haqiqiy qismi ajratiladi: harakat tenglamalari
+   ko'pincha egri chiziqning faqat bir qismini qamraydi.
+5. Boshlang'ich holat belgilanadi: $t = 0$ dagi koordinatalar.
+
+## Namunaviy masala
+
+Nuqtaning harakat tenglamalari berilgan:
+
+$$
+x = 3\cos\frac{\pi t}{6}, \qquad y = 3\sin\frac{\pi t}{6}
+$$
+
+Traektoriyani aniqlang va harakatning davrini toping.
+
+**Traektoriya.** Ikkala tenglamani kvadratga ko'taramiz va qo'shamiz:
+
+$$
+x^2 + y^2 = 9\cos^2\frac{\pi t}{6} + 9\sin^2\frac{\pi t}{6} = 9
+$$
+
+Trigonometrik ayniyatga ko'ra vaqt yo'qoldi. Traektoriya — markazi
+koordinata boshida bo'lgan, radiusi $R = 3$ ga teng **aylana**.
+
+**Davr.** Argument $2\pi$ ga o'zgarganda nuqta boshlang'ich holatga
+qaytadi:
+
+$$
+\frac{\pi T}{6} = 2\pi \quad \Rightarrow \quad T = 12 \ \text{s}
+$$
+
+### Natijalarning tahlili
+
+Traektoriya tenglamasi radiusni berdi, lekin nuqta aylana bo'ylab
+qanday tez harakatlanishi haqida hech narsa aytmadi. Bu ma'lumot faqat
+harakat tenglamalarida saqlangan.
+
+Aynan shu sababdan traektoriya va harakat tenglamalari o'zaro
+almashtirilmaydi: **bitta traektoriya bo'ylab cheksiz ko'p turli
+harakat sodir bo'lishi mumkin.**
+
+## Amaliy tatbiqlar
+
+**Robot manipulyatori.** Ishchi organning traektoriyasi oldindan
+hisoblanadi va boshqaruv tizimiga kiritiladi. Har bir bo'g'in uchun
+alohida harakat tenglamalari yoziladi.
+
+**Sun'iy yo'ldosh orbitasi.** Orbita — traektoriya, yo'ldoshning
+undagi holati esa vaqtga bog'liq. Aloqa seansini rejalashtirish uchun
+ikkalasi ham kerak.
+
+**Stanok yo'li.** CNC dastgohida kesuvchi asbob traektoriyasi dastur
+bilan beriladi. Ishlov sifati traektoriyaga ham, undagi tezlik
+taqsimotiga ham bog'liq.
+
+## Mustahkamlash mashqlari
+
+<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+
+<Exercise type="numeric" answer={5} tolerance={0.1} unit="m" label="1-mashq · traektoriya">
+
+<Question>
+Nuqtaning harakat tenglamalari: $x = 3t$, $y = 4t$. Nuqta $t = 1$ s da
+koordinata boshidan qanday masofada bo'ladi?
+</Question>
+
+<Hint>
+Avval koordinatalarni toping, so'ngra radius-vektorning modulini
+hisoblang.
+</Hint>
+
+<Solution>
+$t = 1$ s da koordinatalar:
+
+$$
+x = 3 \ \text{m}, \qquad y = 4 \ \text{m}
+$$
+
+Radius-vektorning moduli:
+
+$$
+r = \sqrt{x^2 + y^2} = \sqrt{9 + 16} = 5{,}0 \ \text{m}
+$$
+
+Traektoriyani topsak: $t = x/3$, demak $y = 4x/3$ — to'g'ri chiziq.
+</Solution>
+
+</Exercise>
+
+<Exercise type="numeric" answer={4} tolerance={0.1} unit="s" label="2-mashq · harakat davri">
+
+<Question>
+Nuqta $x = 2\cos\dfrac{\pi t}{2}$, $y = 2\sin\dfrac{\pi t}{2}$
+tenglamalar bo'yicha harakatlanadi. Harakat davrini aniqlang.
+</Question>
+
+<Hint>
+Nuqta boshlang'ich holatga qaytishi uchun trigonometrik funksiyaning
+argumenti $2\pi$ ga o'zgarishi kerak.
+</Hint>
+
+<Solution>
+Argument $2\pi$ ga o'zgarganda nuqta boshlang'ich holatga qaytadi:
+
+$$
+\frac{\pi T}{2} = 2\pi \quad \Rightarrow \quad T = 4{,}0 \ \text{s}
+$$
+
+Traektoriya esa radiusi $R = 2$ m bo'lgan aylana:
+
+$$
+x^2 + y^2 = 4
+$$
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="3-mashq · harakatning nisbiyligi">
+
+<Question>
+Tekis uchayotgan samolyotdan yuk tashlandi. Yerdagi kuzatuvchi uchun
+yukning traektoriyasi qanday bo'ladi?
+</Question>
+
+<Choice why="Vertikal chiziq faqat samolyot bilan birga harakatlanuvchi kuzatuvchi uchun ko'rinadi.">
+Vertikal to&apos;g&apos;ri chiziq
+</Choice>
+
+<Choice correct>
+Parabola
+</Choice>
+
+<Choice why="Aylana harakat uchun markazga yo'nalgan doimiy tezlanish kerak; bu yerda tezlanish vertikal va o'zgarmas.">
+Aylana yoyi
+</Choice>
+
+<Solution>
+Yuk tashlangan lahzada samolyotning gorizontal tezligini saqlaydi. Yerga
+nisbatan uning harakat tenglamalari:
+
+$$
+x = v_0 t, \qquad y = h - \frac{g t^2}{2}
+$$
+
+Birinchi tenglamadan $t = x/v_0$, uni ikkinchisiga qo'yamiz:
+
+$$
+y = h - \frac{g x^2}{2 v_0^2}
+$$
+
+Bu parabola tenglamasi.
+
+Samolyot bilan birga uchayotgan kuzatuvchi uchun esa gorizontal tezlik
+nolga teng va traektoriya vertikal chiziq bo'lib ko'rinadi. Ikkala
+kuzatuv ham to'g'ri — bu **harakatning nisbiyligi**.
+</Solution>
+
+</Exercise>
+
+</Reveal>
+
+## Atamalar
+
+| O'zbekcha | Ruscha | Inglizcha |
+|---|---|---|
+| Kinematika | Кинематика | Kinematics |
+| Moddiy nuqta | Материальная точка | Particle |
+| Sanoq sistemasi | Система отсчёта | Reference frame |
+| Traektoriya | Траектория | Trajectory, path |
+| Radius-vektor | Радиус-вектор | Position vector |
+| Harakat tenglamalari | Уравнения движения | Equations of motion |
+| Yoy koordinatasi | Дуговая координата | Arc coordinate |
+| Tabiiy usul | Естественный способ | Path coordinate method |

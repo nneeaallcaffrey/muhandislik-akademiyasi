@@ -1,0 +1,325 @@
+# Fazoviy kuchlar sistemasining muvozanat shartlari
+
+Yassi masalada jism uchta erkinlik darajasiga ega edi va uchta tenglama
+yozilardi. Fazoda jism oltita erkinlik darajasiga ega: uchta o'q bo'ylab
+siljish va uchta o'q atrofida burilish. Shunga mos ravishda muvozanat
+tenglamalari ham oltita bo'ladi.
+
+## Kuchning fazoviy proyeksiyalari
+
+<Tarif nomi="Kuchning uchta o'qqa proyeksiyasi" raqam="7.1">
+
+Fazoda kuch uchta o'zaro perpendikulyar o'qqa proyeksiyalanadi. Agar
+kuch $x$, $y$, $z$ o'qlari bilan mos ravishda $\alpha$, $\beta$,
+$\gamma$ burchaklar tashkil etsa:
+
+$$
+F_x = F\cos\alpha, \qquad F_y = F\cos\beta, \qquad F_z = F\cos\gamma
+$$
+
+</Tarif>
+
+Bu kosinuslar **yo'naltiruvchi kosinuslar** deb ataladi. Ular o'zaro
+bog'langan:
+
+$$
+\cos^2\alpha + \cos^2\beta + \cos^2\gamma = 1
+$$
+
+Kuchning moduli proyeksiyalar orqali topiladi:
+
+$$
+F = \sqrt{F_x^2 + F_y^2 + F_z^2}
+$$
+
+<Eslatma>
+Amalda ko'pincha ikki bosqichli proyeksiyalash qulayroq: avval kuch
+biror tekislikka proyeksiyalanadi, so'ngra hosil bo'lgan proyeksiya
+o'qlarga yoyiladi. Bu usul **ikki karrali proyeksiyalash** deb ataladi.
+</Eslatma>
+
+## Muvozanat shartlari
+
+<Teorema nomi="Fazoviy sistemaning muvozanat sharti" raqam="7.1">
+
+Fazoviy kuchlar sistemasi ta'sirida jism muvozanatda bo'lishi uchun
+zarur va yetarli shart — bosh vektor va bosh momentning bir vaqtda
+nolga teng bo'lishi:
+
+$$
+\overrightarrow{R} = 0, \qquad \overrightarrow{M_O} = 0
+$$
+
+</Teorema>
+
+Vektor shartlarni koordinata o'qlariga proyeksiyalab, oltita skalyar
+tenglama olamiz:
+
+$$
+\sum F_x = 0, \qquad \sum F_y = 0, \qquad \sum F_z = 0
+$$
+
+$$
+\sum M_x = 0, \qquad \sum M_y = 0, \qquad \sum M_z = 0
+$$
+
+<Natija nomi="Noma'lumlar soni">
+
+Fazoviy masalada oltitagacha noma'lumni aniqlash mumkin. Undan ortiq
+bo'lsa, masala statik aniqlanmas bo'ladi.
+
+</Natija>
+
+Bog'lanish turlariga qarab noma'lumlar soni quyidagicha taqsimlanadi:
+
+| Bog'lanish | Noma'lumlar | Izoh |
+|---|---|---|
+| Silliq sirt | 1 | Normal bo'ylab |
+| Ip, ideal sterjen | 1 | O'q bo'ylab |
+| Sferik sharnir | 3 | Uchta kuch tashkil etuvchisi |
+| Podshipnik | 2 | O'qqa perpendikulyar tekislikda |
+| Podpyatnik | 3 | Podshipnik va o'q bo'yicha tayanch |
+| Fazoviy qistirma | 6 | Uchta kuch va uchta moment |
+
+## Momentlarni hisoblash
+
+Fazoviy masalada momentlar o'qlarga nisbatan hisoblanadi. 3-mavzudagi
+qoidani eslatamiz: kuchning o'qqa nisbatan momenti nolga teng bo'ladi,
+agar **kuch va o'q bitta tekislikda yotsa**.
+
+Bu qoida fazoviy masalalarda hal qiluvchi ahamiyatga ega. Koordinata
+o'qlarini noma'lum kuchlar bo'ylab yoki ularni kesib o'tadigan qilib
+tanlash tenglamadagi noma'lumlar sonini keskin kamaytiradi.
+
+Momentni koordinatalar orqali hisoblash formulalari:
+
+$$
+M_x = y F_z - z F_y
+$$
+
+$$
+M_y = z F_x - x F_z
+$$
+
+$$
+M_z = x F_y - y F_x
+$$
+
+Bu ifodalar $\overrightarrow{M_O} = \overrightarrow{r} \times
+\overrightarrow{F}$ vektor ko'paytmasining tashkil etuvchilari.
+
+## Xususiy hollar
+
+Ba'zi fazoviy sistemalarda tenglamalar soni oltitadan kam bo'ladi.
+
+**Fazoviy kesishuvchi kuchlar sistemasi.** Barcha kuchlar bir nuqtada
+kesishsa, moment tenglamalari o'z-o'zidan bajariladi. Faqat uchta
+tenglama qoladi:
+
+$$
+\sum F_x = 0, \qquad \sum F_y = 0, \qquad \sum F_z = 0
+$$
+
+**Fazoviy parallel kuchlar sistemasi.** Barcha kuchlar $z$ o'qiga
+parallel bo'lsa, uchta tenglama qoladi:
+
+$$
+\sum F_z = 0, \qquad \sum M_x = 0, \qquad \sum M_y = 0
+$$
+
+Bu holat amalda tez-tez uchraydi: gorizontal plitaga tushgan vertikal
+yuklar, uch oyoqli stol, fundament tayanchlari.
+
+## Masala yechish tartibi
+
+1. Erkin jism diagrammasi tuziladi, barcha bog'lanishlar reaksiyalari
+   qo'yiladi.
+2. Koordinata o'qlari tanlanadi. Ularni **noma'lum kuchlar bo'ylab** yoki
+   ularni kesib o'tadigan qilib yo'naltirish maqsadga muvofiq.
+3. Har bir kuch uchta o'qqa proyeksiyalanadi.
+4. Momentlar o'qlarga nisbatan hisoblanadi. Kuch bilan bitta tekislikda
+   yotgan o'qlar uchun moment nolga teng.
+5. Oltita tenglama tuziladi va yechiladi.
+6. Natija boshqa nuqtaga nisbatan moment tenglamasi bilan tekshiriladi.
+
+## Namunaviy masala
+
+Gorizontal to'rtburchak plita uchta vertikal sterjenga osilgan.
+Plitaning og'irligi $G$ uning markazida qo'yilgan. Sterjenlardagi
+zo'riqishlarni toping.
+
+Barcha kuchlar vertikal, ya'ni $z$ o'qiga parallel — bu fazoviy parallel
+kuchlar sistemasi. Uchta tenglama yetarli.
+
+**Vertikal proyeksiyalar.**
+
+$$
+\sum F_z = S_1 + S_2 + S_3 - G = 0
+$$
+
+**$x$ o'qiga nisbatan moment.** O'qni plitaning bir chekkasi bo'ylab
+o'tkazamiz. Shu o'qda yotgan sterjenlarning momenti nolga teng:
+
+$$
+\sum M_x = S_3 \cdot b - G \cdot \frac{b}{2} = 0
+\quad \Rightarrow \quad S_3 = \frac{G}{2}
+$$
+
+**$y$ o'qiga nisbatan moment.**
+
+$$
+\sum M_y = -S_2 \cdot a + G \cdot \frac{a}{2} = 0
+\quad \Rightarrow \quad S_2 = \frac{G}{2}
+$$
+
+Birinchi tenglamadan:
+
+$$
+S_1 = G - S_2 - S_3 = G - \frac{G}{2} - \frac{G}{2} = 0
+$$
+
+### Natijalarning tahlili
+
+Uchinchi sterjendagi zo'riqish nolga teng chiqdi. Bu xato emas —
+bunday sterjen **nol sterjen** deb ataladi. U berilgan yuk holatida
+ishlamaydi, lekin yuk o'zgarganda yoki yon tomondan ta'sir paydo
+bo'lganda zarur bo'ladi.
+
+Bunday natija konstruksiyani soddalashtirish uchun sabab bo'la olmaydi:
+nol sterjen ustuvorlikni ta'minlaydi va boshqa yuklanish holatlarida
+kuch qabul qiladi.
+
+## Amaliy tatbiqlar
+
+**Uch oyoqli tayanch.** Uch nuqta har doim bitta tekislikni aniqlaydi,
+shuning uchun uch oyoqli stol notekis polda ham qimirlmaydi. To'rt
+oyoqli stol esa statik aniqlanmas bo'ladi — shu sababdan u
+tebranishi mumkin.
+
+**Val podshipniklari.** Val ikkita podshipnikka tayanadi: biri
+podshipnik (2 noma'lum), ikkinchisi podpyatnik (3 noma'lum). Jami
+beshta noma'lum, val o'qi atrofidagi burilish esa buraydigan moment
+bilan muvozanatlanadi.
+
+**Kran ustuvorligi.** Ag'darish momenti uchta o'q bo'yicha tekshiriladi.
+Eng xavfli yo'nalish — strela yo'nalgan tomon.
+
+<Eslatma>
+Keltirilgan modellar o'quv xarakteriga ega. Real konstruksiyalarni
+hisoblashda foydalanilmasin; bunday hisoblar sertifikatlangan muhandis
+tomonidan, amaldagi normativ hujjatlarga muvofiq bajarilishi shart.
+</Eslatma>
+
+## Mustahkamlash mashqlari
+
+<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+
+<Exercise type="numeric" answer={6} tolerance={0} unit="ta" label="1-mashq · tenglamalar soni">
+
+<Question>
+Fazoviy qistirma bilan mahkamlangan konsol uchun mustaqil muvozanat
+tenglamalari nechta bo'ladi?
+</Question>
+
+<Hint>
+Fazoda jism nechta erkinlik darajasiga ega ekanini o'ylab ko'ring. Har
+bir erkinlik darajasiga bittadan tenglama to'g'ri keladi.
+</Hint>
+
+<Solution>
+Fazoda jism oltita erkinlik darajasiga ega: uchta o'q bo'ylab siljish
+va uchta o'q atrofida burilish.
+
+Shunga mos ravishda oltita mustaqil tenglama yoziladi:
+
+$$
+\sum F_x = 0, \quad \sum F_y = 0, \quad \sum F_z = 0
+$$
+
+$$
+\sum M_x = 0, \quad \sum M_y = 0, \quad \sum M_z = 0
+$$
+
+Fazoviy qistirma ham aynan oltita noma'lum beradi, demak masala statik
+aniqlanadigan bo'ladi.
+</Solution>
+
+</Exercise>
+
+<Exercise type="numeric" answer={7} tolerance={0.1} unit="N" label="2-mashq · fazoviy proyeksiyalar">
+
+<Question>
+Kuchning proyeksiyalari $F_x = 2$ N, $F_y = 3$ N, $F_z = 6$ N.
+Kuchning modulini aniqlang.
+</Question>
+
+<Hint>
+Fazoda kuch moduli uchta proyeksiya kvadratlari yig'indisining kvadrat
+ildiziga teng.
+</Hint>
+
+<Solution>
+$$
+F = \sqrt{F_x^2 + F_y^2 + F_z^2} = \sqrt{2^2 + 3^2 + 6^2}
+$$
+
+$$
+F = \sqrt{4 + 9 + 36} = \sqrt{49} = 7{,}0 \ \text{N}
+$$
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="3-mashq · momentning nolga tengligi">
+
+<Question>
+Kuchning $z$ o'qqa nisbatan momenti qachon nolga teng bo'ladi?
+</Question>
+
+<Choice why="Kuchning moduli momentga ta'sir qiladi, lekin nolga aylantirmaydi — buning uchun geometrik shart kerak.">
+Kuchning moduli kichik bo'lganda
+</Choice>
+
+<Choice correct>
+Kuch va o&apos;q bitta tekislikda yotganda
+</Choice>
+
+<Choice why="Kuch o'qqa perpendikulyar bo'lsa, aksincha, moment odatda maksimal bo'ladi — agar u o'qni kesib o'tmasa.">
+Kuch o&apos;qqa perpendikulyar bo&apos;lganda
+</Choice>
+
+<Solution>
+Ikkita alohida holat bir shartga birlashadi.
+
+**Kuch o'qqa parallel.** O'qqa perpendikulyar tekislikdagi proyeksiya
+nolga teng:
+
+$$
+\overrightarrow{F}_{xy} = 0 \quad \Rightarrow \quad M_z = 0
+$$
+
+**Kuch o'qni kesib o'tadi.** Proyeksiyaning yelkasi nolga teng:
+
+$$
+d = 0 \quad \Rightarrow \quad M_z = 0
+$$
+
+Har ikkala holatda ham kuch va o'q **bitta tekislikda** yotadi. Bu qoida
+koordinata o'qlarini tanlashda asosiy tayanch nuqtasi bo'ladi.
+</Solution>
+
+</Exercise>
+
+</Reveal>
+
+## Atamalar
+
+| O'zbekcha | Ruscha | Inglizcha |
+|---|---|---|
+| Fazoviy kuchlar sistemasi | Пространственная система сил | Spatial force system |
+| Yo'naltiruvchi kosinuslar | Направляющие косинусы | Direction cosines |
+| Ikki karrali proyeksiyalash | Двойное проецирование | Double projection |
+| Sferik sharnir | Сферический шарнир | Ball-and-socket joint |
+| Podshipnik | Подшипник | Bearing |
+| Podpyatnik | Подпятник | Thrust bearing |
+| Nol sterjen | Нулевой стержень | Zero-force member |

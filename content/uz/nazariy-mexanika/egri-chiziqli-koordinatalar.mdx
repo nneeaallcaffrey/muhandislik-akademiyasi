@@ -1,0 +1,380 @@
+# Egri chiziqli koordinatalarda tezlik va tezlanish
+
+Dekart koordinatalari universal, lekin har doim ham qulay emas.
+Aylanma harakatda, markaziy kuch ta'siridagi harakatda yoki spiral
+traektoriyada boshqa koordinatalar ancha soddaroq ifodalar beradi.
+
+## Qutb koordinatalari
+
+<Tarif nomi="Qutb koordinatalari" raqam="13.1">
+
+Nuqtaning tekislikdagi holati qutb markazigacha bo'lgan masofa $r$ va
+qutb o'qidan o'lchangan burchak $\varphi$ bilan beriladi. Bu kattaliklar
+**qutb koordinatalari** deb ataladi.
+
+</Tarif>
+
+Dekart koordinatalari bilan bog'lanish:
+
+$$
+x = r\cos\varphi, \qquad y = r\sin\varphi
+$$
+
+Bu sistemada birlik vektorlar **harakatlanuvchi** bo'ladi: nuqta
+siljiganda ular ham buriladi. Aynan shu jihat formulalarni Dekart
+holatidan farqli qiladi.
+
+<Tarif nomi="Radial va transversal yo'nalishlar" raqam="13.2">
+
+Radius-vektor bo'ylab tashqariga yo'nalgan birlik vektor
+$\overrightarrow{e_r}$ **radial**, unga perpendikulyar va burchak
+o'sishi tomon yo'nalgan $\overrightarrow{e_\varphi}$ esa
+**transversal** yo'nalishni beradi.
+
+</Tarif>
+
+Ularning hosilalari o'zaro bog'langan:
+
+$$
+\dot{\overrightarrow{e_r}} = \dot{\varphi}\,\overrightarrow{e_\varphi},
+\qquad
+\dot{\overrightarrow{e_\varphi}} = -\dot{\varphi}\,\overrightarrow{e_r}
+$$
+
+## Tezlik qutb koordinatalarida
+
+<Teorema nomi="Tezlikning qutb tashkil etuvchilari" raqam="13.1">
+
+Qutb koordinatalarida tezlik ikkita tashkil etuvchiga yoyiladi:
+
+$$
+v_r = \dot{r}, \qquad v_\varphi = r\dot{\varphi}
+$$
+
+$$
+v = \sqrt{\dot{r}^2 + r^2\dot{\varphi}^2}
+$$
+
+</Teorema>
+
+<Isbot>
+
+Radius-vektorni birlik vektor orqali yozamiz:
+
+$$
+\overrightarrow{r} = r\,\overrightarrow{e_r}
+$$
+
+Vaqt bo'yicha differensiallaymiz — ko'paytmaning hosilasi:
+
+$$
+\overrightarrow{v} = \dot{r}\,\overrightarrow{e_r}
++ r\,\dot{\overrightarrow{e_r}}
+$$
+
+Birlik vektor hosilasini o'rniga qo'yamiz:
+
+$$
+\overrightarrow{v} = \dot{r}\,\overrightarrow{e_r}
++ r\dot{\varphi}\,\overrightarrow{e_\varphi}
+$$
+
+</Isbot>
+
+Tashkil etuvchilarning fizik ma'nosi aniq: $v_r$ nuqtaning markazdan
+uzoqlashish tezligi, $v_\varphi$ esa uning markaz atrofida aylanish
+tezligi.
+
+## Tezlanish qutb koordinatalarida
+
+<Teorema nomi="Tezlanishning qutb tashkil etuvchilari" raqam="13.2">
+
+$$
+a_r = \ddot{r} - r\dot{\varphi}^2
+$$
+
+$$
+a_\varphi = r\ddot{\varphi} + 2\dot{r}\dot{\varphi}
+$$
+
+</Teorema>
+
+<Isbot>
+
+Tezlik ifodasini yana bir marta differensiallaymiz:
+
+$$
+\overrightarrow{a} = \ddot{r}\,\overrightarrow{e_r}
++ \dot{r}\,\dot{\overrightarrow{e_r}}
++ \dot{r}\dot{\varphi}\,\overrightarrow{e_\varphi}
++ r\ddot{\varphi}\,\overrightarrow{e_\varphi}
++ r\dot{\varphi}\,\dot{\overrightarrow{e_\varphi}}
+$$
+
+Birlik vektorlarning hosilalarini o'rniga qo'yamiz:
+
+$$
+\overrightarrow{a} = \ddot{r}\,\overrightarrow{e_r}
++ \dot{r}\dot{\varphi}\,\overrightarrow{e_\varphi}
++ \dot{r}\dot{\varphi}\,\overrightarrow{e_\varphi}
++ r\ddot{\varphi}\,\overrightarrow{e_\varphi}
+- r\dot{\varphi}^2\,\overrightarrow{e_r}
+$$
+
+O'xshash hadlarni guruhlaymiz:
+
+$$
+\overrightarrow{a} =
+\left( \ddot{r} - r\dot{\varphi}^2 \right)\overrightarrow{e_r}
++ \left( r\ddot{\varphi} + 2\dot{r}\dot{\varphi} \right)
+\overrightarrow{e_\varphi}
+$$
+
+</Isbot>
+
+### Hadlarning ma'nosi
+
+Har bir had alohida fizik mazmunga ega.
+
+| Had | Ma'nosi |
+|---|---|
+| $\ddot{r}$ | Radial yo'nalishdagi tezlanish |
+| $-r\dot{\varphi}^2$ | **Markazga intilma** tezlanish |
+| $r\ddot{\varphi}$ | Burchak tezlanishidan kelib chiqadigan had |
+| $2\dot{r}\dot{\varphi}$ | **Koriolis** hadi |
+
+<Eslatma>
+Koriolis hadi $2\dot{r}\dot{\varphi}$ faqat nuqta bir vaqtda ham
+uzoqlashib, ham burilganda paydo bo'ladi. Uni Dekart koordinatalarida
+alohida ko'rish qiyin — bu qutb koordinatalarining kuchli tomoni.
+Koriolis tezlanishi 17-mavzuda batafsil ko'riladi.
+</Eslatma>
+
+## Xususiy hollar
+
+**Aylana bo'ylab harakat.** Radius o'zgarmas: $r = R$, demak
+$\dot{r} = 0$ va $\ddot{r} = 0$:
+
+$$
+v_r = 0, \qquad v_\varphi = R\dot{\varphi}
+$$
+
+$$
+a_r = -R\dot{\varphi}^2, \qquad a_\varphi = R\ddot{\varphi}
+$$
+
+Radial tashkil etuvchi manfiy — u markazga yo'nalgan. Bu normal
+tezlanishning o'zi:
+
+$$
+|a_r| = R\omega^2 = \frac{v^2}{R}
+$$
+
+**To'g'ri chiziqli radial harakat.** Burchak o'zgarmas:
+$\dot{\varphi} = 0$:
+
+$$
+v_r = \dot{r}, \qquad v_\varphi = 0, \qquad a_r = \ddot{r},
+\qquad a_\varphi = 0
+$$
+
+Chizmada "Qutb koordinatalari" rejimini tanlab, radial va transversal
+tashkil etuvchilarni kuzatish mumkin.
+
+<MotionDiagram initial="ellips" />
+
+## Masala yechish tartibi
+
+1. Koordinata sistemasi tanlanadi. Traektoriya markazga nisbatan
+   simmetrik bo'lsa yoki markaziy kuch ta'sir qilsa, qutb koordinatalari
+   qulayroq.
+2. $r(t)$ va $\varphi(t)$ tenglamalari yoziladi.
+3. Birinchi va ikkinchi hosilalar topiladi.
+4. Formulalar bo'yicha tashkil etuvchilar hisoblanadi.
+5. Natija tabiiy o'qlardagi yoyilish bilan solishtirilib tekshiriladi —
+   to'liq tezlanish moduli ikkala usulda ham bir xil chiqishi kerak.
+
+## Namunaviy masala
+
+Nuqta Arximed spirali bo'ylab harakatlanadi: $r = kt$, $\varphi = \omega t$,
+bunda $k$ va $\omega$ — o'zgarmas kattaliklar. Tezlik va tezlanish
+tashkil etuvchilarini toping.
+
+**Hosilalar.**
+
+$$
+\dot{r} = k, \qquad \ddot{r} = 0, \qquad
+\dot{\varphi} = \omega, \qquad \ddot{\varphi} = 0
+$$
+
+**Tezlik.**
+
+$$
+v_r = k, \qquad v_\varphi = kt\omega
+$$
+
+$$
+v = \sqrt{k^2 + k^2t^2\omega^2} = k\sqrt{1 + \omega^2 t^2}
+$$
+
+**Tezlanish.**
+
+$$
+a_r = 0 - kt\omega^2 = -kt\omega^2
+$$
+
+$$
+a_\varphi = 0 + 2k\omega = 2k\omega
+$$
+
+### Natijalarning tahlili
+
+Transversal tezlanish $a_\varphi = 2k\omega$ **o'zgarmas** bo'lib
+chiqdi, garchi $\ddot{\varphi} = 0$ bo'lsa ham. Bu butunlay Koriolis
+hadi hisobiga: nuqta bir vaqtda markazdan uzoqlashib, markaz atrofida
+burilmoqda.
+
+Dekart koordinatalarida bu natijani olish uchun ancha uzun hisob kerak
+bo'lardi. Bu qutb koordinatalarining afzalligini yaxshi ko'rsatadi:
+**to'g'ri tanlangan koordinata sistemasi masalani soddalashtiradi.**
+
+Radial tezlanish esa vaqt bilan chiziqli ortadi va markazga yo'nalgan —
+nuqta uzoqlashgan sari uni traektoriyada ushlab turish uchun kattaroq
+markazga intilma tezlanish kerak bo'ladi.
+
+## Amaliy tatbiqlar
+
+**Sayyoralar harakati.** Markaziy tortishish maydonida harakat qutb
+koordinatalarida ancha sodda yoziladi. Kepler qonunlari aynan shu
+sistemada ixcham ko'rinish oladi.
+
+**Radiolokator.** Nishonning holati masofa va burchak sifatida
+o'lchanadi — bu tabiiy qutb koordinatalari. Tezlikni hisoblashda
+yuqoridagi formulalar bevosita qo'llaniladi.
+
+**Aylanuvchi mexanizmdagi sirpanuvchi tosh.** Kulisa mexanizmida tosh
+bir vaqtda ham kulisa bo'ylab siljiydi, ham u bilan birga buriladi.
+Koriolis hadi bu yerda hal qiluvchi ahamiyatga ega.
+
+## Mustahkamlash mashqlari
+
+<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+
+<Exercise type="numeric" answer={6} tolerance={0.1} unit="m/s" label="1-mashq · transversal tezlik">
+
+<Question>
+Nuqta $r = 2$ m radiusli aylana bo'ylab $\dot{\varphi} = 3$ rad/s
+burchak tezligi bilan harakatlanadi. Tezlik modulini aniqlang.
+</Question>
+
+<Hint>
+Aylanada radius o'zgarmaydi, demak radial tezlik nolga teng.
+</Hint>
+
+<Solution>
+Radius o'zgarmas: $\dot{r} = 0$, demak $v_r = 0$.
+
+Transversal tashkil etuvchi:
+
+$$
+v_\varphi = r\dot{\varphi} = 2 \cdot 3 = 6{,}0 \ \text{m/s}
+$$
+
+Radial tashkil etuvchi nolga teng bo'lgani uchun tezlik moduli
+transversal tashkil etuvchiga teng.
+</Solution>
+
+</Exercise>
+
+<Exercise type="numeric" answer={18} tolerance={0.2} unit="m/s²" label="2-mashq · markazga intilma tezlanish">
+
+<Question>
+Xuddi shu holatda ($r = 2$ m, $\dot{\varphi} = 3$ rad/s, tekis aylanish)
+radial tezlanishning modulini aniqlang.
+</Question>
+
+<Hint>
+Tekis aylanishda $\ddot{r} = 0$. Radial tashkil etuvchi formulasidan
+faqat bitta had qoladi.
+</Hint>
+
+<Solution>
+Radial tezlanish formulasi:
+
+$$
+a_r = \ddot{r} - r\dot{\varphi}^2
+$$
+
+Radius o'zgarmas bo'lgani uchun $\ddot{r} = 0$:
+
+$$
+a_r = -2 \cdot 3^2 = -18 \ \text{m/s}^2
+$$
+
+Moduli $18{,}0$ m/s², minus ishora tezlanish **markazga** yo'nalganini
+bildiradi. Bu markazga intilma tezlanish va u normal tezlanish bilan
+bir xil kattalik:
+
+$$
+a_n = \frac{v^2}{r} = \frac{36}{2} = 18 \ \text{m/s}^2
+$$
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="3-mashq · Koriolis hadi">
+
+<Question>
+Qaysi holatda tezlanishning $2\dot{r}\dot{\varphi}$ hadi noldan farqli
+bo'ladi?
+</Question>
+
+<Choice why="Aylanada radius o'zgarmaydi, demak birinchi ko'paytuvchi nolga teng.">
+Aylana bo&apos;ylab tekis harakatda
+</Choice>
+
+<Choice correct>
+Nuqta bir vaqtda markazdan uzoqlashib, burilayotganda
+</Choice>
+
+<Choice why="Radial to'g'ri chiziqli harakatda burchak o'zgarmaydi, demak ikkinchi ko'paytuvchi nolga teng.">
+Markazdan to&apos;g&apos;ri chiziq bo&apos;ylab uzoqlashganda
+</Choice>
+
+<Solution>
+Had ikkita ko'paytuvchidan iborat:
+
+$$
+2\dot{r}\dot{\varphi}
+$$
+
+U noldan farqli bo'lishi uchun **ikkalasi ham** noldan farqli bo'lishi
+kerak:
+
+- $\dot{r} \neq 0$ — nuqta markazdan uzoqlashmoqda yoki yaqinlashmoqda;
+- $\dot{\varphi} \neq 0$ — nuqta markaz atrofida burilmoqda.
+
+Aylanada $\dot{r} = 0$, radial harakatda $\dot{\varphi} = 0$ — ikkala
+holatda ham had yo'qoladi.
+
+Bu **Koriolis tezlanishining** ko'rinishi. U ikki harakatning
+qo'shilishidan paydo bo'ladi va faqat ikkalasi bir vaqtda sodir
+bo'lgandagina mavjud bo'ladi.
+</Solution>
+
+</Exercise>
+
+</Reveal>
+
+## Atamalar
+
+| O'zbekcha | Ruscha | Inglizcha |
+|---|---|---|
+| Qutb koordinatalari | Полярные координаты | Polar coordinates |
+| Qutb radiusi | Полярный радиус | Radial distance |
+| Qutb burchagi | Полярный угол | Polar angle |
+| Radial tashkil etuvchi | Радиальная составляющая | Radial component |
+| Transversal tashkil etuvchi | Трансверсальная составляющая | Transverse component |
+| Markazga intilma tezlanish | Центростремительное ускорение | Centripetal acceleration |
+| Koriolis hadi | Кориолисов член | Coriolis term |
+| Arximed spirali | Спираль Архимеда | Archimedean spiral |
