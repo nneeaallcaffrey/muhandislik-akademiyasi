@@ -46,9 +46,7 @@ function solveLinear(A: number[][], b: number[]): number[] | null {
     }
   }
 
-  return M.map((row, i) => row[n] / row[i][i as never] ?? 0).map(
-    (_, i) => M[i][n] / M[i][i]
-  );
+  return M.map((row, i) => M[i][n] / M[i][i]);
 }
 
 /**
