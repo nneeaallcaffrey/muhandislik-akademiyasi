@@ -5,6 +5,7 @@ import { getTopic, publishedParams, type Locale } from "@/lib/curriculum";
 import { routing } from "@/i18n/routing";
 import Toc from "@/components/layout/Toc";
 import LocaleSwitch from "@/components/layout/LocaleSwitch";
+import TutorPanel from "@/components/tutor/TutorPanel";
 
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
@@ -129,6 +130,9 @@ export default async function LessonPage({
       <aside className="rail rail-right">
         <Toc />
       </aside>
+
+      {/* Murabbiy joriy darsning matniga tayanadi */}
+      <TutorPanel subject={s.slug} topic={tp.slug} />
     </div>
   );
 }

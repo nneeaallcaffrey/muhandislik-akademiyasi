@@ -7,6 +7,13 @@ import rehypeKatex from "rehype-katex";
 
 const nextConfig: NextConfig = {
   pageExtensions: ["ts", "tsx", "js", "jsx", "md", "mdx"],
+
+  // Murabbiy dars matnini serverda fayldan o'qiydi. MDX fayllari faqat
+  // sahifalarga import qilingani uchun ular /api/tutor izidan tushib qoladi —
+  // shuning uchun ularni aniq qo'shib qo'yamiz.
+  outputFileTracingIncludes: {
+    "/api/tutor": ["./content/**/*.mdx"],
+  },
 };
 
 const withMDX = createMDX({

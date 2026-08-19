@@ -23,5 +23,35 @@
     "topic": "topic",
     "notTranslated": "This topic is currently available in Uzbek only. A translation is in preparation.",
     "readInUzbek": "Read in Uzbek"
+  },
+  "tutor": {
+    "open": "Ask the tutor",
+    "eyebrow": "AI TUTOR",
+    "title": "Engineering tutor",
+    "close": "Close the panel",
+    "reset": "New conversation",
+    "levelLabel": "Level",
+    "level": {
+      "beginner": "Beginner",
+      "student": "Student",
+      "researcher": "Researcher"
+    },
+    "intro": "Ask about this lesson — the tutor works from the lesson text first. Pick a level and the answer is pitched to it.",
+    "suggestion": {
+      "explain": "Explain this topic in plain terms",
+      "solve": "Work through a typical problem step by step",
+      "derive": "Derive the main formula"
+    },
+    "placeholder": "Type your question…",
+    "send": "Send",
+    "stop": "Stop",
+    "disclaimer": "Answers are for study only. Calculations for real structures and systems must be checked by a certified engineer.",
+    "error": {
+      "no_api_key": "The tutor is not configured: ANTHROPIC_API_KEY is missing or invalid.",
+      "invalid_request": "The request was rejected — the conversation may be too long. Start a new one.",
+      "rate_limit": "Rate limit reached. Wait a moment and try again.",
+      "refusal": "The tutor could not answer this request. Try rephrasing the question.",
+      "upstream": "Connection problem. Please try again."
+    }
   }
 }
