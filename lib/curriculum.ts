@@ -61,7 +61,7 @@ export const subjects: Subject[] = [
           ru: "Связи и их реакции; аксиомы статики",
           en: "Constraints and their reactions; axioms of statics",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "kesishuvchi-kuchlar-muvozanati",
@@ -98,7 +98,7 @@ export const subjects: Subject[] = [
           ru: "Момент силы относительно точки и оси",
           en: "Moment of a force about a point and an axis",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "juft-kuch",
@@ -107,7 +107,7 @@ export const subjects: Subject[] = [
           ru: "Пара сил; момент пары сил",
           en: "Couple; moment of a couple",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "kuchlarni-bir-nuqtaga-keltirish",
@@ -116,7 +116,7 @@ export const subjects: Subject[] = [
           ru: "Приведение произвольной пространственной системы сил к точке; инварианты приведения",
           en: "Reduction of an arbitrary spatial force system to a point; invariants of reduction",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "yassi-kuchlar-muvozanati",
@@ -125,7 +125,7 @@ export const subjects: Subject[] = [
           ru: "Условия равновесия плоской системы сил",
           en: "Equilibrium conditions for a coplanar force system",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "fazoviy-kuchlar-muvozanati",
@@ -134,7 +134,7 @@ export const subjects: Subject[] = [
           ru: "Условия равновесия пространственной системы сил",
           en: "Equilibrium conditions for a spatial force system",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "ogirlik-markazi",
