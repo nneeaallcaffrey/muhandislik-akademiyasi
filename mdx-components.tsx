@@ -15,24 +15,10 @@ import TrussViewer from "@/components/sim/TrussViewer";
 import MotionDiagram from "@/components/sim/MotionDiagram";
 import MechanismAnimator from "@/components/sim/MechanismAnimator";
 import RotationDiagram from "@/components/sim/RotationDiagram";
-import { Taxmin, Xato, Chiqarish, Qadam, Tekshiruv } from "@/components/lesson/Teach";
-import { Taxmin1, Chuqur1, Xato1, Chiqarish1, Qadam1, IsbotBlok1, Malumotnoma1, Tekshiruv1, Asos1 } from "@/components/lesson/Teach1";
-import Exercise, {
-  Question,
-  Hint,
-  Solution,
-  Choice,
-} from "@/components/exercise/Exercise";
-import {
-  Tarif,
-  Aksioma,
-  Teorema,
-  Isbot,
-  Natija,
-  Eslatma,
-} from "@/components/lesson/Blocks";
+import { Taxmin, Chuqur, Xato, Chiqarish, Qadam, IsbotBlok, Malumotnoma, Tekshiruv, Asos } from "@/components/lesson/Teach";
+import Exercise, {Question, Hint, Solution, Choice,} from "@/components/exercise/Exercise";
+import {Tarif, Aksioma, Teorema, Isbot, Natija, Eslatma,} from "@/components/lesson/Blocks";
 import Reveal from "@/components/ui/Reveal";
-
 /**
  * Komponentlar shu yerda ro'yxatga olinadi.
  * Shundan keyin ular MDX fayllarda import qilmasdan ishlatiladi.
@@ -63,8 +49,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     MotionDiagram,
     MechanismAnimator,
     RotationDiagram,
-    Taxmin, Xato, Chiqarish, Qadam, Tekshiruv,
-    Taxmin1, Chuqur1, Xato1, Chiqarish1, Qadam1, IsbotBlok1, Malumotnoma1, Tekshiruv1, Asos1,
+    Taxmin, Chuqur, Xato, Chiqarish, Qadam, IsbotBlok, Malumotnoma, Tekshiruv, Asos,
     // mashqlar
     Exercise,
     Question,

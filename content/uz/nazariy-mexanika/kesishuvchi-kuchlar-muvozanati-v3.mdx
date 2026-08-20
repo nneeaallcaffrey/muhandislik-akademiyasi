@@ -3,7 +3,7 @@
 Og'irligi 100 N bo'lgan yuk ikkita arqonga osilgan. Har bir arqonda
 qancha kuch bor?
 
-<Taxmin1
+<Taxmin
   savol="Ikkita arqonga osilgan 100 N yuk. Har bir arqondagi taranglik qancha?"
   variantlar="Har birida 50 N — yuk teng bo'linadi | Har birida 100 N | Aniq javob yo'q — burchakka bog'liq"
   togri={3}
@@ -12,22 +12,22 @@ qancha kuch bor?
 
 <FreeBodyDiagram />
 
-</Taxmin1>
+</Taxmin>
 
 Chizmada uchta narsa ko'rinadi: arqonlar tik bo'lganda taranglik yukdan
 kichik, gorizontalga yaqinlashganda keskin o'sadi, burchaklar teng
 bo'lmasa tarangliklar ham teng bo'lmaydi.
 
-<Asos1>
+<Asos>
 
 Arqon faqat **o'zi bo'ylab** tortadi. Arqon qiya bo'lsa, uning kuchining
 faqat **vertikal qismi** yukni ushlaydi. Arqon qanchalik yotiq bo'lsa,
 vertikal qism shuncha kichik — demak bir xil yukni ushlash uchun umumiy
 kuch shuncha katta bo'lishi kerak.
 
-</Asos1>
+</Asos>
 
-<Xato1 fikr="Ikki arqon bor, demak har biri yukning yarmini ko'taradi">
+<Xato fikr="Ikki arqon bor, demak har biri yukning yarmini ko'taradi">
 
 Bu faqat arqonlar **vertikal** bo'lganda to'g'ri.
 
@@ -42,7 +42,7 @@ Burchak $30°$ da vertikal qism butun kuchning yarmiga teng
 Aynan shu sababdan gorizontal qismlar behuda ketmaydi: ular bir-birini
 yo'qotgani uchun ikkita arqon kerak, bittasi yetmaydi.
 
-</Xato1>
+</Xato>
 
 ## Kuchni qismlarga ajratish
 
@@ -63,7 +63,7 @@ Burchak $y$ o'qidan o'lchansa, ular o'rin almashadi.
 
 <ProjectionDiagram />
 
-<Tekshiruv1
+<Tekshiruv
   savol="Kuch F = 100 N, burchak 60°. Uning y o'qidagi proyeksiyasi qancha?"
   variantlar="50 N | 86,6 N | 100 N"
   togri={2}
@@ -77,7 +77,7 @@ $$
 
 50 N javobi $\cos 60°$ dan chiqadi, bu esa $x$ o'qidagi proyeksiya.
 
-</Tekshiruv1>
+</Tekshiruv>
 
 ## Muvozanat sharti
 
@@ -91,7 +91,7 @@ $$
 Ikkita tenglama — ikkitagacha noma'lum. Noma'lumlar ko'proq bo'lsa,
 masala **statik aniqlanmas** bo'ladi.
 
-<Chuqur1 sarlavha="Vektor va geometrik shakllar" hajm="qisqa">
+<Chuqur sarlavha="Vektor va geometrik shakllar" hajm="qisqa">
 
 Xuddi shu shartni vektor tilida yozish mumkin. Barcha kuchlarning
 geometrik yig'indisi **natijaviy kuch** deb ataladi:
@@ -110,7 +110,7 @@ qaytadi, ya'ni ko'pburchak **yopiladi**.
 Yopilmasa, ochiq qolgan tomon natijaviy kuchni ifodalaydi. Bu grafik
 usulda masala yechishga imkon beradi.
 
-</Chuqur1>
+</Chuqur>
 
 <VectorDiagram />
 
@@ -137,9 +137,9 @@ $$
 T = \frac{G}{2\sin\alpha}
 $$
 
-<Chiqarish1 nomi="Formulani qanday chiqaramiz" qadamlar={8}>
+<Chiqarish nomi="Formulani qanday chiqaramiz" qadamlar={8}>
 
-<Qadam1 nima="Har bir kuchni o'qlarga proyeksiyalaymiz. Chap arqon yuqoriga va CHAPGA ketgani uchun uning gorizontal proyeksiyasi manfiy.">
+<Qadam nima="Har bir kuchni o'qlarga proyeksiyalaymiz. Chap arqon yuqoriga va CHAPGA ketgani uchun uning gorizontal proyeksiyasi manfiy.">
 
 $$
 T_1: \ (-T_1\cos\alpha_1, \ +T_1\sin\alpha_1)
@@ -153,9 +153,9 @@ $$
 G: \ (0, \ -G)
 $$
 
-</Qadam1>
+</Qadam>
 
-<Qadam1 nima="Gorizontal tenglamani yozamiz va undan bitta taranglikni ikkinchisi orqali ifodalaymiz.">
+<Qadam nima="Gorizontal tenglamani yozamiz va undan bitta taranglikni ikkinchisi orqali ifodalaymiz.">
 
 $$
 -T_1\cos\alpha_1 + T_2\cos\alpha_2 = 0
@@ -165,25 +165,25 @@ $$
 T_2 = T_1 \frac{\cos\alpha_1}{\cos\alpha_2}
 $$
 
-</Qadam1>
+</Qadam>
 
-<Qadam1 nima="Vertikal tenglamani yozamiz.">
+<Qadam nima="Vertikal tenglamani yozamiz.">
 
 $$
 T_1\sin\alpha_1 + T_2\sin\alpha_2 - G = 0
 $$
 
-</Qadam1>
+</Qadam>
 
-<Qadam1 nima="Ikkinchi qadamdagi ifodani qo'yamiz — endi bitta noma'lum qoladi.">
+<Qadam nima="Ikkinchi qadamdagi ifodani qo'yamiz — endi bitta noma'lum qoladi.">
 
 $$
 T_1\sin\alpha_1 + T_1 \frac{\cos\alpha_1}{\cos\alpha_2}\sin\alpha_2 = G
 $$
 
-</Qadam1>
+</Qadam>
 
-<Qadam1 nima="Umumiy maxrajga keltiramiz va T₁ ni qavsdan chiqaramiz.">
+<Qadam nima="Umumiy maxrajga keltiramiz va T₁ ni qavsdan chiqaramiz.">
 
 $$
 T_1 \cdot
@@ -191,9 +191,9 @@ T_1 \cdot
 = G
 $$
 
-</Qadam1>
+</Qadam>
 
-<Qadam1 nima="Suratdagi ifoda — sinuslar yig'indisi formulasi.">
+<Qadam nima="Suratdagi ifoda — sinuslar yig'indisi formulasi.">
 
 Trigonometriyadan:
 
@@ -208,17 +208,17 @@ $$
 T_1 \cdot \frac{\sin(\alpha_1+\alpha_2)}{\cos\alpha_2} = G
 $$
 
-</Qadam1>
+</Qadam>
 
-<Qadam1 nima="T₁ ni ajratib olamiz.">
+<Qadam nima="T₁ ni ajratib olamiz.">
 
 $$
 T_1 = \frac{G\cos\alpha_2}{\sin(\alpha_1+\alpha_2)}
 $$
 
-</Qadam1>
+</Qadam>
 
-<Qadam1 nima="T₂ ni ikkinchi qadamdagi bog'lanishdan topamiz — cos α₂ qisqaradi.">
+<Qadam nima="T₂ ni ikkinchi qadamdagi bog'lanishdan topamiz — cos α₂ qisqaradi.">
 
 $$
 T_2 = \frac{G\cos\alpha_2}{\sin(\alpha_1+\alpha_2)} \cdot
@@ -229,9 +229,9 @@ $$
 Simmetrik holat uchun $\sin 2\alpha = 2\sin\alpha\cos\alpha$ ni
 qo'llasak, $\cos\alpha$ qisqaradi va sodda ifoda qoladi.
 
-</Qadam1>
+</Qadam>
 
-</Chiqarish1>
+</Chiqarish>
 
 ## Formuladan ikkita xulosa
 
@@ -253,7 +253,7 @@ Burchak kichrayganda u nolga intiladi, taranglik esa cheksizlikka:
 Shuning uchun arqonni to'liq gorizontal tortish mumkin emas — har qanday
 sim, tros yoki arqon albatta osiladi.
 
-<Tekshiruv1
+<Tekshiruv
   savol="α₁ = 20°, α₂ = 70°. Qaysi arqonda taranglik katta?"
   variantlar="Chap arqonda (20°) | O'ng arqonda (70°) | Teng"
   togri={2}
@@ -269,9 +269,9 @@ $$
 
 O'ng arqon deyarli uch baravar ko'p yuk qabul qildi.
 
-</Tekshiruv1>
+</Tekshiruv>
 
-<Chuqur1 sarlavha="Chegaraviy hollarni tekshirish" hajm="3 holat">
+<Chuqur sarlavha="Chegaraviy hollarni tekshirish" hajm="3 holat">
 
 Formulani ma'lum holatlarda sinash — natijani tekshirishning eng oson
 usuli.
@@ -305,7 +305,7 @@ $$
 
 Formula cheksizlik beradi, ya'ni bunday holat amalga oshmaydi.
 
-</Chuqur1>
+</Chuqur>
 
 ## Uch kuch teoremasi
 
@@ -325,7 +325,7 @@ uchinchisiniki geometrik yo'l bilan topiladi. Ularning kesishma nuqtasi
 topiladi va uchinchi kuch qo'yilgan nuqtadan shu nuqtaga chiziq
 o'tkaziladi.
 
-<IsbotBlok1>
+<IsbotBlok>
 
 Jismga $\overrightarrow{F_1}$, $\overrightarrow{F_2}$,
 $\overrightarrow{F_3}$ ta'sir qilsin va jism muvozanatda bo'lsin.
@@ -351,9 +351,9 @@ qo'llaniladi — ular bitta to'g'ri chiziqda yotishi shart.
 Bitta nuqtada kesishuvchi uchta chiziq esa doimo bitta tekislikda
 yotadi.
 
-</IsbotBlok1>
+</IsbotBlok>
 
-<Xato1 fikr="Uchta kuch bir nuqtada kesishsa, jism muvozanatda bo'ladi">
+<Xato fikr="Uchta kuch bir nuqtada kesishsa, jism muvozanatda bo'ladi">
 
 Teorema faqat bir tomonga ishlaydi: *muvozanat bo'lsa — kesishadi.*
 Teskarisi to'g'ri emas.
@@ -370,7 +370,7 @@ Teorema faqat birinchisini beradi. Shuning uchun u masalani yechmaydi,
 balki soddalashtiradi — noma'lum kuchning **yo'nalishini** topishga
 imkon beradi.
 
-</Xato1>
+</Xato>
 
 ## Masala yechish tartibi
 
@@ -514,7 +514,7 @@ $$
 
 </Reveal>
 
-<Malumotnoma1>
+<Malumotnoma>
 
 <Tarif nomi="Kesishuvchi kuchlar sistemasi" raqam="2.1">
 Ta'sir chiziqlari bitta nuqtada kesishuvchi kuchlar majmuasi.
@@ -560,4 +560,4 @@ burchak $x$ o'qidan soat strelkasiga teskari.
 | Taranglik | Натяжение | Tension |
 | Statik aniqlanmas | Статически неопределимая | Statically indeterminate |
 
-</Malumotnoma1>
+</Malumotnoma>

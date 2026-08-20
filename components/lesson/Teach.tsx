@@ -3,11 +3,7 @@
 import { ReactNode, useId, useState } from "react";
 
 /* ============================================================
-   TAXMIN
-
-   Simulyatsiyadan OLDIN keladi. Talaba avval o'z javobini
-   tanlaydi, keyingina natijani ko'radi. Bu passiv o'qishdan
-   faol o'rganishga o'tkazadi.
+   TAXMIN — simulyatsiyadan oldin keladi
    ============================================================ */
 
 export function Taxmin({
@@ -18,19 +14,14 @@ export function Taxmin({
   children,
 }: {
   savol: string;
-  /** Variantlar ro'yxati, vertikal chiziq bilan ajratilgan */
   variantlar: string;
-  /** To'g'ri variant raqami, 1 dan boshlab */
   togri: number;
-  /** Javobdan keyin chiqadigan izoh */
   izoh?: string;
-  /** Odatda simulyatsiya — javobdan keyin ochiladi */
   children?: ReactNode;
 }) {
   const uid = useId();
   const opts = variantlar.split("|").map((s) => s.trim());
   const [pick, setPick] = useState<number | null>(null);
-
   const ok = pick === togri;
 
   return (
@@ -87,50 +78,115 @@ export function Taxmin({
 }
 
 /* ============================================================
-   TIPIK XATO
+   OCHILADIGAN BLOK — umumiy asos
 
-   "Ko'pchilik shunday o'ylaydi — aslida esa shunday."
-   Xatoni oldindan aytish uni tuzatishdan samaraliroq.
+   Yopiq turadi va o'zini o'zi tanishtiradi: sarlavha ichida
+   nima borligini va taxminan qancha ekanini aytadi. Shunda
+   talaba ochish yoki ochmaslikni ongli tanlaydi.
+   ============================================================ */
+
+function Disclosure({
+  kind,
+  sarlavha,
+  hajm,
+  tone = "neutral",
+  children,
+}: {
+  kind: string;
+  sarlavha: string;
+  hajm?: string;
+  tone?: "neutral" | "force" | "reaction" | "result";
+  children: ReactNode;
+}) {
+  const uid = useId();
+  const [open, setOpen] = useState(false);
+
+  return (
+    <section className={`deep tone-${tone}${open ? " is-open" : ""}`}>
+      <button
+        type="button"
+        className="deep-head"
+        aria-expanded={open}
+        aria-controls={uid}
+        onClick={() => setOpen((v) => !v)}
+      >
+        <span className="deep-mark" aria-hidden="true">
+          {open ? "−" : "+"}
+        </span>
+        <span className="deep-text">
+          <span className="deep-kind">{kind}</span>
+          <span className="deep-title">{sarlavha}</span>
+        </span>
+        {hajm && !open && <span className="deep-size">{hajm}</span>}
+      </button>
+
+      {open && (
+        <div className="deep-body" id={uid}>
+          {children}
+        </div>
+      )}
+    </section>
+  );
+}
+
+/** Umumiy chuqurlashtirish bloki */
+export function Chuqur({
+  sarlavha,
+  hajm,
+  children,
+}: {
+  sarlavha: string;
+  hajm?: string;
+  children: ReactNode;
+}) {
+  return (
+    <Disclosure kind="Chuqurroq" sarlavha={sarlavha} hajm={hajm}>
+      {children}
+    </Disclosure>
+  );
+}
+
+/* ============================================================
+   TIPIK XATO — yopiq, sarlavhada xato fikrning o'zi turadi
    ============================================================ */
 
 export function Xato({
   fikr,
   children,
 }: {
-  /** Noto'g'ri fikr — qisqa, talaba tilida */
   fikr: string;
-  /** Nima uchun noto'g'ri va to'g'risi nima */
   children: ReactNode;
 }) {
   return (
-    <section className="mistake">
-      <p className="mistake-kind">Tipik xato</p>
-      <p className="mistake-claim">&laquo;{fikr}&raquo;</p>
-      <div className="mistake-body">{children}</div>
-    </section>
+    <Disclosure kind="Tipik xato" sarlavha={`«${fikr}»`} tone="force">
+      {children}
+    </Disclosure>
   );
 }
 
 /* ============================================================
-   QADAMLI CHIQARISH
-
-   Har bir qadam ikki qismdan iborat: matematik amal va
-   nima uchun aynan shunday qilinayotgani. Ikkinchisisiz
-   chiqarish yodlashga aylanadi.
+   QADAMLI CHIQARISH — yopiq, qadamlar soni sarlavhada
    ============================================================ */
 
 export function Chiqarish({
-  nomi = "Formulani chiqaramiz",
+  nomi = "To'liq chiqarish",
+  qadamlar,
   children,
 }: {
   nomi?: string;
+  /** Qadamlar soni — talaba ochishdan oldin bilsin */
+  qadamlar?: number;
   children: ReactNode;
 }) {
   return (
-    <section className="derive">
-      <p className="derive-kind">{nomi}</p>
+    <Disclosure
+      kind="Chiqarish"
+      sarlavha={nomi}
+      hajm={qadamlar ? `${qadamlar} qadam` : undefined}
+      tone="reaction"
+    >
       <ol className="derive-list">{children}</ol>
-    </section>
+    </Disclosure>
   );
 }
 
@@ -138,7 +194,6 @@ export function Qadam({
   nima,
   children,
 }: {
-  /** Nima uchun shu qadam qilinmoqda */
   nima: string;
   children: ReactNode;
 }) {
@@ -151,10 +206,46 @@ export function Qadam({
 }
 
 /* ============================================================
-   TEKSHIRUV
+   ISBOT — yopiq
+   ============================================================ */
 
-   Bo'lim oxiridagi kichik savol. Mashqlardan farqi: u
-   yechimni emas, tushunishni tekshiradi va qisqa bo'ladi.
+export function IsbotBlok({
+  nomi = "Isbot",
+  children,
+}: {
+  nomi?: string;
+  children: ReactNode;
+}) {
+  return (
+    <Disclosure kind="Isbot" sarlavha={nomi} tone="reaction">
+      {children}
+      <p className="deep-end" aria-label="isbot tugadi">
+        ∎
+      </p>
+    </Disclosure>
+  );
+}
+
+/* ============================================================
+   MA'LUMOTNOMA — ta'rif va teoremalar ixcham to'plamda
+   ============================================================ */
+
+export function Malumotnoma({
+  sarlavha = "Ta'riflar va teoremalar",
+  children,
+}: {
+  sarlavha?: string;
+  children: ReactNode;
+}) {
+  return (
+    <Disclosure kind="Ma'lumotnoma" sarlavha={sarlavha} tone="result">
+      {children}
+    </Disclosure>
+  );
+}
+
+/* ============================================================
+   TEKSHIRUV — doim ko'rinadi, qisqa
    ============================================================ */
 
 export function Tekshiruv({
@@ -166,7 +257,6 @@ export function Tekshiruv({
   savol: string;
   variantlar: string;
   togri: number;
-  /** Javob izohi */
   children: ReactNode;
 }) {
   const opts = variantlar.split("|").map((s) => s.trim());
@@ -174,7 +264,9 @@ export function Tekshiruv({
   const ok = pick === togri;
 
   return (
-    <section className={`check${pick !== null ? (ok ? " is-ok" : " is-wrong") : ""}`}>
+    <section
+      className={`check${pick !== null ? (ok ? " is-ok" : " is-wrong") : ""}`}
+    >
       <p className="check-kind">Tekshiruv</p>
       <p className="check-q">{savol}</p>
       <div className="check-opts">
@@ -203,5 +295,18 @@ export function Tekshiruv({
       </div>
       {pick !== null && <div className="check-body">{children}</div>}
     </section>
+  );
+}
+
+/* ============================================================
+   ASOSIY G'OYA — darsning o'zagi, ko'zga tashlanadi
+   ============================================================ */
+
+export function Asos({ children }: { children: ReactNode }) {
+  return (
+    <aside className="core">
+      <p className="core-kind">Asosiy g&apos;oya</p>
+      <div className="core-body">{children}</div>
+    </aside>
   );
 }
