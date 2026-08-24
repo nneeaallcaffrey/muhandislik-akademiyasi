@@ -1,11 +1,50 @@
 # Kuchning nuqtaga va o'qqa nisbatan momenti
 
-Oldingi mavzularda kuchlar bir nuqtada kesishardi va ular jismni faqat
-ilgarilanma harakatga keltirishga intilardi. Amalda esa kuch jismni
-**aylantirishi** ham mumkin: eshikni ochish, gaykani burash, richagni
-bosish. Bunday ta'sirning miqdoriy o'lchovi kuch momenti deb ataladi.
+Gaykani kalit bilan burayapsiz. Kuchingiz o'zgarmadi, lekin kalitni
+qiyaroq tortdingiz.
 
-## Kuchning nuqtaga nisbatan momenti
+<Taxmin
+  savol="Kalitga bir xil 150 N kuch qo'yildi. Birinchi holatda dastaga perpendikulyar, ikkinchisida 30° burchak ostida. Buraydigan moment qanday farq qiladi?"
+  variantlar="Deyarli bir xil qoladi | Ikki baravar kamayadi | To'rt baravar kamayadi"
+  togri={2}
+  izoh="Kuchning faqat perpendikulyar qismi buradi. 30° da bu qism butun kuchning yarmiga teng, demak moment ham yarmiga tushadi. Chizmada kuchni burib ko'ring."
+>
+
+<MomentDiagram />
+
+</Taxmin>
+
+<Asos>
+
+Aylantiruvchi ta'sirni kuchning **perpendikulyar qismi** beradi.
+Miqdoriy o'lchovi — kuch va **yelka** ko'paytmasi, bu yerda yelka
+markazdan **ta'sir chizig'igacha** bo'lgan eng qisqa masofa.
+
+</Asos>
+
+<Xato fikr="Yelka — markazdan kuch qo'yilgan nuqtagacha bo'lgan masofa">
+
+Bu faqat kuch shu masofaga perpendikulyar bo'lganda to'g'ri.
+
+Umumiy holatda yelka — markazdan **ta'sir chizig'igacha** o'tkazilgan
+perpendikulyar. Kuch qo'yilgan nuqta esa ta'sir chizig'ining istalgan
+joyida bo'lishi mumkin.
+
+Buni tekshirish oson: chizmada "Qo'yilish nuqtasi" rejimini tanlang va
+nuqtani ta'sir chizig'i bo'ylab suring. Yelka **o'zgarmaydi**, demak
+moment ham o'zgarmaydi.
+
+Aynan shu sababdan kuchning sirpanuvchi vektor ekani (1-mavzu) moment
+tushunchasiga zid emas.
+
+</Xato>
+
+## Asosiy tushunchalar
+
+Statikada shu paytgacha kuchlar jismni siljitishga intilardi. Amalda
+kuch jismni **aylantirishi** ham mumkin: eshikni ochish, gaykani burash,
+richagni bosish. Bunday ta'sirning miqdoriy o'lchovi kuch momenti deb
+ataladi.
 
 <Tarif nomi="Yelka" raqam="3.1">
 
@@ -13,10 +52,6 @@ Moment markazidan kuchning ta'sir chizig'igacha bo'lgan **perpendikulyar
 masofa** kuchning shu nuqtaga nisbatan **yelkasi** deb ataladi.
 
 </Tarif>
-
-Diqqat qiling: yelka moment markazidan kuchning qo'yilish nuqtasigacha
-bo'lgan masofa emas, balki **ta'sir chizig'igacha** bo'lgan eng qisqa
-masofa.
 
 <Tarif nomi="Kuchning nuqtaga nisbatan momenti" raqam="3.2">
 
@@ -33,19 +68,16 @@ Ishora aylanish yo'nalishi bilan belgilanadi.
 
 <Eslatma>
 **Ishora konvensiyasi.** Soat strelkasiga **teskari** aylanish musbat,
-soat strelkasi **bo'ylab** aylanish manfiy deb qabul qilinadi. Momentning
-o'lchov birligi — nyuton-metr (N·m).
+soat strelkasi **bo'ylab** aylanish manfiy. O'lchov birligi —
+nyuton-metr (N·m).
 </Eslatma>
 
-Momentni koordinatalar orqali ham hisoblash mumkin. Agar kuch $A(x, y)$
-nuqtaga qo'yilgan bo'lsa va uning proyeksiyalari $F_x$, $F_y$ bo'lsa:
+Momentni koordinatalar orqali ham hisoblash mumkin. Bu usul ishorani
+avtomatik beradi va yelkani alohida topish zaruratini yo'qotadi:
 
 $$
 M_O = x F_y - y F_x
 $$
-
-Bu ifoda ishorani avtomatik beradi va yelkani alohida topish zaruratini
-yo'qotadi.
 
 ### Momentning asosiy xossalari
 
@@ -59,21 +91,35 @@ nisbatan momenti nolga teng: $d = 0$, demak $M_O = 0$.
 <Natija nomi="Kuchni ta'sir chizig'i bo'ylab ko'chirish">
 
 Kuchni o'z ta'sir chizig'i bo'ylab ko'chirganda yelka o'zgarmaydi, demak
-moment ham o'zgarmaydi. Bu moment tushunchasi kuchning sirpanuvchi vektor
-ekaniga zid emasligini ko'rsatadi.
+moment ham o'zgarmaydi.
 
 </Natija>
 
-Quyidagi chizmada kuchni burib, uning qo'yilish nuqtasini surib, yelka va
-moment qanday o'zgarishini kuzatish mumkin.
+<Tekshiruv
+  savol="Kuchning ta'sir chizig'i moment markazidan o'tadi. Moment qanchaga teng?"
+  variantlar="Kuchga teng | Nolga teng | Aniqlab bo'lmaydi"
+  togri={2}
+>
 
-<MomentDiagram />
+Ta'sir chizig'i markazdan o'tsa, unga o'tkazilgan perpendikulyar
+uzunligi nolga teng:
+
+$$
+d = 0 \quad \Rightarrow \quad M_O = F \cdot 0 = 0
+$$
+
+Bunday kuch jismni **buramaydi** — u faqat siljitishga intiladi.
+
+Bu xossa masala yechishda asosiy vosita bo'ladi: moment markazini
+noma'lum kuchlar o'tadigan nuqtaga tanlasangiz, ular tenglamadan
+yo'qoladi va hisob sezilarli soddalashadi.
+
+</Tekshiruv>
 
 ## Varinyon teoremasi
 
-Bir necha kuchning birgalikdagi aylantiruvchi ta'sirini har birini alohida
-hisoblab topish mumkinmi? Javob ijobiy va u alohida teorema sifatida
-ifodalanadi.
+Qiya kuchning momentini topish uchun har safar yelkani geometrik
+qidirish noqulay. Qulayroq yo'l bor.
 
 <Teorema nomi="Varinyon teoremasi" raqam="3.1">
 
@@ -87,54 +133,47 @@ $$
 
 </Teorema>
 
-<Isbot>
+<IsbotBlok>
 
-Kuchlar $A$ nuqtada kesishsin. Natijaviy kuch ularning geometrik
-yig'indisiga teng:
-
-$$
-\overrightarrow{R} = \sum_{i=1}^{n} \overrightarrow{F}_i
-$$
-
-Vektor tenglikni koordinata o'qlariga proyeksiyalaymiz:
+Kuchlar $A(x, y)$ nuqtada kesishsin. Natijaviy kuch ularning geometrik
+yig'indisiga teng; uni o'qlarga proyeksiyalaymiz:
 
 $$
 R_x = \sum F_{ix}, \qquad R_y = \sum F_{iy}
 $$
 
-Barcha kuchlar bitta $A(x, y)$ nuqtaga qo'yilgani uchun natijaviy kuchning
-momenti quyidagicha yoziladi:
+Barcha kuchlar bitta nuqtaga qo'yilgani uchun natijaviy kuchning
+momenti:
 
 $$
 M_O(\overrightarrow{R}) = x R_y - y R_x
 = x \sum F_{iy} - y \sum F_{ix}
 $$
 
-Yig'indi belgisini qavsdan tashqariga chiqaramiz:
+$x$ va $y$ o'zgarmas bo'lgani uchun ularni yig'indi ichiga kiritamiz:
 
 $$
 M_O(\overrightarrow{R}) = \sum \left( x F_{iy} - y F_{ix} \right)
 = \sum M_O(\overrightarrow{F}_i)
 $$
 
-</Isbot>
+</IsbotBlok>
 
-Teoremaning amaliy qiymati katta: qiya kuchning momentini topish uchun uni
+Teoremaning amaliy qiymati: qiya kuchning momentini topish uchun uni
 tashkil etuvchilarga yoyish va har birining momentini alohida hisoblash
-qulayroq bo'ladi. Ko'pincha tashkil etuvchilardan biri moment markazidan
-o'tadi va uning momenti nolga aylanadi.
+qulayroq. Ko'pincha tashkil etuvchilardan biri moment markazidan o'tadi
+va uning momenti nolga aylanadi.
 
 ## Kuchning o'qqa nisbatan momenti
 
-Fazoviy masalalarda jism nuqta atrofida emas, **o'q atrofida** buriladi:
-val, shpindel, eshik ilgagi. Bunday holatlar uchun alohida tushuncha
-kiritiladi.
+Fazoviy masalalarda jism nuqta atrofida emas, **o'q atrofida**
+buriladi: val, shpindel, eshik ilgagi.
 
 <Tarif nomi="Kuchning o'qqa nisbatan momenti" raqam="3.3">
 
-Kuchning $z$ o'qqa nisbatan momenti deb, kuchning shu o'qqa perpendikulyar
-tekislikdagi proyeksiyasining, o'q va tekislik kesishgan nuqtaga nisbatan
-momentiga aytiladi:
+Kuchning $z$ o'qqa nisbatan momenti deb, kuchning shu o'qqa
+perpendikulyar tekislikdagi proyeksiyasining, o'q va tekislik kesishgan
+nuqtaga nisbatan momentiga aytiladi:
 
 $$
 M_z(\overrightarrow{F}) = M_O(\overrightarrow{F}_{xy})
@@ -144,32 +183,50 @@ $$
 
 ### Hisoblash tartibi
 
-1. O'qqa perpendikulyar tekislik o'tkaziladi va uning o'q bilan kesishgan
+1. O'qqa perpendikulyar tekislik o'tkaziladi, uning o'q bilan kesishgan
    nuqtasi $O$ belgilanadi.
-2. Kuch shu tekislikka proyeksiyalanadi — $\overrightarrow{F}_{xy}$ hosil
-   bo'ladi.
+2. Kuch shu tekislikka proyeksiyalanadi — $\overrightarrow{F}_{xy}$.
 3. Proyeksiyaning $O$ nuqtaga nisbatan momenti topiladi.
 
-<Natija nomi="Moment nolga teng bo'ladigan ikki holat">
+<Natija nomi="Moment nolga teng bo'ladigan shart">
 
-Kuchning o'qqa nisbatan momenti quyidagi hollarda nolga teng bo'ladi:
+Kuchning o'qqa nisbatan momenti nolga teng bo'ladi, agar **kuch va o'q
+bitta tekislikda yotsa**.
 
-1. Kuch o'qqa **parallel** bo'lsa — tekislikdagi proyeksiyasi nolga teng.
-2. Kuchning ta'sir chizig'i o'qni **kesib o'tsa** — proyeksiyaning yelkasi
-   nolga teng.
-
-Ikkala holatni birlashtirib aytish mumkin: **kuch va o'q bitta tekislikda
-yotsa, moment nolga teng.**
+Bu ikkita alohida holatni birlashtiradi: kuch o'qqa **parallel** bo'lsa
+(tekislikdagi proyeksiyasi nol) yoki o'qni **kesib o'tsa** (proyeksiyaning
+yelkasi nol).
 
 </Natija>
 
 <Eslatma>
-Bu natija fazoviy masalalarni yechishda hal qiluvchi ahamiyatga ega: o'qni
-noma'lum kuchlar kesib o'tadigan qilib tanlash tenglamada noma'lumlar
-sonini kamaytiradi.
+Bu natija fazoviy masalalarni yechishda hal qiluvchi ahamiyatga ega:
+o'qni noma'lum kuchlar kesib o'tadigan qilib tanlash tenglamada
+noma'lumlar sonini kamaytiradi.
 </Eslatma>
 
-### Vektor ko'rinishi
+<Tekshiruv
+  savol="Eshik vertikal ilgak atrofida buriladi. Qaysi kuch eshikni umuman burolmaydi?"
+  variantlar="Eshik tekisligiga perpendikulyar kuch | Vertikal yo'nalgan kuch | Ilgak yonidagi kuch"
+  togri={2}
+>
+
+Vertikal kuch ilgak o'qiga **parallel**, demak o'qqa perpendikulyar
+tekislikdagi proyeksiyasi nolga teng:
+
+$$
+\overrightarrow{F}_{xy} = 0 \quad \Rightarrow \quad M_z = 0
+$$
+
+U eshikni faqat pastga bosadi yoki yuqoriga ko'taradi.
+
+Uchinchi variantda moment nolga teng **emas** — u shunchaki kichik,
+chunki yelka qisqa. **Kichik moment** va **nol moment** har xil
+narsalar; bu farqni ajratish muhim.
+
+</Tekshiruv>
+
+<Chuqur sarlavha="Momentning vektor ko'rinishi" hajm="qisqa">
 
 Fazoda moment skalyar emas, **vektor** kattalik bo'ladi va vektor
 ko'paytma orqali aniqlanadi:
@@ -179,24 +236,30 @@ $$
 $$
 
 Bu yerda $\overrightarrow{r}$ — moment markazidan kuchning qo'yilish
-nuqtasiga o'tkazilgan radius-vektor. Moment vektori aylanish tekisligiga
-perpendikulyar bo'lib, uning moduli:
+nuqtasiga o'tkazilgan radius-vektor.
+
+Moment vektori aylanish tekisligiga perpendikulyar, moduli esa:
 
 $$
-\left| \overrightarrow{M_O} \right| = F \cdot r \sin\alpha = F \cdot d
+\left| \overrightarrow{M_O} \right| = F \, r \sin\alpha = F \cdot d
+$$
+
+Ya'ni $r\sin\alpha$ — bu aynan yelka. Vektor ko'paytma ta'rifi yelka
+tushunchasini o'z ichiga oladi.
+
+Tashkil etuvchilari:
+
+$$
+M_x = y F_z - z F_y, \qquad
+M_y = z F_x - x F_z, \qquad
+M_z = x F_y - y F_x
 $$
 
 Yassi masalada moment vektori doim tekislikka perpendikulyar bo'lgani
-uchun uni skalyar kattalik sifatida ishora bilan yozish yetarli.
+uchun faqat oxirgisi qoladi va uni skalyar sifatida ishora bilan yozish
+yetarli.
 
-## Masala yechish tartibi
-
-1. Moment markazi yoki o'q tanlanadi. Noma'lum kuchlar u orqali o'tsa,
-   ularning momenti nolga aylanadi va hisob soddalashadi.
-2. Ishora konvensiyasi belgilanadi va chizmada ko'rsatiladi.
-3. Har bir kuch uchun yelka topiladi yoki kuch tashkil etuvchilarga
-   yoyilib, Varinyon teoremasi qo'llaniladi.
-4. Momentlar ishorasi bilan yig'iladi.
+</Chuqur>
 
 ## Namunaviy masala
 
@@ -204,60 +267,106 @@ Uzunligi $l$ bo'lgan gorizontal richagning $O$ nuqtasi sharnirli. Uning
 erkin uchiga gorizontga nisbatan $\alpha$ burchak ostida $F$ kuch
 qo'yilgan. Kuchning $O$ nuqtaga nisbatan momentini toping.
 
-**Birinchi usul — yelka orqali.** Yelka $O$ dan ta'sir chizig'igacha
-bo'lgan perpendikulyar masofa:
+Natija:
+
+$$
+M_O = F \, l \sin\alpha
+$$
+
+<Chiqarish nomi="Ikki xil usulda yechamiz" qadamlar={4}>
+
+<Qadam nima="Birinchi usul — yelkani geometrik topamiz. O dan ta'sir chizig'igacha perpendikulyar tushiramiz.">
+
+Hosil bo'lgan to'g'ri burchakli uchburchakda gipotenuza $l$ ga teng,
+izlangan kateta esa $\alpha$ burchakka qarshi yotadi:
 
 $$
 d = l \sin\alpha
 $$
 
-$$
-M_O = F \cdot d = F l \sin\alpha
-$$
+</Qadam>
 
-**Ikkinchi usul — Varinyon teoremasi orqali.** Kuchni tashkil
-etuvchilarga yoyamiz:
+<Qadam nima="Moment ta'rifini qo'llaymiz.">
 
 $$
-F_x = F\cos\alpha, \qquad F_y = F\sin\alpha
+M_O = F \cdot d = F \, l \sin\alpha
 $$
 
-Gorizontal tashkil etuvchining ta'sir chizig'i $O$ nuqtadan o'tadi, demak
-uning momenti nolga teng. Vertikal tashkil etuvchining yelkasi $l$ ga
-teng:
+</Qadam>
+
+<Qadam nima="Ikkinchi usul — Varinyon teoremasi. Kuchni tashkil etuvchilarga yoyamiz.">
 
 $$
-M_O = 0 + F\sin\alpha \cdot l = F l \sin\alpha
+F_x = F\cos\alpha \qquad F_y = F\sin\alpha
 $$
 
-Ikkala usul bir xil natija berdi.
+</Qadam>
+
+<Qadam nima="Har bir tashkil etuvchining momentini alohida topamiz. Gorizontal tashkil etuvchining ta'sir chizig'i O nuqtadan o'tadi.">
+
+$$
+M_O(F_x) = 0
+$$
+
+Vertikal tashkil etuvchining yelkasi $l$ ga teng:
+
+$$
+M_O(F_y) = F\sin\alpha \cdot l
+$$
+
+Yig'indisi:
+
+$$
+M_O = 0 + F \, l \sin\alpha = F \, l \sin\alpha
+$$
+
+Ikkala usul bir xil natija berdi. Ikkinchisi ko'pincha tezroq, chunki
+geometrik qidiruv o'rniga oddiy proyeksiyalash bajariladi.
+
+</Qadam>
+
+</Chiqarish>
 
 ### Natijalarning tahlili
 
-$\sin\alpha$ ko'paytuvchisi muhim xulosaga olib keladi. Kuch richagga
-perpendikulyar bo'lganda, ya'ni $\alpha = 90°$ da, $\sin\alpha = 1$ va
-moment eng katta qiymatga chiqadi. Kuch richag bo'ylab yo'nalganda
-($\alpha = 0$) moment nolga aylanadi — bunday kuch jismni umuman
+$\sin\alpha$ ko'paytuvchisi hamma narsani hal qiladi:
+
+| $\alpha$ | 90° | 60° | 45° | 30° | 10° | 0° |
+|---|---|---|---|---|---|---|
+| $\sin\alpha$ | 1,00 | 0,87 | 0,71 | 0,50 | 0,17 | 0 |
+
+Kuch richagga **perpendikulyar** bo'lganda moment maksimal. Richag
+**bo'ylab** yo'nalganda nolga aylanadi — bunday kuch jismni umuman
 buramaydi.
 
-Demak **aylantiruvchi ta'sirni faqat perpendikulyar tashkil etuvchi
-beradi.**
+Demak aylantiruvchi ta'sirni faqat **perpendikulyar tashkil etuvchi**
+beradi.
+
+Boshidagi savolga javob: $30°$ da $\sin 30° = 0{,}5$, demak moment aynan
+ikki baravar kamayadi.
+
+## Masala yechish tartibi
+
+1. **Moment markazini tanlang.** Noma'lum kuchlar u orqali o'tsa,
+   ularning momenti nolga aylanadi.
+2. **Ishora konvensiyasini** belgilang va chizmada ko'rsating.
+3. Har bir kuch uchun **yelkani toping** yoki kuchni tashkil
+   etuvchilarga yoyib Varinyon teoremasini qo'llang.
+4. Momentlarni **ishorasi bilan** yig'ing.
 
 ## Amaliy tatbiqlar
 
-**Gayka kaliti.** Kalitning dastasi qanchalik uzun bo'lsa, bir xil kuch
-bilan shuncha katta moment hosil bo'ladi. Dastani uzaytiruvchi quvur aynan
-shu maqsadda ishlatiladi. Kuchni dastaga perpendikulyar qo'yish esa
+**Gayka kaliti.** Dasta uzunligi yelkani belgilaydi. Uzaytiruvchi quvur
+aynan shu maqsadda kiydiriladi. Kuchni perpendikulyar qo'yish esa
 yelkani maksimal qiladi.
 
-**Dinamometrik kalit.** Rezbali biriktirishlarni tortishda moment aniq
-belgilangan qiymatda bo'lishi kerak: kam bo'lsa biriktirish bo'shaydi,
-ortiq bo'lsa rezba uziladi. Shuning uchun avtomobil g'ildiragi
-boltlaridan tortib aviatsiya biriktirishlarigacha moment nazorat qilinadi.
+**Dinamometrik kalit.** Rezbali biriktirishlarda moment aniq belgilangan
+qiymatda bo'lishi kerak: kam bo'lsa biriktirish bo'shaydi, ortiq bo'lsa
+rezba uziladi. Avtomobil g'ildiragi boltlaridan aviatsiya
+biriktirishlarigacha moment nazorat qilinadi.
 
 **Eshik dastasi.** Dasta har doim ilgakdan eng uzoq chekkaga
-o'rnatiladi — yelkani maksimal qilish uchun. Ilgak yonidan itarib eshikni
-ochish ancha qiyin.
+o'rnatiladi — yelkani maksimal qilish uchun.
 
 <Eslatma>
 Keltirilgan modellar o'quv xarakteriga ega. Rezbali biriktirishlarni
@@ -268,7 +377,7 @@ muvofiq hisoblanishi shart.
 
 ## Mustahkamlash mashqlari
 
-<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+<Reveal label="Mashqlarni ochish" note="4 ta mashq">
 
 <Exercise type="numeric" answer={45} tolerance={0.5} unit="N·m" label="1-mashq · yelka orqali">
 
@@ -284,7 +393,7 @@ teng bo'ladi.
 </Hint>
 
 <Solution>
-Kuch dastaga perpendikulyar bo'lgani uchun yelka $d = l = 0{,}30$ m.
+Kuch perpendikulyar bo'lgani uchun yelka $d = l = 0{,}30$ m:
 
 $$
 M_O = F \cdot d = 150 \cdot 0{,}30 = 45{,}0 \ \text{N·m}
@@ -306,14 +415,12 @@ $d = l\sin\alpha$ ga teng bo'ladi.
 </Hint>
 
 <Solution>
-Yelka burchak bilan kamayadi:
-
 $$
-d = l\sin\alpha = 0{,}30 \cdot \sin 30° = 0{,}30 \cdot 0{,}5 = 0{,}15 \ \text{m}
+d = l\sin\alpha = 0{,}30 \cdot 0{,}5 = 0{,}15 \ \text{m}
 $$
 
 $$
-M_O = F \cdot d = 150 \cdot 0{,}15 = 22{,}5 \ \text{N·m}
+M_O = 150 \cdot 0{,}15 = 22{,}5 \ \text{N·m}
 $$
 
 Kuch moduli o'zgarmagan bo'lsa ham, moment ikki baravar kamaydi. Shuning
@@ -322,7 +429,43 @@ uchun kalitni har doim perpendikulyar tortish tavsiya etiladi.
 
 </Exercise>
 
-<Exercise type="choice" label="3-mashq · moment nolga teng">
+<Exercise type="choice" label="3-mashq · yelkaning ta'rifi">
+
+<Question>
+Kuch qo'yilgan nuqtani uning **ta'sir chizig'i bo'ylab** siljitdik.
+Moment qanday o'zgaradi?
+</Question>
+
+<Choice why="Yelka o'zgarmaydi, chunki u markazdan ta'sir chizig'igacha bo'lgan masofa — qo'yilish nuqtasigacha emas.">
+Ortadi, chunki masofa o&apos;zgardi
+</Choice>
+
+<Choice correct>
+O&apos;zgarmaydi
+</Choice>
+
+<Choice why="Kamayishi uchun yelka qisqarishi kerak, lekin ta'sir chizig'i o'z joyida qoldi.">
+Kamayadi
+</Choice>
+
+<Solution>
+Yelka — markazdan **ta'sir chizig'igacha** bo'lgan perpendikulyar
+masofa. Kuchni o'z chizig'i bo'ylab surganda chiziq o'z joyida qoladi,
+demak yelka ham o'zgarmaydi:
+
+$$
+M_O = F \cdot d = \text{const}
+$$
+
+Bu natija kuchning **sirpanuvchi vektor** ekani bilan mos: uni ta'sir
+chizig'i bo'ylab ko'chirish jismning holatini o'zgartirmaydi.
+
+Chizmada "Qo'yilish nuqtasi" rejimida buni bevosita tekshirish mumkin.
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="4-mashq · o'qqa nisbatan moment">
 
 <Question>
 Eshik vertikal ilgak o'qi atrofida buriladi. Quyidagi kuchlardan qaysi
@@ -330,15 +473,15 @@ biri eshikni umuman burolmaydi?
 </Question>
 
 <Choice why="Eshik tekisligiga perpendikulyar kuch eng samarali aylantiradi — bu eshikni ochishning odatiy usuli.">
-Eshik tekisligiga perpendikulyar, dasta yonida qo'yilgan kuch
+Eshik tekisligiga perpendikulyar, dasta yonida qo&apos;yilgan kuch
 </Choice>
 
 <Choice correct>
-Ilgak o'qiga parallel, vertikal yo'nalgan kuch
+Ilgak o&apos;qiga parallel, vertikal yo&apos;nalgan kuch
 </Choice>
 
 <Choice why="Bunday kuch eshikni buradi, faqat yelka kichik bo'lgani uchun katta kuch talab etiladi.">
-Eshik tekisligiga perpendikulyar, ilgak yonida qo'yilgan kuch
+Eshik tekisligiga perpendikulyar, ilgak yonida qo&apos;yilgan kuch
 </Choice>
 
 <Solution>
@@ -353,15 +496,37 @@ Vertikal kuch eshikni faqat pastga bosadi yoki yuqoriga ko'taradi, lekin
 ilgak atrofida burmaydi.
 
 Uchinchi variantda moment nolga teng emas — u shunchaki kichik, chunki
-yelka qisqa. Bu ikki holatni farqlash muhim: **kichik moment** va
-**nol moment** har xil narsalar.
+yelka qisqa. **Kichik moment** va **nol moment** har xil narsalar.
 </Solution>
 
 </Exercise>
 
 </Reveal>
 
-## Atamalar
+<Malumotnoma>
+
+**Asosiy formulalar:**
+
+$$
+M_O = \pm F \cdot d
+\qquad
+M_O = x F_y - y F_x
+\qquad
+\overrightarrow{M_O} = \overrightarrow{r} \times \overrightarrow{F}
+$$
+
+**Yelka** — moment markazidan ta'sir chizig'igacha bo'lgan
+perpendikulyar masofa.
+
+**Varinyon teoremasi:** natijaviy kuchning momenti tashkil etuvchilar
+momentlari yig'indisiga teng.
+
+**Moment nolga teng bo'ladi:**
+
+- ta'sir chizig'i moment markazidan o'tsa;
+- kuch va o'q bitta tekislikda yotsa (o'qqa nisbatan).
+
+**Ishora:** soat strelkasiga teskari — musbat. Birlik — N·m.
 
 | O'zbekcha | Ruscha | Inglizcha |
 |---|---|---|
@@ -374,3 +539,5 @@ yelka qisqa. Bu ikki holatni farqlash muhim: **kichik moment** va
 | Radius-vektor | Радиус-вектор | Position vector |
 | Vektor ko'paytma | Векторное произведение | Cross product |
 | Buraydigan moment | Крутящий момент | Torque |
+
+</Malumotnoma>

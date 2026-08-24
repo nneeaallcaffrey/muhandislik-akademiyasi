@@ -18,6 +18,9 @@ import RotationDiagram from "@/components/sim/RotationDiagram";
 import { Taxmin, Chuqur, Xato, Chiqarish, Qadam, IsbotBlok, Malumotnoma, Tekshiruv, Asos } from "@/components/lesson/Teach";
 import Exercise, {Question, Hint, Solution, Choice,} from "@/components/exercise/Exercise";
 import {Tarif, Aksioma, Teorema, Isbot, Natija, Eslatma,} from "@/components/lesson/Blocks";
+import SpatialForce from "@/components/sim/SpatialForce";
+import SpatialMotion from "@/components/sim/SpatialMotion";
+import CoriolisDiagram from "@/components/sim/CoriolisDiagram";
 import Reveal from "@/components/ui/Reveal";
 /**
  * Komponentlar shu yerda ro'yxatga olinadi.
@@ -50,6 +53,9 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     MechanismAnimator,
     RotationDiagram,
     Taxmin, Chuqur, Xato, Chiqarish, Qadam, IsbotBlok, Malumotnoma, Tekshiruv, Asos,
+    SpatialForce, 
+    SpatialMotion,
+    CoriolisDiagram,
     // mashqlar
     Exercise,
     Question,

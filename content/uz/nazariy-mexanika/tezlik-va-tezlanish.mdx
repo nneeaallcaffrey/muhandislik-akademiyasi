@@ -1,14 +1,34 @@
 # Moddiy nuqtaning tezligi va tezlanishi
 
-Traektoriya nuqta qayerda harakatlanishini ko'rsatadi, lekin qanday tez
-ekanini aytmaydi. Bu savolga tezlik va tezlanish javob beradi.
+Avtomobil aylanma yo'lda **o'zgarmas tezlik** bilan ketmoqda.
+
+<Taxmin
+  savol="Tezlik moduli o'zgarmayapti. Avtomobilning tezlanishi qanday?"
+  variantlar="Nolga teng — tezlik o'zgarmayapti | Noldan farqli va markazga yo'nalgan | Noldan farqli va harakat bo'ylab yo'nalgan"
+  togri={2}
+  izoh="Tezlik VEKTOR kattalik. U o'zgarishi uchun moduli o'zgarishi shart emas — yo'nalishi o'zgarsa ham yetarli. Chizmada 'Aylana bo'ylab tekis' namunasini tanlang: urinma tezlanish nolga teng, normal esa noldan farqli."
+>
+
+<MotionDiagram initial="aylana" />
+
+</Taxmin>
+
+<Asos>
+
+Tezlik ikki sababga ko'ra o'zgarishi mumkin: **moduli** o'zgaradi yoki
+**yo'nalishi** o'zgaradi.
+
+Shunga mos ravishda tezlanish ikkita tashkil etuvchiga yoyiladi:
+urinma tezlanish modulni, normal tezlanish yo'nalishni o'zgartiradi.
+
+</Asos>
 
 ## Tezlik
 
 <Tarif nomi="O'rtacha tezlik" raqam="12.1">
 
-Radius-vektor orttirmasining shu orttirma sodir bo'lgan vaqtga
-nisbati **o'rtacha tezlik** deb ataladi:
+Radius-vektor orttirmasining shu orttirma sodir bo'lgan vaqtga nisbati
+**o'rtacha tezlik** deb ataladi:
 
 $$
 \overrightarrow{v}_{\text{o'rt}} = \frac{\Delta \overrightarrow{r}}{\Delta t}
@@ -37,14 +57,21 @@ yo'nalishida yotadi.
 
 </Natija>
 
-<Isbot>
+<IsbotBlok>
 
 Orttirma vektor $\Delta\overrightarrow{r}$ traektoriyaning ikki
-nuqtasini tutashtiruvchi vatarni ifodalaydi. $\Delta t$ nolga
-intilganda ikkinchi nuqta birinchisiga yaqinlashadi va vatar chegaraviy
-holatda urinmaga aylanadi.
+nuqtasini tutashtiruvchi **vatarni** ifodalaydi.
 
-</Isbot>
+$\Delta t$ nolga intilganda ikkinchi nuqta birinchisiga cheksiz
+yaqinlashadi. Geometriyadan ma'lum: vatar chegaraviy holatda
+**urinmaga** aylanadi.
+
+Bo'linuvchi $\Delta t > 0$ musbat son bo'lgani uchun bo'lish vektorning
+yo'nalishini o'zgartirmaydi — u faqat uzunlikni o'zgartiradi.
+
+Demak tezlik vektori urinma bo'ylab, harakat tomon yo'nalgan.
+
+</IsbotBlok>
 
 Koordinata usulida tezlik tashkil etuvchilari koordinatalarning
 hosilalariga teng:
@@ -58,10 +85,7 @@ v = \sqrt{v_x^2 + v_y^2 + v_z^2}
 $$
 
 Tabiiy usulda esa tezlik moduli yoy koordinatasining hosilasiga teng:
-
-$$
-v = \dot{s}
-$$
+$v = \dot{s}$.
 
 ## Tezlanish
 
@@ -77,25 +101,30 @@ $$
 
 </Tarif>
 
-Koordinata usulida:
+<Xato fikr="Tezlanish ham traektoriyaga urinma bo'ylab yo'naladi">
 
-$$
-a_x = \ddot{x}, \qquad a_y = \ddot{y}, \qquad a_z = \ddot{z}
-$$
+Bu tezlik uchun to'g'ri, tezlanish uchun **noto'g'ri**.
 
-<Eslatma>
-Tezlanish vektori traektoriyaga urinma **emas**. U har doim
-traektoriyaning botiq tomoniga qarab og'adi. Bu tezlik bilan asosiy
-farqi.
-</Eslatma>
+Tezlanish vektori traektoriyaning **botiq tomoniga** qarab og'adi.
+Faqat to'g'ri chiziqli harakatda u urinma bilan ustma-ust tushadi.
+
+Sabab: tezlanish tezlikning o'zgarishini o'lchaydi. Traektoriya
+egilganda tezlik yo'nalishi ham o'zgaradi, va bu o'zgarish **egrilik
+markazi tomon** yo'nalgan bo'ladi.
+
+Aylana bo'ylab tekis harakatda buni eng aniq ko'rish mumkin: tezlik
+urinma bo'ylab, tezlanish esa unga **perpendikulyar** — markazga
+yo'nalgan.
+
+Chizmada har qanday egri chiziqli namunani tanlab tekshiring: qizil
+vektor hech qachon ko'k vektor bilan bir chiziqda yotmaydi (agar
+harakat to'g'ri chiziqli bo'lmasa).
+
+</Xato>
 
 ## Tezlanishning tabiiy o'qlardagi yoyilishi
 
-Tezlik ikki sababga ko'ra o'zgarishi mumkin: **moduli** o'zgaradi yoki
-**yo'nalishi** o'zgaradi. Shunga mos ravishda tezlanish ikkita tashkil
-etuvchiga yoyiladi.
-
-<Teorema nomi="Tezlanishning tabiiy o'qlardagi yoyilishi" raqam="12.1">
+<Teorema nomi="Tezlanishning yoyilishi" raqam="12.1">
 
 Tezlanish vektori urinma va normal tashkil etuvchilar yig'indisi
 sifatida ifodalanadi:
@@ -112,40 +141,53 @@ bu yerda $\rho$ — traektoriyaning shu nuqtadagi **egrilik radiusi**.
 
 </Teorema>
 
-<Isbot>
+<IsbotBlok>
 
-Tezlikni modul va urinma birlik vektor ko'paytmasi sifatida yozamiz:
+**1.** Tezlikni modul va urinma birlik vektor ko'paytmasi sifatida
+yozamiz:
 
 $$
 \overrightarrow{v} = v \cdot \overrightarrow{\tau}
 $$
 
-Ko'paytmaning hosilasini olamiz:
+**2.** Ko'paytmaning hosilasini olamiz:
 
 $$
 \overrightarrow{a} = \frac{dv}{dt}\overrightarrow{\tau}
 + v \frac{d\overrightarrow{\tau}}{dt}
 $$
 
-Birinchi had urinma bo'ylab yo'nalgan. Ikkinchi hadda birlik vektorning
-hosilasi turibdi. Uning moduli o'zgarmas bo'lgani uchun hosila unga
-perpendikulyar, ya'ni normal bo'ylab yotadi. Egrilik ta'rifidan:
+**3.** Birinchi had urinma bo'ylab yo'nalgan — bu $a_\tau$.
+
+**4.** Ikkinchi hadda birlik vektorning hosilasi turibdi. Birlik
+vektorning **moduli o'zgarmas**, faqat yo'nalishi buriladi. O'zgarmas
+modulli vektorning hosilasi esa unga **perpendikulyar** bo'ladi.
+
+Buni tekshirish oson: $\overrightarrow{\tau} \cdot \overrightarrow{\tau}
+= 1$. Ikkala tomonni differensiallaymiz:
+
+$$
+2\,\overrightarrow{\tau} \cdot \frac{d\overrightarrow{\tau}}{dt} = 0
+$$
+
+Skalyar ko'paytma nolga teng, demak vektorlar perpendikulyar.
+
+**5.** Egrilik ta'rifidan hosilaning moduli topiladi:
 
 $$
 \frac{d\overrightarrow{\tau}}{dt} = \frac{v}{\rho} \overrightarrow{n}
 $$
 
-Natijada:
+**6.** Natijada:
 
 $$
 \overrightarrow{a} = \frac{dv}{dt}\overrightarrow{\tau}
 + \frac{v^2}{\rho}\overrightarrow{n}
 $$
 
-</Isbot>
+</IsbotBlok>
 
-Tashkil etuvchilar o'zaro perpendikulyar bo'lgani uchun to'liq tezlanish
-moduli:
+Tashkil etuvchilar o'zaro perpendikulyar bo'lgani uchun:
 
 $$
 a = \sqrt{a_\tau^2 + a_n^2}
@@ -165,65 +207,127 @@ $$
 - $a_\tau = 0$, $a_n \neq 0$ — egri chiziqli tekis harakat
 - $a_\tau \neq 0$, $a_n \neq 0$ — egri chiziqli o'zgaruvchan harakat
 
-Agar $a_\tau$ va $v$ ishoralari bir xil bo'lsa, harakat **tezlanuvchan**,
-har xil bo'lsa **sekinlanuvchan** bo'ladi.
+$a_\tau$ va $v$ ishoralari bir xil bo'lsa harakat **tezlanuvchan**,
+har xil bo'lsa **sekinlanuvchan**.
 
 </Natija>
 
-Quyidagi chizmada turli harakat turlarini tanlab, tashkil etuvchilar
-qanday o'zgarishini kuzatish mumkin. Egrilik doirasi yashil punktirda
-ko'rsatilgan.
+<Tekshiruv
+  savol="Avtomobil to'g'ri yo'lda tormozlanmoqda. Tezlanishning qaysi tashkil etuvchisi noldan farqli?"
+  variantlar="Faqat urinma | Faqat normal | Ikkalasi ham"
+  togri={1}
+>
 
-<MotionDiagram initial="aylana" />
-
-## Masala yechish tartibi
-
-1. Harakat tenglamalari yoziladi.
-2. Koordinatalarni differensiallab, tezlik tashkil etuvchilari topiladi.
-3. Tezlik moduli hisoblanadi.
-4. Ikkinchi marta differensiallab, tezlanish tashkil etuvchilari
-   topiladi.
-5. Urinma tezlanish tezlik modulining hosilasi sifatida, normal
-   tezlanish esa qolgan qism sifatida aniqlanadi:
+Yo'l to'g'ri, demak egrilik radiusi cheksizga teng:
 
 $$
-a_n = \sqrt{a^2 - a_\tau^2}
+a_n = \frac{v^2}{\rho} = \frac{v^2}{\infty} = 0
 $$
 
-6. Kerak bo'lsa egrilik radiusi topiladi: $\rho = v^2 / a_n$.
+Tezlik moduli kamayib bormoqda, shuning uchun urinma tezlanish noldan
+farqli va manfiy:
+
+$$
+a_\tau = \frac{dv}{dt} < 0
+$$
+
+Tezlanish tezlikka **qarama-qarshi** yo'nalgan — bu sekinlanuvchan
+harakatning belgisi.
+
+</Tekshiruv>
+
+## Fazoviy harakat
+
+Yuqoridagi barcha formulalar fazoda ham o'zgarishsiz ishlaydi. Quyidagi
+chizmada uch o'lchamli traektoriyalarni ko'rish mumkin — sahnani
+sichqoncha bilan burib, turli tomondan qarang.
+
+<SpatialMotion initial="vint" />
+
+<Chuqur sarlavha="Vintli chiziq — nima uchun tezlanish o'zgarmas" hajm="qisqa">
+
+Vintli chiziqda nuqta aylana bo'ylab buriladi va bir vaqtda o'q bo'ylab
+tekis siljiydi.
+
+Tezlik moduli o'zgarmaydi: aylanma tashkil etuvchi ham, o'q bo'ylab
+tashkil etuvchi ham doimiy. Demak:
+
+$$
+a_\tau = \frac{dv}{dt} = 0
+$$
+
+Normal tezlanish esa noldan farqli va u **doim aylanish o'qi tomon**
+yo'nalgan. Uning moduli ham o'zgarmaydi, chunki $v$ va $\rho$
+ikkalasi ham doimiy:
+
+$$
+a_n = \frac{v^2}{\rho} = \text{const}
+$$
+
+Natija qiziq: tezlanish vektorining **moduli o'zgarmas**, lekin
+**yo'nalishi doim buriladi**. U vintli chiziq o'qi atrofida aylanadi.
+
+Amaliy misol: vint yuzasi bo'ylab harakatlanuvchi detal, prujina
+o'ramidagi nuqta, DNK spiralidagi atom.
+
+</Chuqur>
 
 ## Namunaviy masala
 
 Nuqta $x = 4t$, $y = 3t^2$ tenglamalar bo'yicha harakatlanadi. $t = 1$ s
 uchun tezlik, tezlanish, tashkil etuvchilar va egrilik radiusini toping.
 
-**Tezlik.**
+Natija:
+
+$$
+v \approx 7{,}21 \ \text{m/s}, \quad
+a_\tau \approx 4{,}99, \quad
+a_n \approx 3{,}33 \ \text{m/s}^2, \quad
+\rho \approx 15{,}6 \ \text{m}
+$$
+
+<Chiqarish nomi="Bosqichma-bosqich hisoblaymiz" qadamlar={5}>
+
+<Qadam nima="Koordinatalarni differensiallab tezlik tashkil etuvchilarini topamiz.">
 
 $$
 v_x = \dot{x} = 4, \qquad v_y = \dot{y} = 6t
 $$
 
-$t = 1$ s da: $v_x = 4$, $v_y = 6$, demak
+$t = 1$ s da: $v_x = 4$, $v_y = 6$.
 
 $$
 v = \sqrt{16 + 36} = \sqrt{52} \approx 7{,}21 \ \text{m/s}
 $$
 
-**Tezlanish.**
+</Qadam>
+
+<Qadam nima="Ikkinchi marta differensiallab tezlanish tashkil etuvchilarini topamiz.">
 
 $$
 a_x = \ddot{x} = 0, \qquad a_y = \ddot{y} = 6
 $$
 
 $$
-a = 6 \ \text{m/s}^2
+a = \sqrt{0 + 36} = 6 \ \text{m/s}^2
 $$
 
-**Urinma tezlanish.** Tezlik modulining hosilasi orqali topamiz:
+</Qadam>
+
+<Qadam nima="Urinma tezlanishni topamiz. U tezlik MODULINING hosilasi — tezlanishning proyeksiyasi emas.">
+
+Avval tezlik modulini vaqt funksiyasi sifatida yozamiz:
 
 $$
-v = \sqrt{16 + 36t^2}, \qquad
-a_\tau = \frac{dv}{dt} = \frac{36t}{\sqrt{16 + 36t^2}}
+v(t) = \sqrt{16 + 36t^2}
+$$
+
+Murakkab funksiyaning hosilasi:
+
+$$
+a_\tau = \frac{dv}{dt}
+= \frac{1}{2\sqrt{16 + 36t^2}} \cdot 72t
+= \frac{36t}{\sqrt{16 + 36t^2}}
 $$
 
 $t = 1$ s da:
@@ -232,27 +336,50 @@ $$
 a_\tau = \frac{36}{7{,}21} \approx 4{,}99 \ \text{m/s}^2
 $$
 
-**Normal tezlanish.**
+</Qadam>
+
+<Qadam nima="Normal tezlanishni Pifagor teoremasidan topamiz — tashkil etuvchilar perpendikulyar.">
 
 $$
-a_n = \sqrt{a^2 - a_\tau^2} = \sqrt{36 - 24{,}9} \approx 3{,}33 \ \text{m/s}^2
+a_n = \sqrt{a^2 - a_\tau^2} = \sqrt{36 - 24{,}9}
+= \sqrt{11{,}1} \approx 3{,}33 \ \text{m/s}^2
 $$
 
-**Egrilik radiusi.**
+</Qadam>
+
+<Qadam nima="Egrilik radiusini normal tezlanish formulasidan ifodalaymiz.">
 
 $$
+a_n = \frac{v^2}{\rho} \quad \Rightarrow \quad
 \rho = \frac{v^2}{a_n} = \frac{52}{3{,}33} \approx 15{,}6 \ \text{m}
 $$
 
+</Qadam>
+
+</Chiqarish>
+
 ### Natijalarning tahlili
 
-Ikkala tashkil etuvchi ham noldan farqli, demak harakat egri chiziqli va
-o'zgaruvchan. $a_\tau > 0$ va tezlik ortib bormoqda — harakat
+Ikkala tashkil etuvchi ham noldan farqli — harakat egri chiziqli va
+o'zgaruvchan. $a_\tau > 0$ va tezlik ortib bormoqda, demak harakat
 **tezlanuvchan**.
 
 Egrilik radiusi katta chiqdi, ya'ni traektoriya bu nuqtada deyarli
 to'g'ri. Vaqt o'tgan sari $v$ ortadi va $\rho$ yanada kattalashadi —
 parabola tobora "yoyilib" boradi.
+
+## Masala yechish tartibi
+
+1. **Harakat tenglamalari** yoziladi.
+2. Koordinatalarni differensiallab **tezlik tashkil etuvchilari**
+   topiladi.
+3. **Tezlik moduli** hisoblanadi.
+4. Ikkinchi marta differensiallab **tezlanish tashkil etuvchilari**
+   topiladi.
+5. **Urinma tezlanish** tezlik modulining hosilasi sifatida aniqlanadi.
+6. **Normal tezlanish** Pifagor teoremasidan: $a_n = \sqrt{a^2 -
+   a_\tau^2}$.
+7. Kerak bo'lsa **egrilik radiusi**: $\rho = v^2 / a_n$.
 
 ## Amaliy tatbiqlar
 
@@ -262,9 +389,9 @@ baravar** ortadi — shu sababdan yuqori tezlikli yo'llarda burilishlar
 juda yoyiq bo'ladi.
 
 **Poyezd yo'lining o'tish egri chizig'i.** To'g'ri uchastkadan
-burilishga birdan o'tilsa, normal tezlanish sakrab o'zgaradi va
-vagon silkinadi. Shuning uchun oralatib maxsus egri chiziq qo'yiladi —
-unda egrilik asta-sekin ortadi.
+burilishga birdan o'tilsa, normal tezlanish sakrab o'zgaradi va vagon
+silkinadi. Shuning uchun oralatib maxsus egri chiziq qo'yiladi — unda
+egrilik asta-sekin ortadi.
 
 **Sentrifuga.** Normal tezlanish aylanish tezligining kvadratiga
 proportsional. Laboratoriya sentrifugalarida u erkin tushish
@@ -272,7 +399,7 @@ tezlanishidan minglab marta katta bo'ladi.
 
 ## Mustahkamlash mashqlari
 
-<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+<Reveal label="Mashqlarni ochish" note="4 ta mashq">
 
 <Exercise type="numeric" answer={5} tolerance={0.1} unit="m/s" label="1-mashq · tezlik moduli">
 
@@ -282,21 +409,16 @@ aniqlang.
 </Question>
 
 <Hint>
-Koordinatalarni vaqt bo'yicha differensiallang, keyin tashkil
-etuvchilardan modulni toping.
+Koordinatalarni vaqt bo'yicha differensiallang.
 </Hint>
 
 <Solution>
-Tezlik tashkil etuvchilari:
-
 $$
-v_x = \dot{x} = 3 \ \text{m/s}, \qquad v_y = \dot{y} = 4 \ \text{m/s}
+v_x = 3 \ \text{m/s}, \qquad v_y = 4 \ \text{m/s}
 $$
 
-Moduli:
-
 $$
-v = \sqrt{3^2 + 4^2} = 5{,}0 \ \text{m/s}
+v = \sqrt{9 + 16} = 5{,}0 \ \text{m/s}
 $$
 
 Ikkala tashkil etuvchi ham o'zgarmas, demak harakat to'g'ri chiziqli va
@@ -313,72 +435,124 @@ bilan tekis harakatlanadi. Tezlanishni aniqlang.
 </Question>
 
 <Hint>
-Harakat tekis, demak urinma tezlanish nolga teng. Faqat normal
-tashkil etuvchi qoladi.
+Harakat tekis, demak urinma tezlanish nolga teng.
 </Hint>
 
 <Solution>
-Harakat tekis bo'lgani uchun tezlik moduli o'zgarmaydi:
-
 $$
 a_\tau = \frac{dv}{dt} = 0
 $$
-
-Normal tezlanish:
 
 $$
 a_n = \frac{v^2}{\rho} = \frac{100}{50} = 2{,}0 \ \text{m/s}^2
 $$
 
-To'liq tezlanish normal tashkil etuvchiga teng va markazga yo'nalgan.
 Harakat tekis bo'lsa ham tezlanish mavjud — chunki tezlik
 **yo'nalishi** o'zgarib turadi.
 </Solution>
 
 </Exercise>
 
-<Exercise type="choice" label="3-mashq · tezlanish tashkil etuvchilari">
+<Exercise type="numeric" answer={20} tolerance={0.5} unit="m" label="3-mashq · egrilik radiusi">
 
 <Question>
-Avtomobil to'g'ri yo'lda tormozlanmoqda. Tezlanishning qaysi tashkil
-etuvchisi noldan farqli?
+Nuqtaning tezligi $v = 10$ m/s, normal tezlanishi $a_n = 5$ m/s².
+Traektoriyaning egrilik radiusini aniqlang.
 </Question>
 
+<Hint>
+Normal tezlanish formulasidan $\rho$ ni ifodalang.
+</Hint>
+
+<Solution>
+$$
+a_n = \frac{v^2}{\rho} \quad \Rightarrow \quad
+\rho = \frac{v^2}{a_n} = \frac{100}{5} = 20{,}0 \ \text{m}
+$$
+
+Egrilik radiusi qanchalik katta bo'lsa, traektoriya shunchalik
+to'g'riroq. $\rho \to \infty$ bo'lganda $a_n \to 0$ — to'g'ri chiziqli
+harakat.
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="4-mashq · tezlanishning yo'nalishi">
+
+<Question>
+Nuqta egri chiziq bo'ylab harakatlanmoqda. Tezlanish vektori qayerga
+og'adi?
+</Question>
+
+<Choice why="Bu tezlik uchun to'g'ri. Tezlanish urinma bo'ylab faqat to'g'ri chiziqli harakatda yotadi.">
+Traektoriyaga urinma bo&apos;ylab
+</Choice>
+
 <Choice correct>
-Faqat urinma tashkil etuvchi
+Traektoriyaning botiq tomoniga
 </Choice>
 
-<Choice why="Normal tezlanish traektoriyaning egriligiga bog'liq. To'g'ri yo'lda egrilik radiusi cheksiz, demak normal tezlanish nolga teng.">
-Faqat normal tashkil etuvchi
-</Choice>
-
-<Choice why="Egri chiziqli o'zgaruvchan harakatda ikkalasi ham bo'ladi, lekin bu yerda yo'l to'g'ri.">
-Ikkalasi ham
+<Choice why="Qavariq tomonga og'ish tezlik yo'nalishining o'zgarishiga zid — nuqta traektoriyadan chiqib ketardi.">
+Traektoriyaning qavariq tomoniga
 </Choice>
 
 <Solution>
-Yo'l to'g'ri, demak egrilik radiusi cheksizga teng:
+Tezlanish ikkita tashkil etuvchidan iborat:
 
 $$
-a_n = \frac{v^2}{\rho} = \frac{v^2}{\infty} = 0
+\overrightarrow{a} = \overrightarrow{a_\tau} + \overrightarrow{a_n}
 $$
 
-Tezlik moduli kamayib bormoqda, shuning uchun urinma tezlanish noldan
-farqli va manfiy:
+Normal tashkil etuvchi $a_n$ har doim **egrilik markazi tomon**
+yo'nalgan, ya'ni botiq tomonga. Shuning uchun to'liq tezlanish ham shu
+tomonga og'adi.
 
-$$
-a_\tau = \frac{dv}{dt} < 0
-$$
-
-Tezlanish tezlikka **qarama-qarshi** yo'nalgan — bu sekinlanuvchan
-harakatning belgisi.
+Fizik ma'nosi: tezlik yo'nalishi o'zgarishi uchun uni "burib turadigan"
+ta'sir kerak, va bu ta'sir markazga qaratilgan bo'ladi.
 </Solution>
 
 </Exercise>
 
 </Reveal>
 
-## Atamalar
+<Malumotnoma>
+
+**Tezlik:**
+
+$$
+\overrightarrow{v} = \dot{\overrightarrow{r}}, \qquad
+v_x = \dot{x}, \ v_y = \dot{y}, \ v_z = \dot{z}, \qquad
+v = \dot{s}
+$$
+
+Tezlik har doim traektoriyaga **urinma**.
+
+**Tezlanish:**
+
+$$
+\overrightarrow{a} = \dot{\overrightarrow{v}} = \ddot{\overrightarrow{r}}
+$$
+
+Tezlanish traektoriyaning **botiq tomoniga** og'adi.
+
+**Tabiiy o'qlardagi yoyilish:**
+
+$$
+a_\tau = \frac{dv}{dt}, \qquad
+a_n = \frac{v^2}{\rho}, \qquad
+a = \sqrt{a_\tau^2 + a_n^2}
+$$
+
+**Harakat turlari:**
+
+| $a_\tau$ | $a_n$ | Harakat |
+|---|---|---|
+| 0 | 0 | To'g'ri chiziqli tekis |
+| ≠0 | 0 | To'g'ri chiziqli o'zgaruvchan |
+| 0 | ≠0 | Egri chiziqli tekis |
+| ≠0 | ≠0 | Egri chiziqli o'zgaruvchan |
+
+**Egrilik radiusi:** $\rho = v^2 / a_n$
 
 | O'zbekcha | Ruscha | Inglizcha |
 |---|---|---|
@@ -389,5 +563,5 @@ harakatning belgisi.
 | Normal tezlanish | Нормальное ускорение | Normal acceleration |
 | Egrilik radiusi | Радиус кривизны | Radius of curvature |
 | Tabiiy o'qlar | Естественные оси | Path coordinates |
-| Tezlanuvchan harakat | Ускоренное движение | Accelerating motion |
-| Sekinlanuvchan harakat | Замедленное движение | Decelerating motion |
+
+</Malumotnoma>

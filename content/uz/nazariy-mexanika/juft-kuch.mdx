@@ -1,16 +1,37 @@
 # Juft kuch. Juft kuch momenti
 
-Oldingi mavzuda bitta kuchning aylantiruvchi ta'siri o'rganildi. Endi
-maxsus holatni ko'rib chiqamiz: ikkita kuch shunday joylashadiki, ular
-jismni umuman siljitmaydi, faqat **buradi**. Rulni burash, jo'mrakni
-ochish, otvertka bilan vint burash — hammasi shu holatga misol.
+Rulni ikkala qo'l bilan burayapsiz. Kuchlar teng va qarama-qarshi.
+
+<Taxmin
+  savol="Moment markazini rulning markazidan chetga — masalan chap qo'lning o'ziga — ko'chirsak, hisoblangan moment qanday o'zgaradi?"
+  variantlar="Ortadi, chunki yelka uzayadi | Kamayadi | O'zgarmaydi"
+  togri={3}
+  izoh="Juft kuch momenti moment markazining tanlanishiga BOG'LIQ EMAS. Chizmada O nuqtasini ixtiyoriy joyga suring: har bir kuchning momenti alohida o'zgaradi, yig'indi esa o'zgarmaydi."
+>
+
+<CoupleDiagram />
+
+</Taxmin>
+
+<Asos>
+
+Juft kuch momenti **moment markazidan bog'liq emas**. Uni jismning
+istalgan nuqtasiga ko'chirish mumkin — ta'sir o'zgarmaydi. Shu sababdan
+juft kuch momenti **erkin vektor** deb ataladi.
+
+</Asos>
 
 ## Asosiy tushunchalar
+
+Shu paytgacha kuchlar jismni ham siljitardi, ham burardi. Endi maxsus
+holatni ko'ramiz: ikkita kuch shunday joylashadiki, ular jismni umuman
+siljitmaydi, faqat **buradi**.
 
 <Tarif nomi="Juft kuch" raqam="4.1">
 
 Modul jihatdan teng, parallel va qarama-qarshi tomonga yo'nalgan, ammo
-bitta to'g'ri chiziqda yotmaydigan ikkita kuch **juft kuch** deb ataladi:
+bitta to'g'ri chiziqda yotmaydigan ikkita kuch **juft kuch** deb
+ataladi:
 
 $$
 \overrightarrow{F} = -\overrightarrow{F'}, \qquad F = F'
@@ -27,20 +48,42 @@ yotgan tekislik **juft kuch tekisligi** deyiladi.
 </Tarif>
 
 Juft kuchning muhim xossasi darhol ko'zga tashlanadi: uning **natijaviy
-kuchi nolga teng**, chunki kuchlar geometrik yig'indisi nolni beradi:
+kuchi nolga teng**, chunki kuchlarning geometrik yig'indisi nolni
+beradi:
 
 $$
 \overrightarrow{R} = \overrightarrow{F} + \overrightarrow{F'} = 0
 $$
 
-Shunga qaramay juft kuch muvozanatlashgan sistema **emas** — u jismni
-aylantiradi. Bu holat statikada alohida o'rganilishining sababi ham shu.
+<Xato fikr="Natijaviy kuchi nolga teng, demak juft kuch muvozanatlashgan sistema">
+
+Yo'q. Natijaviy kuch nolga teng bo'lishi faqat jism **siljimasligini**
+bildiradi. Juft kuchning momenti esa noldan farqli:
+
+$$
+M = F \cdot a \neq 0
+$$
+
+Demak jism massa markazi atrofida **buriladi**.
+
+Bu juft kuchning o'ziga xos xossasi: u jismni **siljitmasdan buradi**.
+
+Muvozanat uchun ikkala shart ham kerak:
+
+$$
+\overrightarrow{R} = 0 \qquad \text{va} \qquad M = 0
+$$
+
+Ikkinchisi bajarilmagani uchun juft kuch muvozanatlashgan sistema emas.
+
+</Xato>
 
 <Natija nomi="Juft kuchni bitta kuch bilan almashtirib bo'lmaydi">
 
-Juft kuch natijaviy kuchga ega emas. Uni bitta kuch bilan ham
-almashtirib bo'lmaydi, chunki bitta kuch jismni siljitadi, juft kuch esa
-faqat buradi. Juft kuchni faqat boshqa juft kuch muvozanatlashi mumkin.
+Juft kuch natijaviy kuchga ega emas. Uni bitta kuch bilan almashtirib
+ham bo'lmaydi: bitta kuch jismni siljitadi, juft kuch esa faqat buradi.
+
+**Juft kuchni faqat boshqa juft kuch muvozanatlashi mumkin.**
 
 </Natija>
 
@@ -58,13 +101,13 @@ $$
 
 </Teorema>
 
-<Isbot>
+<IsbotBlok>
 
 Juft kuchning kuchlari $A$ va $B$ nuqtalarga qo'yilgan bo'lsin.
-Ixtiyoriy $O$ nuqtani moment markazi sifatida olamiz va undan
-$A$, $B$ nuqtalarga radius-vektorlar o'tkazamiz.
+Ixtiyoriy $O$ nuqtani moment markazi sifatida olamiz va undan $A$, $B$
+nuqtalarga radius-vektorlar o'tkazamiz.
 
-Har bir kuchning $O$ ga nisbatan momentini yozamiz:
+**1.** Har bir kuchning $O$ ga nisbatan momentini yozamiz:
 
 $$
 M_O(\overrightarrow{F}) = \overrightarrow{r_A} \times \overrightarrow{F},
@@ -72,8 +115,15 @@ M_O(\overrightarrow{F}) = \overrightarrow{r_A} \times \overrightarrow{F},
 M_O(\overrightarrow{F'}) = \overrightarrow{r_B} \times \overrightarrow{F'}
 $$
 
-Juft kuch ta'rifiga ko'ra $\overrightarrow{F'} = -\overrightarrow{F}$,
-shuning uchun ikkinchi ifodani qayta yozamiz va yig'indini olamiz:
+**2.** Juft kuch ta'rifiga ko'ra $\overrightarrow{F'} =
+-\overrightarrow{F}$. Ikkinchi ifodani qayta yozamiz:
+
+$$
+M_O(\overrightarrow{F'}) = -\overrightarrow{r_B} \times \overrightarrow{F}
+$$
+
+**3.** Yig'indini olamiz va $\overrightarrow{F}$ ni qavsdan tashqariga
+chiqaramiz:
 
 $$
 M_O = \overrightarrow{r_A} \times \overrightarrow{F}
@@ -82,7 +132,7 @@ M_O = \overrightarrow{r_A} \times \overrightarrow{F}
 \times \overrightarrow{F}
 $$
 
-Ayirma $\overrightarrow{r_A} - \overrightarrow{r_B} =
+**4.** Ayirma $\overrightarrow{r_A} - \overrightarrow{r_B} =
 \overrightarrow{BA}$ — bu $B$ dan $A$ ga o'tkazilgan vektor. U faqat
 juft kuchning o'z geometriyasiga bog'liq va $O$ nuqta qayerda
 tanlanganidan **mutlaqo mustaqil**:
@@ -91,16 +141,16 @@ $$
 \overrightarrow{M} = \overrightarrow{BA} \times \overrightarrow{F}
 $$
 
-Bu vektorning moduli:
+**5.** Bu vektorning moduli:
 
 $$
 M = F \cdot \left| \overrightarrow{BA} \right| \sin\alpha = F \cdot a
 $$
 
-bu yerda $a$ — kuchlar ta'sir chiziqlari orasidagi perpendikulyar masofa,
-ya'ni juft kuch yelkasi.
+bu yerda $a$ — kuchlar ta'sir chiziqlari orasidagi perpendikulyar
+masofa, ya'ni juft kuch yelkasi.
 
-</Isbot>
+</IsbotBlok>
 
 <Natija nomi="Juft kuch momenti — erkin vektor">
 
@@ -110,10 +160,26 @@ nuqtasiga ko'chirish mumkin, bunda ta'sir o'zgarmaydi. Bunday vektor
 
 </Natija>
 
-Quyidagi chizmada moment markazi $O$ ni ixtiyoriy joyga surish mumkin.
-Har bir kuchning momenti alohida o'zgaradi, lekin yig'indi o'zgarmaydi.
+<Tekshiruv
+  savol="Juft kuchning kuchlari 40 N, yelkasi 0,5 m. Moment markazini 2 m nariga ko'chirsak, moment qanday bo'ladi?"
+  variantlar="20 N·m — o'zgarmaydi | 80 N·m | Aniqlash uchun markazning o'rni kerak"
+  togri={1}
+>
 
-<CoupleDiagram />
+Juft kuch momenti markazdan bog'liq emas:
+
+$$
+M = F \cdot a = 40 \cdot 0{,}5 = 20{,}0 \ \text{N·m}
+$$
+
+Markaz qayerda bo'lishidan qat'i nazar shu qiymat chiqadi. Har bir
+kuchning momenti alohida o'zgaradi, lekin ularning **yig'indisi**
+o'zgarmaydi — 4.1-teoremaning natijasi.
+
+Aynan shuning uchun juft kuch bilan ishlaganda moment markazini tanlash
+shart emas.
+
+</Tekshiruv>
 
 ## Juft kuchlarning ekvivalentligi
 
@@ -128,12 +194,12 @@ Bundan muhim amaliy xulosalar kelib chiqadi. Juft kuchni:
 
 - o'z tekisligida ixtiyoriy joyga **ko'chirish** mumkin;
 - o'z tekisligida ixtiyoriy burchakka **burish** mumkin;
-- kuchlar modulini va yelkasini o'zgartirish mumkin, faqat ularning
+- kuchlar modulini va yelkasini **o'zgartirish** mumkin, faqat ularning
   ko'paytmasi saqlansa.
 
 Masalan, $F = 100$ N va $a = 0{,}2$ m bo'lgan juft kuch, $F = 50$ N va
 $a = 0{,}4$ m bo'lgan juft kuchga ekvivalent — ikkalasining momenti ham
-20 N·m ga teng.
+20 N·m.
 
 <Eslatma>
 Bu erkinlik faqat **bitta tekislikda** o'rinli. Turli tekisliklardagi
@@ -166,15 +232,6 @@ $$
 
 </Natija>
 
-## Masala yechish tartibi
-
-1. Juft kuch aniqlanadi: kuchlar teng, parallel, qarama-qarshi va bitta
-   chiziqda yotmasligi tekshiriladi.
-2. Yelka topiladi — ta'sir chiziqlari orasidagi perpendikulyar masofa.
-   Kuchlarning qo'yilish nuqtalari orasidagi masofa emas.
-3. Moment hisoblanadi: $M = F \cdot a$, ishora aylanish yo'nalishi bilan.
-4. Bir necha juft kuch bo'lsa, momentlari algebraik qo'shiladi.
-
 ## Namunaviy masala
 
 Avtomobil ruliga ikkala qo'l bilan teng $F$ kuch qo'yilgan. Qo'llar
@@ -196,33 +253,59 @@ $$
 M = \frac{F}{2} \cdot 2D = F \cdot D
 $$
 
-Demak rul diametrini ikki baravar oshirish kerak. Aynan shu sababdan
-yuk avtomobillarida rul yengil avtomobillarnikidan sezilarli katta
-bo'ladi.
+Demak rul diametrini ikki baravar oshirish kerak.
 
 ### Natijalarning tahlili
 
-Formulada $F$ va $a$ teng huquqli ko'paytuvchilar sifatida qatnashadi.
-Bu bir xil momentni turli usullar bilan hosil qilish mumkinligini
-bildiradi: katta kuch va qisqa yelka, yoki kichik kuch va uzun yelka.
+Formulada $F$ va $a$ **teng huquqli** ko'paytuvchilar sifatida
+qatnashadi. Bu bir xil momentni turli usullar bilan hosil qilish
+mumkinligini bildiradi: katta kuch va qisqa yelka, yoki kichik kuch va
+uzun yelka.
+
 Konstruktor uchun bu tanlov erkinligi — u mavjud sharoitga qarab
-qulayrog'ini oladi.
+qulayrog'ini oladi. Aynan shu sababdan yuk avtomobillarida rul yengil
+avtomobillarnikidan sezilarli katta bo'ladi.
+
+<Chuqur sarlavha="Juft kuch va bitta kuchning farqi" hajm="qisqa">
+
+Ikkalasi ham jismni buradi. Farqi nimada?
+
+**Bitta kuch** jismni ham buradi, ham siljitadi. Uning momenti moment
+markaziga **bog'liq**: markazni kuchning ta'sir chizig'iga ko'chirsak,
+moment nolga aylanadi.
+
+**Juft kuch** faqat buradi. Uning momenti markazga **bog'liq emas** va
+uni hech qanday markaz tanlash bilan nolga aylantirib bo'lmaydi.
+
+Bu farq keyingi mavzuda hal qiluvchi bo'ladi: ixtiyoriy kuchlar
+sistemasi bitta kuchga va bitta juft kuchga keltiriladi. Birinchisi
+markazga bog'liq emas (bosh vektor), ikkinchisi bog'liq (bosh moment) —
+chunki u bitta kuchni ko'chirishdan hosil bo'ladi.
+
+</Chuqur>
+
+## Masala yechish tartibi
+
+1. **Juft kuchni aniqlang:** kuchlar teng, parallel, qarama-qarshi va
+   bitta chiziqda yotmasligi tekshiriladi.
+2. **Yelkani toping** — ta'sir chiziqlari orasidagi perpendikulyar
+   masofa. Kuchlarning qo'yilish nuqtalari orasidagi masofa emas.
+3. **Momentni hisoblang:** $M = F \cdot a$, ishora aylanish yo'nalishi
+   bilan.
+4. Bir necha juft kuch bo'lsa, momentlari **algebraik** qo'shiladi.
 
 ## Amaliy tatbiqlar
 
-**Otvertka va krest boshli vint.** Otvertka dastasi qanchalik yo'g'on
-bo'lsa, barmoqlar orasidagi yelka shuncha uzun bo'ladi va bir xil kuch
-bilan katta moment hosil qilinadi. Shuning uchun qattiq vintlar uchun
-yo'g'on dastali otvertkalar ishlatiladi.
+**Otvertka.** Dasta qanchalik yo'g'on bo'lsa, barmoqlar orasidagi yelka
+shuncha uzun va bir xil kuch bilan katta moment hosil qilinadi. Shuning
+uchun qattiq vintlar uchun yo'g'on dastali otvertkalar ishlatiladi.
 
 **Metchik dastasi.** Rezba kesishda ikkala uchidan teng kuch bilan
 tortiladi. Bu toza juft kuch: metchik faqat buriladi, yon tomonga
-siljimaydi. Agar bir uchidan tortilsa, metchik qiyshayadi va rezba
-buziladi.
+siljimaydi. Bir uchidan tortilsa, metchik qiyshayadi va rezba buziladi.
 
-**Jo'mrak va ventil g'ildiragi.** G'ildirakning diametri kerakli momentga
-qarab tanlanadi. Katta bosimli quvurlarda ventil g'ildiraklari ancha
-katta bo'ladi.
+**Ventil g'ildiragi.** Diametri kerakli momentga qarab tanlanadi. Katta
+bosimli quvurlarda ventil g'ildiraklari ancha katta bo'ladi.
 
 <Eslatma>
 Keltirilgan modellar o'quv xarakteriga ega. Real mexanizmlarda
@@ -233,7 +316,7 @@ hujjatlarga muvofiq bajarilishi shart.
 
 ## Mustahkamlash mashqlari
 
-<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+<Reveal label="Mashqlarni ochish" note="4 ta mashq">
 
 <Exercise type="numeric" answer={16} tolerance={0.3} unit="N·m" label="1-mashq · juft kuch momenti">
 
@@ -248,8 +331,6 @@ qo'llar orasidagi masofaga teng.
 </Hint>
 
 <Solution>
-Juft kuch momenti moduli va yelkasi ko'paytmasiga teng:
-
 $$
 M = F \cdot a = 40 \cdot 0{,}40 = 16{,}0 \ \text{N·m}
 $$
@@ -273,14 +354,12 @@ ko'paytmasi ham teng bo'lishi kerak.
 </Hint>
 
 <Solution>
-Juft kuch momenti formulasidan yelkani ifodalaymiz:
-
 $$
 a = \frac{M}{F} = \frac{24}{30} = 0{,}80 \ \text{m}
 $$
 
 Kuch cheklangan bo'lsa, momentni faqat yelkani uzaytirish hisobiga
-oshirish mumkin. Aynan shu tamoyilga ko'ra kalitlarga uzaytiruvchi quvur
+oshirish mumkin. Shu tamoyilga ko'ra kalitlarga uzaytiruvchi quvur
 kiydiriladi.
 </Solution>
 
@@ -293,16 +372,16 @@ Jismga faqat bitta juft kuch ta'sir qilmoqda. Jism qanday harakat
 qiladi?
 </Question>
 
-<Choice why="Natijaviy kuch nolga teng bo'lgani uchun jismning massa markazi siljimaydi — ilgarilanma harakat bo'lmaydi.">
-Kuchlar yo'nalishi bo'ylab siljiydi
+<Choice why="Natijaviy kuch nolga teng bo'lgani uchun massa markazi siljimaydi — ilgarilanma harakat bo'lmaydi.">
+Kuchlar yo&apos;nalishi bo&apos;ylab siljiydi
 </Choice>
 
 <Choice correct>
 Faqat buriladi, massa markazi joyida qoladi
 </Choice>
 
-<Choice why="Juft kuch muvozanatlashgan sistema emas. Natijaviy kuchi nolga teng bo'lsa ham, momenti noldan farqli.">
-Muvozanatda qoladi, chunki kuchlar bir-birini yo'qotadi
+<Choice why="Juft kuch muvozanatlashgan sistema emas: natijaviy kuchi nolga teng bo'lsa ham, momenti noldan farqli.">
+Muvozanatda qoladi, chunki kuchlar bir-birini yo&apos;qotadi
 </Choice>
 
 <Solution>
@@ -325,9 +404,66 @@ o'ziga xos xossasi: **siljitmasdan buradi**.
 
 </Exercise>
 
+<Exercise type="choice" label="4-mashq · yelkaning ta'rifi">
+
+<Question>
+Juft kuchning yelkasi nima?
+</Question>
+
+<Choice why="Qo'yilish nuqtalari orasidagi masofa kuchlar qiya joylashganda yelkadan katta bo'ladi.">
+Kuchlar qo&apos;yilgan nuqtalar orasidagi masofa
+</Choice>
+
+<Choice correct>
+Ta&apos;sir chiziqlari orasidagi perpendikulyar masofa
+</Choice>
+
+<Choice why="Moment markazi juft kuch uchun umuman ahamiyatga ega emas — moment undan bog'liq emas.">
+Moment markazidan kuchlargacha bo&apos;lgan masofa
+</Choice>
+
+<Solution>
+Yelka — kuchlarning **ta'sir chiziqlari** orasidagi eng qisqa,
+ya'ni perpendikulyar masofa.
+
+Kuchlarni o'z chiziqlari bo'ylab surganda qo'yilish nuqtalari orasidagi
+masofa o'zgaradi, lekin yelka o'zgarmaydi — demak moment ham
+o'zgarmaydi.
+
+Bu 3-mavzudagi yelka ta'rifi bilan bir xil tamoyilga tayanadi:
+muhimi qo'yilish nuqtasi emas, **ta'sir chizig'i**.
+</Solution>
+
+</Exercise>
+
 </Reveal>
 
-## Atamalar
+<Malumotnoma>
+
+<Tarif nomi="Juft kuch" raqam="4.1">
+Teng, parallel, qarama-qarshi yo'nalgan va bitta chiziqda yotmaydigan
+ikkita kuch.
+</Tarif>
+
+<Tarif nomi="Juft kuch yelkasi" raqam="4.2">
+Kuchlarning ta'sir chiziqlari orasidagi perpendikulyar masofa.
+</Tarif>
+
+**Juft kuch momenti:**
+
+$$
+M = \pm F \cdot a
+$$
+
+**Asosiy xossalar:**
+
+- Natijaviy kuchi nolga teng, lekin muvozanatlashgan sistema **emas**
+- Momenti moment markazidan **bog'liq emas** — erkin vektor
+- Bitta kuch bilan almashtirib bo'lmaydi
+- O'z tekisligida ko'chirish va burish mumkin
+- Momentlari teng bo'lgan juft kuchlar ekvivalent
+
+**Muvozanat sharti:** $\sum M_i = 0$
 
 | O'zbekcha | Ruscha | Inglizcha |
 |---|---|---|
@@ -338,3 +474,5 @@ o'ziga xos xossasi: **siljitmasdan buradi**.
 | Erkin vektor | Свободный вектор | Free vector |
 | Ekvivalent juft kuchlar | Эквивалентные пары | Equivalent couples |
 | Algebraik yig'indi | Алгебраическая сумма | Algebraic sum |
+
+</Malumotnoma>

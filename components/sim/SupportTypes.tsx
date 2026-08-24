@@ -13,15 +13,15 @@ type Kind = "sirt" | "ip" | "sterjen" | "rolik" | "sharnir" | "qistirma";
 
 const MENU: { id: Kind; nomi: string }[] = [
   { id: "sirt", nomi: "Silliq sirt" },
-  { id: "ip", nomi: "Egiluvchan bog'lanish" },
+  { id: "ip", nomi: "Arqonga osilgan jism" },
   { id: "sterjen", nomi: "Ideal sterjen" },
-  { id: "rolik", nomi: "Sharnirli-harakatlanuvchi tayanch" },
-  { id: "sharnir", nomi: "Sharnirli-qo'zg'almas tayanch" },
-  { id: "qistirma", nomi: "Qistirma (bikr biriktirish)" },
+  { id: "rolik", nomi: "Qo'zg'aluvchi sharnirli tayanch" },
+  { id: "sharnir", nomi: "Qo'zg'almas sharnirli tayanch" },
+  { id: "qistirma", nomi: "Qotirib mahkamlangan sterjen" },
 ];
 
 /* ============================================================
-   SICHQONCHA BILAN TORTISH
+   TORTISH
    ============================================================ */
 
 function useDrag(onMove: (x: number, y: number) => void) {
@@ -59,17 +59,7 @@ function useDrag(onMove: (x: number, y: number) => void) {
   };
 }
 
-function Handle({
-  x,
-  y,
-  r = 13,
-  active,
-}: {
-  x: number;
-  y: number;
-  r?: number;
-  active: boolean;
-}) {
+function Handle({ x, y, r = 13, active }: { x: number; y: number; r?: number; active: boolean }) {
   return (
     <>
       <circle cx={x} cy={y} r={r + 9} fill={C.ink} fillOpacity={active ? 0.1 : 0.04} style={{ cursor: "grab" }} />
@@ -82,14 +72,11 @@ function Handle({
 function hatch(x0: number, x1: number, y: number, up = false, step = 13) {
   const out = [];
   for (let x = x0; x < x1; x += step) {
-    out.push(
-      <line key={x} x1={x} y1={y} x2={x - 7} y2={up ? y - 8 : y + 8} stroke={C.ink40} strokeWidth={1} />
-    );
+    out.push(<line key={x} x1={x} y1={y} x2={x - 7} y2={up ? y - 8 : y + 8} stroke={C.ink40} strokeWidth={1} />);
   }
   return out;
 }
 
-/** Chizma ustidagi kichik almashtirgich */
 function Toggle({
   options,
   value,
@@ -102,13 +89,7 @@ function Toggle({
   return (
     <div className="seg">
       {options.map((o) => (
-        <button
-          key={o.id}
-          type="button"
-          className="seg-btn"
-          aria-pressed={value === o.id}
-          onClick={() => onChange(o.id)}
-        >
+        <button key={o.id} type="button" className="seg-btn" aria-pressed={value === o.id} onClick={() => onChange(o.id)}>
           {o.label}
         </button>
       ))}
@@ -117,7 +98,7 @@ function Toggle({
 }
 
 /* ============================================================
-   ASOSIY KOMPONENT
+   ASOSIY
    ============================================================ */
 
 export default function SupportTypes({ initial = "sirt" }: { initial?: Kind }) {
@@ -130,13 +111,7 @@ export default function SupportTypes({ initial = "sirt" }: { initial?: Kind }) {
           <h5>Bog&apos;lanish turi</h5>
           <div className="presets" style={{ marginTop: 0, borderTop: 0, paddingTop: 0 }}>
             {MENU.map((m) => (
-              <button
-                key={m.id}
-                type="button"
-                className="btn"
-                aria-pressed={pick === m.id}
-                onClick={() => setPick(m.id)}
-              >
+              <button key={m.id} type="button" className="btn" aria-pressed={pick === m.id} onClick={() => setPick(m.id)}>
                 {m.nomi}
               </button>
             ))}
@@ -158,29 +133,35 @@ export default function SupportTypes({ initial = "sirt" }: { initial?: Kind }) {
 }
 
 /* ============================================================
-   1. SILLIQ SIRT — botiq va qavariq
+   1. SILLIQ SIRT
+
+   Yoy SVG "A" komandasi bilan emas, nuqtalar bo'yicha chiziladi —
+   shunda sweep bayrog'i chalkashligi umuman qolmaydi va botiq
+   sirtning ichki tomoni ham to'g'ri ko'rinadi.
    ============================================================ */
 
 function SirtScene() {
   const uid = useId().replace(/:/g, "");
   const G = 80;
   const cx = 220;
-  const R = 175;
+  const R = 168;
   const ball = 26;
 
   const [convex, setConvex] = useState(false);
   const [theta, setTheta] = useState(-20);
   const [gap, setGap] = useState(0);
 
-  // botiq: markaz tepada, shar ichida. qavariq: markaz pastda, shar ustida.
-  const cy = convex ? 300 : 34;
+  // botiq: markaz tepada, shar ichida
+  // qavariq: markaz pastda, shar ustida
+  const cy = convex ? 292 : 30;
   const s = convex ? -1 : 1;
 
   const drag = useDrag((x, y) => {
     const dx = x - cx;
-    const dy = (y - cy) * s;
-    const d = Math.hypot(dx, y - cy) || 1;
-    const t = Math.atan2(dx, dy) / DEG;
+    const dyReal = y - cy;
+    const d = Math.hypot(dx, dyReal) || 1;
+    // burchak: markazdan sirtga qarab yo'nalish
+    const t = Math.atan2(dx, s * dyReal) / DEG;
     setTheta(Math.max(-62, Math.min(62, t)));
     setGap(Math.max(0, Math.min(60, d - (R + ball))));
   });
@@ -192,17 +173,21 @@ function SirtScene() {
   const bx = cx + rr * Math.sin(theta * DEG);
   const by = cy + s * rr * Math.cos(theta * DEG);
 
-  // normal — markazdan sharga qarab
+  // normal — markazdan sharga qarab (sirtdan tashqariga)
   const nx = Math.sin(theta * DEG);
   const ny = s * Math.cos(theta * DEG);
   const nLen = 92 * (N / G);
 
+  /** Yoyni nuqtalar bo'yicha chizamiz */
   const arcPath = (r: number) => {
-    const a0 = -64 * DEG;
-    const a1 = 64 * DEG;
-    const p0 = `${cx + r * Math.sin(a0)} ${cy + s * r * Math.cos(a0)}`;
-    const p1 = `${cx + r * Math.sin(a1)} ${cy + s * r * Math.cos(a1)}`;
-    return `M${p0} A${r} ${r} 0 0 ${convex ? 1 : 0} ${p1}`;
+    const pts: string[] = [];
+    for (let i = 0; i <= 60; i++) {
+      const a = (-64 + (i * 128) / 60) * DEG;
+      const px = cx + r * Math.sin(a);
+      const py = cy + s * r * Math.cos(a);
+      pts.push(`${i === 0 ? "M" : "L"}${px.toFixed(1)} ${py.toFixed(1)}`);
+    }
+    return pts.join(" ");
   };
 
   return (
@@ -235,21 +220,17 @@ function SirtScene() {
         >
           <Paper id={uid} w={W} h={H} />
 
+          {/* material tomoni — shtrixlash */}
           <path d={arcPath(R)} fill="none" stroke={C.ink} strokeWidth={2.5} />
-          <path
-            d={arcPath(R + s * 9)}
-            fill="none"
-            stroke={C.ink40}
-            strokeWidth={1}
-            strokeDasharray="2 5"
-          />
+          <path d={arcPath(R - s * 9)} fill="none" stroke={C.ink40} strokeWidth={1} strokeDasharray="2 5" />
 
+          {/* urinma tekislik */}
           {touching && (
             <line
-              x1={bx - 70 * ny}
-              y1={by + 70 * nx}
-              x2={bx + 70 * ny}
-              y2={by - 70 * nx}
+              x1={bx - 72 * ny}
+              y1={by + 72 * nx}
+              x2={bx + 72 * ny}
+              y2={by - 72 * nx}
               stroke={C.grid}
               strokeWidth={1.2}
               strokeDasharray="4 3"
@@ -258,9 +239,11 @@ function SirtScene() {
 
           <circle cx={bx} cy={by} r={ball} fill="#fff" stroke={C.ink} strokeWidth={2} />
 
+          {/* og'irlik */}
           <Arrow svgId={uid} x1={bx} y1={by} x2={bx} y2={by + 76} color="force" width={2.8} />
           <MathLabel x={bx + 20} y={by + 58} base="G" color="force" />
 
+          {/* normal reaksiya — sirtdan tashqariga, ya'ni markazdan sharga */}
           {touching && N > 1 && (
             <>
               <Arrow
@@ -272,12 +255,7 @@ function SirtScene() {
                 color="reaction"
                 width={2.8}
               />
-              <MathLabel
-                x={bx + nx * nLen + 22 * ny}
-                y={by + ny * nLen - 22 * nx}
-                base="N"
-                color="reaction"
-              />
+              <MathLabel x={bx + nx * nLen + 22 * ny} y={by + ny * nLen - 22 * nx} base="N" color="reaction" />
             </>
           )}
 
@@ -301,17 +279,16 @@ function SirtScene() {
 
       {touching ? (
         <StateNote tone="reaction">
-          <b>Reaksiya sirtga normal bo&apos;ylab.</b> Shar surilganda urinma
-          tekislik buriladi, reaksiya esa doim unga perpendikulyar qoladi va{" "}
-          <b>sirtdan tashqariga</b> yo&apos;naladi — botiq sirtda yuqoriga,
-          qavariq sirtda esa yon tomonga og&apos;adi. Qiyalik ortgan sari{" "}
-          <i>N</i> = <i>G</i> cos <i>θ</i> kamayadi.
+          <b>Reaksiya sirtga normal bo&apos;ylab.</b> U doim{" "}
+          <b>sirtdan tashqariga</b>, ya&apos;ni jism tomon yo&apos;naladi.
+          Botiq sirtda shar ichkarida turadi va normal markazdan tashqariga
+          chiqadi; qavariq sirtda esa shar tashqarida turadi. Qiyalik ortgan
+          sari <i>N</i> = <i>G</i> cos <i>θ</i> kamayadi.
         </StateNote>
       ) : (
         <StateNote tone="force">
           <b>Aloqa uzildi — reaksiya yo&apos;q.</b> Silliq sirt faqat itaradi,
-          tortmaydi. Jism sirtdan ajralishi bilan bog&apos;lanish ishlamay
-          qoladi.
+          tortmaydi.
         </StateNote>
       )}
     </>
@@ -352,7 +329,7 @@ function IpScene() {
   const len = Math.hypot(bx - ax, by - ay) || 1;
   const ux = (bx - ax) / len;
   const uy = (by - ay) / len;
-  const tLen = 30 + 86 * Math.min(T / G, 2.4) / 2.4;
+  const tLen = 30 + (86 * Math.min(T / G, 2.4)) / 2.4;
 
   return (
     <>
@@ -431,15 +408,14 @@ function IpScene() {
 
       {taut ? (
         <StateNote tone="reaction">
-          <b>Reaksiya ip bo&apos;ylab, tayanch tomon.</b> Ip qanday burilsa,
-          taranglik ham shu yo&apos;nalishda buriladi. Og&apos;ish ortgan sari{" "}
-          <i>T</i> = <i>G</i> / cos <i>α</i> o&apos;sadi va u har doim yuk
-          og&apos;irligidan katta bo&apos;ladi.
+          <b>Reaksiya ip bo&apos;ylab, tayanch tomon.</b> Og&apos;ish ortgan
+          sari <i>T</i> = <i>G</i> / cos <i>α</i> o&apos;sadi va u har doim
+          yuk og&apos;irligidan katta bo&apos;ladi.
         </StateNote>
       ) : (
         <StateNote tone="force">
           <b>Ip bo&apos;shadi — taranglik nolga teng.</b> Ip faqat
-          cho&apos;zilishga ishlaydi va siqilishga qarshilik ko&apos;rsata
+          cho&apos;zilishga ishlaydi, siqilishga qarshilik ko&apos;rsata
           olmaydi.
         </StateNote>
       )}
@@ -449,6 +425,14 @@ function IpScene() {
 
 /* ============================================================
    3. IDEAL STERJEN
+
+   TUZATISH: zo'riqish ishorasi. Tugun muvozanatda bo'lishi uchun
+   sterjen kuchi qo'yilgan kuchning o'qdagi proyeksiyasini qoplashi
+   kerak. Sterjen o'qi bo'ylab birlik vektor u (devordan tugunga)
+   bo'lsa, cho'zilishda sterjen tugunni devor tomon TORTADI.
+
+       S = F · u        S > 0 → cho'zilish
+                        S < 0 → siqilish
    ============================================================ */
 
 function SterjenScene() {
@@ -466,15 +450,19 @@ function SterjenScene() {
     setFy(Math.max(-110, Math.min(110, y - ny0)));
   });
 
+  // sterjen o'qi bo'ylab birlik vektor: devordan tugunga
   const ax = nx0 - wx;
   const ay = ny0 - wy;
   const aLen = Math.hypot(ax, ay);
   const ux = ax / aLen;
   const uy = ay / aLen;
 
-  const S = -(fx * ux + fy * uy) * 0.62;
+  // ekran y pastga — haqiqiy kuch (fx, −fy)
+  const S = (fx * ux + -fy * -uy) * 0.62;
   const tension = S > 0;
+
   const sLen = Math.min(Math.abs(S), 90) + 24;
+  // cho'zilgan sterjen tugunni devor tomon tortadi
   const sx = tension ? -ux : ux;
   const sy = tension ? -uy : uy;
 
@@ -520,27 +508,25 @@ function SterjenScene() {
           )}
 
           <PlainLabel x={nx0 + 74} y={ny0 + 34} size={13} anchor="start">
-            {tension ? "cho'zilish" : "siqilish"}
+            {Math.abs(S) < 2 ? "zo'riqish yo'q" : tension ? "cho'zilish" : "siqilish"}
           </PlainLabel>
-
-          <Handle x={nx0 + fx} y={ny0 + fy} active={drag.dragging} r={11} />
         </svg>
       </SimFrame>
 
       <Readout
         items={[
           { key: "s", label: <>Zo&apos;riqish <i>S</i></>, value: `${fmt(S)} N` },
-          { key: "i", label: "Ishora", value: Math.abs(S) < 2 ? "nol" : tension ? "musbat" : "manfiy" },
+          { key: "i", label: "Turi", value: Math.abs(S) < 2 ? "nol" : tension ? "cho'zilish" : "siqilish" },
           { key: "u", label: "Noma'lumlar", value: "1" },
         ]}
       />
 
       <StateNote tone={tension ? "reaction" : "force"}>
-        <b>Reaksiya sterjen o&apos;qi bo&apos;ylab.</b> Sterjenning ikkala uchi
-        sharnirli va og&apos;irligi hisobga olinmaydi, shuning uchun ikki kuch
-        aksiomasiga ko&apos;ra zo&apos;riqish faqat o&apos;q bo&apos;ylab
-        yotadi. Kuch o&apos;qqa perpendikulyar bo&apos;lganda <i>S</i> = 0 ga
-        aylanadi, undan o&apos;tganda ishora almashadi.
+        <b>Reaksiya sterjen o&apos;qi bo&apos;ylab.</b> Kuch tugunni devordan
+        uzoqlashtirsa, sterjen <b>cho&apos;ziladi</b> va tugunni devor tomon
+        tortadi. Kuch tugunni devor tomon itarsa, sterjen{" "}
+        <b>siqiladi</b> va tugunni tashqariga itaradi. Kuch o&apos;qqa
+        perpendikulyar bo&apos;lganda <i>S</i> = 0.
       </StateNote>
     </>
   );
@@ -548,13 +534,21 @@ function SterjenScene() {
 
 /* ============================================================
    4. ROLIKLI TAYANCH
+
+   TUZATISH: normal vektor. Sirt tilt burchagiga burilgan bo'lsa,
+   uning yo'naltiruvchi vektori (cos t, sin t) ekranda. Unga
+   perpendikulyar va yuqoriga qaragan normal:
+
+       n = (sin t, −cos t)
+
+   Ilgari nx ishorasi teskari yozilgan edi.
    ============================================================ */
 
 function RolikScene() {
   const uid = useId().replace(/:/g, "");
   const cx = 220;
   const cy = 200;
-  const G = 80;
+  const R = 80;
 
   const [tilt, setTilt] = useState(0);
 
@@ -565,18 +559,19 @@ function RolikScene() {
 
   const c = Math.cos(tilt * DEG);
   const s = Math.sin(tilt * DEG);
-  const R = G * c;
 
-  const nx = -s;
+  // sirtga perpendikulyar, yuqoriga
+  const nx = s;
   const ny = -c;
-  const nLen = 40 + 70 * (R / G);
+  const nLen = 96;
 
+  // sharnir markazi sirt bilan birga buriladi
   const jx = cx + 62 * s;
   const jy = cy - 62 * c;
 
   return (
     <>
-      <SimFrame caption="Rolikli tayanch" note="Tayanch sirtini burang">
+      <SimFrame caption="Rolikli tayanch" note="Tayanch sirtini burang — reaksiya u bilan birga buriladi">
         <svg
           ref={drag.ref}
           viewBox={`0 0 ${W} ${H}`}
@@ -597,28 +592,41 @@ function RolikScene() {
             <line x1={cx - 76} y1={cy - 62} x2={cx + 76} y2={cy - 62} stroke={C.ink} strokeWidth={3} />
           </g>
 
-          <line x1={jx} y1={jy} x2={jx + 110 * c} y2={jy + 110 * s} stroke={C.grid} strokeWidth={1.2} strokeDasharray="4 3" />
+          {/* sirtga urinma yo'nalish — siljish erkin */}
+          <line
+            x1={jx - 100 * c}
+            y1={jy - 100 * s}
+            x2={jx + 100 * c}
+            y2={jy + 100 * s}
+            stroke={C.grid}
+            strokeWidth={1.2}
+            strokeDasharray="4 3"
+          />
+
           <Arrow svgId={uid} x1={jx} y1={jy} x2={jx + nx * nLen} y2={jy + ny * nLen} color="reaction" width={2.8} />
-          <MathLabel x={jx + nx * nLen + 22} y={jy + ny * nLen - 6} base="R" color="reaction" />
-          <Arrow svgId={uid} x1={jx} y1={jy} x2={jx} y2={jy + 74} color="force" width={2.4} opacity={0.55} />
-          <MathLabel x={jx - 20} y={jy + 56} base="G" color="force" size={15} />
-          <Handle x={jx + 110 * c} y={jy + 110 * s} active={drag.dragging} r={11} />
+          <MathLabel x={jx + nx * nLen + 24} y={jy + ny * nLen - 4} base="R" color="reaction" />
+
+          <PlainLabel x={jx + 116 * c} y={jy + 116 * s} size={13}>
+            siljish erkin
+          </PlainLabel>
+
+          <Handle x={jx + 116 * c} y={jy + 116 * s - 22} active={drag.dragging} r={11} />
         </svg>
       </SimFrame>
 
       <Readout
         items={[
-          { key: "q", label: "Qiyalik", value: `${fmt(Math.abs(tilt), 0)}°` },
+          { key: "q", label: "Sirt qiyaligi", value: `${fmt(Math.abs(tilt), 0)}°` },
           { key: "r", label: <>Reaksiya <i>R</i></>, value: `${fmt(R)} N` },
           { key: "u", label: "Noma'lumlar", value: "1" },
         ]}
       />
 
       <StateNote tone="reaction">
-        <b>Reaksiya sirpanish sirtiga perpendikulyar.</b> Tayanch qanday
-        burilsa, reaksiya ham u bilan birga buriladi — yo&apos;nalishi har doim
-        ma&apos;lum, faqat kattaligi noma&apos;lum. Jism sirt bo&apos;ylab
-        erkin siljiy oladi, shuning uchun bu yo&apos;nalishda reaksiya paydo
+        <b>Reaksiya sirpanish sirtiga perpendikulyar.</b> Sirt qanday
+        burilsa, reaksiya ham u bilan birga buriladi — yo&apos;nalishi har
+        doim ma&apos;lum, faqat kattaligi noma&apos;lum. Sirt bo&apos;ylab
+        siljish erkin, shuning uchun bu yo&apos;nalishda reaksiya paydo
         bo&apos;lmaydi.
       </StateNote>
     </>
@@ -627,6 +635,10 @@ function RolikScene() {
 
 /* ============================================================
    5. SHARNIRLI-QO'ZG'ALMAS TAYANCH
+
+   TUZATISH: raqamlar ekran koordinatasidan haqiqiy koordinataga
+   o'tkaziladi. Ekranda y pastga, shuning uchun vertikal reaksiya
+   Ry_haqiqiy = +fy_ekran.
    ============================================================ */
 
 function SharnirScene() {
@@ -643,8 +655,13 @@ function SharnirScene() {
     setFy(Math.max(-120, Math.min(120, y - py)));
   });
 
-  const Rx = -fx;
-  const Ry = -fy;
+  // ekrandagi chizish uchun
+  const rxScreen = -fx;
+  const ryScreen = -fy;
+
+  // haqiqiy koordinatada: y yuqoriga musbat
+  const RxReal = -fx * K;
+  const RyReal = fy * K;
 
   return (
     <>
@@ -664,21 +681,21 @@ function SharnirScene() {
           <path d={`M${px} ${py} L${px - 44} ${276} L${px + 44} ${276} Z`} fill="#fff" stroke={C.ink} strokeWidth={2} />
           <circle cx={px} cy={py} r={6} fill="#fff" stroke={C.ink} strokeWidth={2} />
 
-          {Math.abs(Rx) > 3 && (
+          {Math.abs(rxScreen) > 3 && (
             <>
-              <Arrow svgId={uid} x1={px} y1={py} x2={px + Rx} y2={py} color="reaction" width={2.8} />
-              <MathLabel x={px + Rx * 0.6} y={py - 20} base="R" sub="x" color="reaction" />
+              <Arrow svgId={uid} x1={px} y1={py} x2={px + rxScreen} y2={py} color="reaction" width={2.8} />
+              <MathLabel x={px + rxScreen * 0.6} y={py - 20} base="R" sub="x" color="reaction" />
             </>
           )}
-          {Math.abs(Ry) > 3 && (
+          {Math.abs(ryScreen) > 3 && (
             <>
-              <Arrow svgId={uid} x1={px} y1={py} x2={px} y2={py + Ry} color="reaction" width={2.8} />
-              <MathLabel x={px + 24} y={py + Ry * 0.6} base="R" sub="y" color="reaction" />
+              <Arrow svgId={uid} x1={px} y1={py} x2={px} y2={py + ryScreen} color="reaction" width={2.8} />
+              <MathLabel x={px + 24} y={py + ryScreen * 0.6} base="R" sub="y" color="reaction" />
             </>
           )}
 
-          <Arrow svgId={uid} x1={px} y1={py} x2={px + Rx} y2={py + Ry} color="result" width={2.4} dashed />
-          <MathLabel x={px + Rx * 1.18} y={py + Ry * 1.18} base="R" color="result" size={15} />
+          <Arrow svgId={uid} x1={px} y1={py} x2={px + rxScreen} y2={py + ryScreen} color="result" width={2.4} dashed />
+          <MathLabel x={px + rxScreen * 1.18} y={py + ryScreen * 1.18} base="R" color="result" size={15} />
 
           <Arrow svgId={uid} x1={px} y1={py} x2={px + fx} y2={py + fy} color="force" width={2.8} />
           <MathLabel x={px + fx * 1.2 + 8} y={py + fy * 1.2 + 8} base="F" color="force" />
@@ -689,42 +706,41 @@ function SharnirScene() {
 
       <Readout
         items={[
-          { key: "x", label: <><i>R</i><sub>x</sub></>, value: `${fmt(Rx * K)} N` },
-          { key: "y", label: <><i>R</i><sub>y</sub></>, value: `${fmt(Ry * K)} N` },
+          { key: "x", label: <><i>R</i><sub>x</sub></>, value: `${fmt(RxReal)} N` },
+          { key: "y", label: <><i>R</i><sub>y</sub></>, value: `${fmt(RyReal)} N` },
           { key: "u", label: "Noma'lumlar", value: "2" },
         ]}
       />
 
       <StateNote tone="reaction">
-        <b>Reaksiyaning yo&apos;nalishi oldindan noma&apos;lum.</b> Kuch qaysi
-        tomonga burilmasin, sharnir uni to&apos;liq qoplaydi. Shuning uchun
-        reaksiya ikkita tashkil etuvchiga yoyiladi: <i>R</i><sub>x</sub> va{" "}
-        <i>R</i><sub>y</sub>. Natijaviy reaksiya (yashil punktir) hisob
-        tugagandan keyin topiladi.
+        <b>Reaksiya qo&apos;yilgan kuchga qarama-qarshi.</b> Sharnir har
+        qanday yo&apos;nalishdagi siljishga to&apos;sqinlik qiladi, shuning
+        uchun reaksiyaning yo&apos;nalishi oldindan noma&apos;lum va u
+        ikkita tashkil etuvchiga yoyiladi. Natijaviy reaksiya — yashil
+        punktir.
       </StateNote>
     </>
   );
 }
 
 /* ============================================================
-   6. QISTIRMA — ikkita tutqich: yuk o'rni va kuch yo'nalishi
+   6. QISTIRMA
    ============================================================ */
 
 function QistirmaScene() {
   const uid = useId().replace(/:/g, "");
   const wx = 110;
   const by = 150;
-  const SCALE = 60;   // 60 px = 1 m
+  const SCALE = 60;
 
   const [lx, setLx] = useState(300);
   const [fx, setFx] = useState(0);
   const [fy, setFy] = useState(-64);
-
   const [grab, setGrab] = useState<"pos" | "dir">("pos");
 
   const drag = useDrag((x, y) => {
     if (grab === "pos") {
-      setLx(Math.max(wx + 40, Math.min(400, x)));
+      setLx(Math.max(wx + 40, Math.min(410, x)));
     } else {
       setFx(Math.max(-90, Math.min(90, x - lx)));
       setFy(Math.max(-110, Math.min(-20, y - by)));
@@ -732,11 +748,10 @@ function QistirmaScene() {
   });
 
   const arm = (lx - wx) / SCALE;
-  // kuch: F = (fx, fy) px → N (1 px = 1 N shartli)
   const Fx = fx;
-  const Fy = -fy;             // ekranda yuqoriga manfiy
-  const Rx = -Fx;
-  const Ry = Fy;              // vertikal yukni qistirma ushlaydi
+  const Fy = -fy; // ekranda yuqoriga manfiy
+  const Rx = Fx;
+  const Ry = Fy;
   const M = Fy * arm;
   const mLen = 26 + Math.min(M / 4, 44);
 
@@ -771,7 +786,7 @@ function QistirmaScene() {
             <line key={i} x1={wx} y1={36 + i * 13} x2={wx - 9} y2={28 + i * 13} stroke={C.ink40} strokeWidth={1} />
           ))}
 
-          <rect x={wx} y={by - 11} width={310} height={22} fill="#fff" stroke={C.ink} strokeWidth={2} />
+          <rect x={wx} y={by - 11} width={300} height={22} fill="#fff" stroke={C.ink} strokeWidth={2} />
 
           <line x1={wx} y1={by + 66} x2={lx} y2={by + 66} stroke={C.ink40} strokeWidth={1} />
           <line x1={wx} y1={by + 60} x2={wx} y2={by + 72} stroke={C.ink40} strokeWidth={1} />
@@ -780,11 +795,9 @@ function QistirmaScene() {
             {`L = ${fmt(arm, 2)} m`}
           </PlainLabel>
 
-          {/* qo'yilgan kuch */}
           <Arrow svgId={uid} x1={lx + fx} y1={by + fy} x2={lx} y2={by} color="force" width={2.8} />
           <MathLabel x={lx + fx - 20} y={by + fy - 6} base="F" color="force" />
 
-          {/* reaksiyalar */}
           <Arrow svgId={uid} x1={wx} y1={by} x2={wx} y2={by - Math.min(Ry, 100)} color="reaction" width={2.8} />
           <MathLabel x={wx + 26} y={by - Math.min(Ry, 100) * 0.6} base="R" sub="y" color="reaction" />
 
@@ -822,10 +835,9 @@ function QistirmaScene() {
       />
 
       <StateNote tone={M > 180 ? "force" : "reaction"}>
-        <b>Qistirma uchta noma&apos;lum beradi.</b> Ikkita kuch tashkil
-        etuvchisi va reaktiv moment. Yuk devordan uzoqlashgan sari{" "}
-        <i>M</i> = <i>F</i> · <i>L</i> chiziqli o&apos;sadi, kuch tashkil
-        etuvchilari esa o&apos;zgarmaydi.{" "}
+        <b>Qistirma uchta noma&apos;lum beradi.</b> Yuk devordan
+        uzoqlashgan sari <i>M</i> = <i>F</i> · <i>L</i> chiziqli o&apos;sadi,
+        kuch tashkil etuvchilari esa o&apos;zgarmaydi.{" "}
         {Math.abs(Rx) < 3
           ? "Kuch vertikal bo'lgani uchun hozir Rx = 0 — uni ko'rish uchun kuch yo'nalishini burang."
           : "Kuch qiya bo'lgani uchun gorizontal tashkil etuvchi ham paydo bo'ldi."}

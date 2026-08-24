@@ -1,0 +1,552 @@
+# Qattiq jismning qo'zg'almas nuqta atrofidagi harakati. Koriolis tezlanishi
+
+Aylanuvchi diskning radial yo'lakchasida tosh **tekis** siljiydi. Disk
+ham **tekis** aylanadi. Ikkala harakat ham tezlanishsiz.
+
+<Taxmin
+  savol="Qo'zg'almas kuzatuvchi uchun toshning tezlanishi qanday?"
+  variantlar="Nolga teng — ikkala harakat ham tekis | Faqat markazga yo'nalgan | Ikkita tashkil etuvchi: markazga va unga perpendikulyar"
+  togri={3}
+  izoh="Markazga yo'nalgan tashkil etuvchi kutilgan. Lekin ikkinchisi — Koriolis tezlanishi — ikki harakatning O'ZARO TA'SIRIDAN paydo bo'ladi va uni alohida harakatlarning hech birida ko'rib bo'lmaydi. Chizmada ikkita kuzatuvchi nuqtai nazarini almashtirib ko'ring."
+>
+
+<CoriolisDiagram />
+
+</Taxmin>
+
+<Asos>
+
+Tezliklarda qo'shimcha had yo'q edi: $\overrightarrow{v_a} =
+\overrightarrow{v_r} + \overrightarrow{v_e}$.
+
+Tezlanishlarda esa **uchinchi had** paydo bo'ladi. U ikkita harakatning
+o'zaro ta'siridan kelib chiqadi: nisbiy harakat ko'chirma tezlikni
+o'zgartiradi, ko'chirma aylanish esa nisbiy tezlik yo'nalishini buradi.
+
+</Asos>
+
+## Qo'zg'almas nuqta atrofidagi harakat
+
+<Tarif nomi="Sferik harakat" raqam="17.1">
+
+Jismning bitta nuqtasi harakat davomida qo'zg'almas qoladigan harakat
+**qo'zg'almas nuqta atrofidagi harakat** yoki **sferik harakat** deb
+ataladi.
+
+</Tarif>
+
+Bunday harakatda jismning har bir nuqtasi markazi qo'zg'almas nuqtada
+bo'lgan sfera yuzasida harakatlanadi — nomi shundan.
+
+Jismning holati uchta parametr bilan aniqlanadi. Odatda **Eyler
+burchaklari** ishlatiladi:
+
+$$
+\psi = \psi(t), \qquad \theta = \theta(t), \qquad \varphi = \varphi(t)
+$$
+
+Bu yerda $\psi$ — pretsessiya, $\theta$ — nutatsiya, $\varphi$ — o'z
+aylanish burchagi.
+
+<Teorema nomi="Eyler teoremasi" raqam="17.1">
+
+Qo'zg'almas nuqta atrofidagi jismning har bir vaqt lahzasidagi elementar
+ko'chishi shu nuqtadan o'tuvchi biror o'q atrofidagi elementar burilish
+sifatida qaralishi mumkin. Bu o'q **oniy aylanish o'qi** deb ataladi.
+
+</Teorema>
+
+<Tarif nomi="Burchak tezlik vektori" raqam="17.2">
+
+Oniy aylanish o'qi bo'ylab yo'nalgan va moduli oniy burchak tezligiga
+teng bo'lgan vektor **burchak tezlik vektori**
+$\overrightarrow{\omega}$ deb ataladi.
+
+</Tarif>
+
+<Teorema nomi="Eyler formulasi" raqam="17.2">
+
+Sferik harakatdagi jism nuqtasining tezligi burchak tezlik vektori va
+radius-vektorning vektor ko'paytmasiga teng:
+
+$$
+\overrightarrow{v} = \overrightarrow{\omega} \times \overrightarrow{r}
+$$
+
+</Teorema>
+
+Tezlanish esa ikkita tashkil etuvchidan iborat:
+
+$$
+\overrightarrow{a} = \overrightarrow{\varepsilon} \times \overrightarrow{r}
++ \overrightarrow{\omega} \times \overrightarrow{v}
+$$
+
+Birinchi had **aylanma**, ikkinchisi **o'qqa intilma** tezlanish deb
+ataladi.
+
+<Chuqur sarlavha="Oniy aylanish o'qi qanday harakatlanadi" hajm="qisqa">
+
+Oniy o'q vaqt o'tishi bilan o'z holatini o'zgartiradi — u ham **jismda**,
+ham **fazoda** ko'chib yuradi.
+
+Fazodagi izi **qo'zg'almas aksoid**, jismdagi izi **harakatlanuvchi
+aksoid** deb ataladigan konus yuzalarni hosil qiladi.
+
+Harakatning geometrik talqini: harakatlanuvchi aksoid qo'zg'almas
+aksoid bo'ylab sirpanmasdan **dumalaydi**.
+
+Bu 15-mavzudagi tekis-parallel harakatning fazoviy umumlashmasi: u
+yerda oniy markaz sentroidalar bo'ylab dumalar edi, bu yerda oniy o'q
+aksoidlar bo'ylab dumalaydi.
+
+Amaliy misol: giroskop rotorining o'qi pretsessiya paytida konus
+chizadi. Bu konus aynan qo'zg'almas aksoid.
+
+</Chuqur>
+
+## Nuqtaning murakkab harakati
+
+Endi boshqa masalaga o'tamiz: nuqta harakatlanuvchi jismga nisbatan
+siljiyotgan bo'lsa, uning qo'zg'almas sanoq sistemasidagi harakati
+qanday bo'ladi?
+
+<Tarif nomi="Uch xil harakat" raqam="17.3">
+
+- **Nisbiy harakat** — nuqtaning harakatlanuvchi sanoq sistemasiga
+  nisbatan harakati. Tezligi $\overrightarrow{v_r}$.
+- **Ko'chirma harakat** — harakatlanuvchi sistemaning qo'zg'almas
+  sistemaga nisbatan harakati. Nuqta shu lahzada joylashgan sistema
+  nuqtasining tezligi $\overrightarrow{v_e}$.
+- **Absolyut harakat** — nuqtaning qo'zg'almas sistemaga nisbatan
+  harakati. Tezligi $\overrightarrow{v_a}$.
+
+</Tarif>
+
+<Teorema nomi="Tezliklarni qo'shish teoremasi" raqam="17.3">
+
+$$
+\overrightarrow{v_a} = \overrightarrow{v_r} + \overrightarrow{v_e}
+$$
+
+</Teorema>
+
+Bu natija kutilgan va sodda. Tezlanishlar bilan esa holat boshqacha.
+
+## Koriolis teoremasi
+
+<Teorema nomi="Tezlanishlarni qo'shish teoremasi" raqam="17.4">
+
+Nuqtaning absolyut tezlanishi nisbiy, ko'chirma va Koriolis
+tezlanishlarining geometrik yig'indisiga teng:
+
+$$
+\overrightarrow{a_a} = \overrightarrow{a_r} + \overrightarrow{a_e}
++ \overrightarrow{a_c}
+$$
+
+bu yerda **Koriolis tezlanishi**:
+
+$$
+\overrightarrow{a_c} = 2\,\overrightarrow{\omega_e} \times \overrightarrow{v_r}
+$$
+
+</Teorema>
+
+<Chuqur sarlavha="Ikkilangan koeffitsiyent qayerdan keladi" hajm="qisqa">
+
+13-mavzuda qutb koordinatalarida ham $2\dot{r}\dot{\varphi}$ hadi
+uchragan edi. Koeffitsiyent bir xil sababdan ikkiga teng.
+
+**Birinchi manba.** Nuqta markazdan uzoqlashgan sari uning ko'chirma
+tezligi ortishi kerak:
+
+$$
+v_e = \omega r \quad \Rightarrow \quad
+\frac{dv_e}{dt} \supset \omega \dot{r}
+$$
+
+**Ikkinchi manba.** Nisbiy tezlik vektorining **yo'nalishi** buriladi,
+chunki u bog'langan sistema aylanmoqda:
+
+$$
+\frac{d\overrightarrow{v_r}}{dt} \supset \omega v_r
+$$
+
+Ikkala had bir xil kattalikda va bir xil yo'nalishda, shuning uchun
+qo'shilib $2\omega v_r$ beradi.
+
+Bu tushuntirish 13-mavzudagi bilan aynan bir xil — u yerda xususiy
+holda, bu yerda umumiy holda.
+
+</Chuqur>
+
+Koriolis tezlanishining moduli:
+
+$$
+a_c = 2\,\omega_e\, v_r \sin\alpha
+$$
+
+bu yerda $\alpha$ — $\overrightarrow{\omega_e}$ va
+$\overrightarrow{v_r}$ vektorlar orasidagi burchak.
+
+<Natija nomi="Koriolis tezlanishi nolga teng bo'ladigan hollar">
+
+1. **Ko'chirma harakat ilgarilanma** — $\omega_e = 0$.
+2. **Nisbiy tezlik nolga teng** — $v_r = 0$.
+3. **Nisbiy tezlik aylanish o'qiga parallel** — $\sin\alpha = 0$.
+
+</Natija>
+
+### Yo'nalishni aniqlash
+
+Koriolis tezlanishi $\overrightarrow{\omega_e}$ va
+$\overrightarrow{v_r}$ vektorlar yotgan tekislikka perpendikulyar.
+
+Yassi masalada uni topish osonroq: **nisbiy tezlik vektorini ko'chirma
+aylanish yo'nalishi bo'yicha $90°$ ga burish** kifoya.
+
+<Xato fikr="Koriolis tezlanishi — bu maxsus kuchning natijasi">
+
+Koriolis tezlanishi **haqiqiy** kinematik kattalik, hech qanday
+"qo'shimcha kuch" emas.
+
+U ikkita harakatning qo'shilishidan **matematik ravishda** kelib
+chiqadi. Qo'zg'almas sanoq sistemasida hech qanday sirli kuch yo'q —
+faqat oddiy differensiallash.
+
+Chalkashlik shundan: **aylanuvchi** sanoq sistemasida dinamika
+tenglamalarini yozganda Koriolis tezlanishi tenglamaning boshqa tomoniga
+o'tkaziladi va "Koriolis kuchi" ko'rinishini oladi. Bu **inersiya
+kuchi** — ya'ni matematik qulaylik, real ta'sir emas.
+
+Kinematikada esa hech qanday kuch haqida gap bormaydi. Bizning
+chizmamizda tosh yo'lakchaning yon devoriga bosadi, va bu bosim
+**haqiqiy** kuch — u tezlanishni ta'minlaydi, undan kelib chiqmaydi.
+
+</Xato>
+
+<Tekshiruv
+  savol="Lift vertikal yuqoriga tekis ko'tarilmoqda. Ichida yo'lovchi gorizontal yuribdi. Koriolis tezlanishi qancha?"
+  variantlar="$2ωv_r$ | Nolga teng | Liftning tezligiga bog'liq"
+  togri={2}
+>
+
+Lift **ilgarilanma** harakat qiladi, demak ko'chirma harakatning burchak
+tezligi nolga teng:
+
+$$
+\omega_e = 0
+$$
+
+$$
+a_c = 2\,\omega_e\, v_r = 2 \cdot 0 \cdot v_r = 0
+$$
+
+Bu **birinchi shart**: ko'chirma harakat ilgarilanma bo'lganda Koriolis
+tezlanishi paydo bo'lmaydi.
+
+Aynan shu sababdan liftda yurish oddiy xonadagidan farq qilmaydi.
+
+</Tekshiruv>
+
+## Namunaviy masala
+
+Radiusi $R$ bo'lgan disk $\omega$ burchak tezligi bilan tekis aylanadi.
+Disk radiusi bo'ylab yo'nalgan yo'lakchada tosh markazdan chekkaga
+$v_r = \text{const}$ tezlik bilan siljiydi. Toshning tezlanishini
+toping.
+
+Natija:
+
+$$
+a_a = \sqrt{(\omega^2 r)^2 + (2\omega v_r)^2}
+$$
+
+<Chiqarish nomi="Uchta tashkil etuvchini alohida topamiz" qadamlar={4}>
+
+<Qadam nima="Sanoq sistemasini tanlaymiz va uch xil harakatni ajratamiz.">
+
+Harakatlanuvchi sistema — **disk**.
+
+- Nisbiy harakat: tosh yo'lakcha bo'ylab to'g'ri chiziqli va tekis
+  siljiydi.
+- Ko'chirma harakat: disk tekis aylanadi.
+
+</Qadam>
+
+<Qadam nima="Nisbiy tezlanishni topamiz. Nisbiy harakat to'g'ri chiziqli va tekis.">
+
+To'g'ri chiziqli → $a_n = 0$. Tekis → $a_\tau = 0$.
+
+$$
+a_r = 0
+$$
+
+</Qadam>
+
+<Qadam nima="Ko'chirma tezlanishni topamiz. Disk tekis aylanadi, demak faqat normal tashkil etuvchi qoladi.">
+
+$$
+\varepsilon = 0 \quad \Rightarrow \quad a_e^{\,\tau} = 0
+$$
+
+$$
+a_e = \omega^2 r
+$$
+
+Yo'nalishi markazga.
+
+</Qadam>
+
+<Qadam nima="Koriolis tezlanishini topamiz. Nisbiy tezlik radius bo'ylab, aylanish o'qi esa disk tekisligiga perpendikulyar — burchak 90°.">
+
+$$
+a_c = 2\omega v_r \sin 90° = 2\omega v_r
+$$
+
+Yo'nalishi: $v_r$ ni aylanish tomon $90°$ ga burish orqali topiladi —
+u **transversal** yo'nalishda yotadi.
+
+Ko'chirma tezlanish radial, Koriolis transversal — ular o'zaro
+perpendikulyar:
+
+$$
+a_a = \sqrt{(\omega^2 r)^2 + (2\omega v_r)^2}
+$$
+
+</Qadam>
+
+</Chiqarish>
+
+### Natijalarning tahlili
+
+Nisbiy harakat tekis, ko'chirma harakat ham tekis. Shunga qaramay tosh
+**tezlanish bilan** harakatlanadi — va uning bir qismi hech qaysi
+harakatning o'zida yo'q edi.
+
+Koriolis hadi aynan shu **o'zaro ta'sirdan** paydo bo'ladi. Tosh
+markazdan uzoqlashgan sari uning ko'chirma tezligi $\omega r$ ortishi
+kerak; bu o'zgarishni ta'minlash uchun yo'lakcha unga yon bosim
+ko'rsatadi.
+
+Chizmada $\omega = 0$ qilib ko'ring: Koriolis tezlanishi butunlay
+yo'qoladi va spiral to'g'ri chiziqqa aylanadi.
+
+## Masala yechish tartibi
+
+1. **Harakatlanuvchi sanoq sistemasi** tanlanadi — odatda u
+   harakatlanuvchi jism bilan bog'lanadi.
+2. **Uch xil harakat** aniq ajratiladi: nisbiy, ko'chirma, absolyut.
+3. **Tezliklar teoremasi** qo'llaniladi va vektorlar chizmada
+   ko'rsatiladi.
+4. Ko'chirma harakatning **burchak tezligi** $\omega_e$ topiladi.
+5. **Koriolis tezlanishi** hisoblanadi va yo'nalishi burish qoidasi
+   bilan aniqlanadi.
+6. Tezlanishlar tenglamasi **o'qlarga proyeksiyalanadi**.
+
+## Amaliy tatbiqlar
+
+**Yer aylanishi.** Shimoliy yarim sharda harakatlanuvchi havo massalari
+o'ngga og'adi, janubiy yarim sharda chapga. Siklonlarning aylanish
+yo'nalishi shundan kelib chiqadi. Uzoq masofaga otilgan snaryadlar uchun
+ham tuzatma kiritiladi.
+
+**Kulisa mexanizmi.** Tosh kulisa bo'ylab siljiydi va u bilan birga
+buriladi — Koriolis tezlanishi hisobda albatta hisobga olinadi.
+
+**Girokompas.** Koriolis effekti hisobiga girokompas o'qi meridian
+bo'ylab o'rnashadi. Magnit maydonga bog'liq bo'lmagani uchun u qutb
+sohalarida ham ishlaydi.
+
+**Vibratsion giroskop.** Zamonaviy telefonlardagi burilish sensorlari
+tebranuvchi massaga ta'sir qiluvchi Koriolis effektini o'lchaydi.
+
+<Eslatma>
+Keltirilgan modellar o'quv xarakteriga ega. Navigatsiya tizimlari,
+ballistik hisoblar va boshqaruv qurilmalari sertifikatlangan mutaxassis
+tomonidan, amaldagi normativ hujjatlarga muvofiq loyihalanishi shart.
+</Eslatma>
+
+## Mustahkamlash mashqlari
+
+<Reveal label="Mashqlarni ochish" note="4 ta mashq">
+
+<Exercise type="numeric" answer={4} tolerance={0.1} unit="m/s²" label="1-mashq · Koriolis tezlanishi">
+
+<Question>
+Disk $\omega = 2$ rad/s burchak tezligi bilan aylanadi. Uning radiusi
+bo'ylab tosh $v_r = 1$ m/s tezlik bilan siljiydi. Koriolis tezlanishini
+aniqlang.
+</Question>
+
+<Hint>
+Nisbiy tezlik disk tekisligida, aylanish o'qi esa unga perpendikulyar.
+Vektorlar orasidagi burchak $90°$.
+</Hint>
+
+<Solution>
+$$
+a_c = 2\,\omega\, v_r \sin 90° = 2 \cdot 2 \cdot 1 = 4{,}0 \ \text{m/s}^2
+$$
+
+Yo'nalishi nisbiy tezlikni aylanish tomon $90°$ ga burish orqali
+topiladi.
+</Solution>
+
+</Exercise>
+
+<Exercise type="numeric" answer={0} tolerance={0.01} unit="m/s²" label="2-mashq · nolga teng bo'lish sharti">
+
+<Question>
+Lift vertikal yuqoriga tekis ko'tarilmoqda. Uning ichida yo'lovchi
+gorizontal yo'nalishda $v_r = 1{,}5$ m/s tezlik bilan yurmoqda. Koriolis
+tezlanishini aniqlang.
+</Question>
+
+<Hint>
+Ko'chirma harakat qanday tur? Uning burchak tezligi qanchaga teng?
+</Hint>
+
+<Solution>
+Lift ilgarilanma harakat qiladi:
+
+$$
+\omega_e = 0
+$$
+
+$$
+a_c = 2 \cdot 0 \cdot 1{,}5 = 0
+$$
+
+**Birinchi shart** bajarildi: ko'chirma harakat ilgarilanma bo'lganda
+Koriolis tezlanishi paydo bo'lmaydi.
+</Solution>
+
+</Exercise>
+
+<Exercise type="numeric" answer={20} tolerance={0.5} unit="m/s²" label="3-mashq · ko'chirma tezlanish">
+
+<Question>
+Disk $\omega = 2$ rad/s bilan tekis aylanadi. Markazdan $r = 5$ m
+masofadagi nuqtaning ko'chirma tezlanishini aniqlang.
+</Question>
+
+<Hint>
+Aylanish tekis, demak faqat normal tashkil etuvchi qoladi.
+</Hint>
+
+<Solution>
+$$
+\varepsilon = 0 \quad \Rightarrow \quad a_e^{\,\tau} = 0
+$$
+
+$$
+a_e = \omega^2 r = 4 \cdot 5 = 20{,}0 \ \text{m/s}^2
+$$
+
+Yo'nalishi disk markaziga.
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="4-mashq · Koriolis tezlanishining yo'nalishi">
+
+<Question>
+Aylanuvchi disk radiusi bo'ylab markazdan chekkaga tosh siljimoqda.
+Koriolis tezlanishi qanday yo'nalgan?
+</Question>
+
+<Choice why="Markazga yo'nalgan tezlanish — bu ko'chirma harakatning normal tashkil etuvchisi, Koriolis emas.">
+Disk markaziga
+</Choice>
+
+<Choice correct>
+Nisbiy tezlikka perpendikulyar, aylanish tomon burilgan
+</Choice>
+
+<Choice why="Nisbiy tezlik bo'ylab yo'nalgan tezlanish nisbiy harakatning urinma tashkil etuvchisi bo'lardi.">
+Nisbiy tezlik bo&apos;ylab
+</Choice>
+
+<Solution>
+Koriolis tezlanishi vektor ko'paytma orqali aniqlanadi:
+
+$$
+\overrightarrow{a_c} = 2\,\overrightarrow{\omega_e} \times \overrightarrow{v_r}
+$$
+
+Vektor ko'paytma har ikkala ko'paytuvchiga perpendikulyar. Aylanish o'qi
+disk tekisligiga perpendikulyar bo'lgani uchun natija disk tekisligida
+yotadi va nisbiy tezlikka perpendikulyar bo'ladi.
+
+**Amaliy qoida:** nisbiy tezlik vektorini ko'chirma aylanish yo'nalishi
+bo'yicha $90°$ ga burish kifoya.
+
+Fizik ma'nosi: tosh uzoqlashgan sari uning ko'chirma tezligi
+$\omega r$ ortishi kerak. Bu o'zgarish yo'lakchaning yon bosimi
+hisobiga ta'minlanadi.
+</Solution>
+
+</Exercise>
+
+</Reveal>
+
+<Malumotnoma>
+
+<Tarif nomi="Sferik harakat" raqam="17.1">
+Jismning bitta nuqtasi qo'zg'almas qoladigan harakat. Uch parametr —
+Eyler burchaklari.
+</Tarif>
+
+<Tarif nomi="Uch xil harakat" raqam="17.2">
+Nisbiy — harakatlanuvchi sistemaga nisbatan; ko'chirma — sistemaning
+o'zi; absolyut — qo'zg'almas sistemaga nisbatan.
+</Tarif>
+
+**Eyler formulasi:**
+
+$$
+\overrightarrow{v} = \overrightarrow{\omega} \times \overrightarrow{r}
+$$
+
+**Tezliklarni qo'shish:**
+
+$$
+\overrightarrow{v_a} = \overrightarrow{v_r} + \overrightarrow{v_e}
+$$
+
+**Koriolis teoremasi:**
+
+$$
+\overrightarrow{a_a} = \overrightarrow{a_r} + \overrightarrow{a_e}
++ \overrightarrow{a_c}
+$$
+
+$$
+\overrightarrow{a_c} = 2\,\overrightarrow{\omega_e} \times \overrightarrow{v_r},
+\qquad
+a_c = 2\omega_e v_r \sin\alpha
+$$
+
+**$a_c = 0$ bo'ladigan hollar:**
+
+1. Ko'chirma harakat ilgarilanma ($\omega_e = 0$)
+2. Nisbiy tezlik nolga teng ($v_r = 0$)
+3. $\overrightarrow{v_r} \parallel \overrightarrow{\omega_e}$
+
+**Yo'nalish qoidasi:** $\overrightarrow{v_r}$ ni ko'chirma aylanish
+tomon $90°$ ga buring.
+
+| O'zbekcha | Ruscha | Inglizcha |
+|---|---|---|
+| Sferik harakat | Сферическое движение | Spherical motion |
+| Eyler burchaklari | Углы Эйлера | Euler angles |
+| Oniy aylanish o'qi | Мгновенная ось вращения | Instantaneous axis |
+| Burchak tezlik vektori | Вектор угловой скорости | Angular velocity vector |
+| Nisbiy harakat | Относительное движение | Relative motion |
+| Ko'chirma harakat | Переносное движение | Transport motion |
+| Absolyut harakat | Абсолютное движение | Absolute motion |
+| Koriolis tezlanishi | Ускорение Кориолиса | Coriolis acceleration |
+
+</Malumotnoma>

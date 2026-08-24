@@ -1458,6 +1458,36 @@ a { color: inherit; text-decoration: none; }
   padding: 8px 0;
   margin: 0 0 10px;
 }
+
+/* ============================================================
+   PROP ICHIDAGI FORMULALAR
+   globals.css dagi pedagogik bloklar bo'limiga qo'shiladi.
+ 
+   Tugma va sarlavha ichidagi KaTeX formulalari matn bilan bir
+   qatorda tekis turishi uchun.
+   ============================================================ */
+ 
+.guess-opt .katex,
+.check-opt .katex,
+.deep-title .katex,
+.guess-q .katex,
+.check-q .katex,
+.derive-why .katex {
+  font-size: 1em;
+  vertical-align: baseline;
+}
+ 
+/* tugma ichida formula qator bo'ylab sindirilmasin */
+.guess-opt,
+.check-opt {
+  white-space: normal;
+}
+ 
+/* ochiladigan blok sarlavhasidagi formula kursivda bo'lmasin */
+.deep.tone-force .deep-title .katex {
+  font-style: normal;
+}
+ 
 /* ============================================================
    PEDAGOGIK BLOKLAR
    globals.css ga, @media bloklaridan OLDIN qo'shiladi.

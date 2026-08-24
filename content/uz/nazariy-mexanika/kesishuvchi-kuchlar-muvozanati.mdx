@@ -1,108 +1,160 @@
 # Kesishuvchi kuchlar sistemasi muvozanati. Uch kuch teoremasi
 
+Og'irligi 100 N bo'lgan yuk ikkita arqonga osilgan. Har bir arqonda
+qancha kuch bor?
+
+<Taxmin
+  savol="Ikkita arqonga osilgan 100 N yuk. Har bir arqondagi taranglik qancha?"
+  variantlar="Har birida 50 N — yuk teng bo'linadi | Har birida 100 N | Aniq javob yo'q — burchakka bog'liq"
+  togri={3}
+  izoh="Burchakni o'zgartiring va raqamlarni kuzating: taranglik yukdan kichik ham, bir necha baravar katta ham bo'lishi mumkin."
+>
+
+<FreeBodyDiagram />
+
+</Taxmin>
+
+<Asos>
+
+Arqon faqat **o'zi bo'ylab** tortadi. Arqon qiya bo'lsa, uning kuchining
+faqat **vertikal qismi** yukni ushlaydi. Arqon qanchalik yotiq bo'lsa,
+vertikal qism shuncha kichik — demak bir xil yukni ushlash uchun umumiy
+kuch shuncha katta bo'lishi kerak.
+
+</Asos>
+
+<Xato fikr="Ikki arqon bor, demak har biri yukning yarmini ko'taradi">
+
+Bu faqat arqonlar **vertikal** bo'lganda to'g'ri.
+
+Qiya arqonning tortish kuchi ikkiga bo'linadi: vertikal qism yukni
+ushlaydi, gorizontal qism esa ikkinchi arqonning gorizontal qismi bilan
+yo'qoladi.
+
+Burchak $30°$ da vertikal qism butun kuchning yarmiga teng
+($\sin 30° = 0{,}5$). Demak yukni ushlash uchun taranglik yukning
+**o'ziga teng** bo'lishi kerak — yarmi emas.
+
+Aynan shu sababdan ikkita arqon kerak: gorizontal qismlar bir-birini
+yo'qotadi, bittasi bo'lsa yuk yon tomonga tortilib ketardi.
+
+</Xato>
+
 ## Asosiy tushunchalar
 
 <Tarif nomi="Kesishuvchi kuchlar sistemasi" raqam="2.1">
 
 Barcha kuchlarning ta'sir chiziqlari bitta nuqtada kesishadigan kuchlar
-sistemasi **kesishuvchi kuchlar sistemasi** deb ataladi. Ta'sir chiziqlari
-kesishadigan nuqta sistemaning **kesishuv markazi** deyiladi.
+sistemasi **kesishuvchi kuchlar sistemasi** deb ataladi. Kesishgan nuqta
+sistemaning **kesishuv markazi** deyiladi.
 
 </Tarif>
 
-Bunday sistemaga arqonga osilgan yuk, sharnirli tayanchdagi sterjen tuguni,
-ustunga tortilgan simlarning birikish nuqtasi kabi holatlar misol bo'ladi.
-Kuchlarning yo'nalishlari ixtiyoriy bo'lishi mumkin; yagona shart — ta'sir
-chiziqlarining bir nuqtada uchrashishi.
+Bunday sistemaga arqonga osilgan yuk, sharnirli tayanchdagi sterjen
+tuguni, ustunga tortilgan simlarning birikish nuqtasi misol bo'ladi.
 
-Quyidagi mulohazalar 1-mavzuda keltirilgan statika aksiomalariga tayanadi.
-Ulardan ikkitasi bu yerda bevosita ishlatiladi.
+<Tarif nomi="Natijaviy kuch" raqam="2.2">
 
-<Aksioma nomi="Ikki kuch aksiomasi" raqam="I">
-
-Qattiq jism ikkita kuch ta'sirida muvozanatda bo'lishi uchun zarur va yetarli
-shart — bu kuchlarning modul jihatdan teng, bitta to'g'ri chiziq bo'ylab va
-qarama-qarshi tomonga yo'nalgan bo'lishidir.
-
-</Aksioma>
-
-<Aksioma nomi="Parallelogramm aksiomasi" raqam="II">
-
-Bir nuqtaga qo'yilgan ikkita kuch shu nuqtaga qo'yilgan bitta kuchga
-ekvivalent. Bu kuch berilgan kuchlar ustiga qurilgan parallelogrammning
-diagonali bilan ifodalanadi va ularning geometrik yig'indisiga teng:
-
-$$
-\overrightarrow{R} = \overrightarrow{F_1} + \overrightarrow{F_2}
-$$
-
-</Aksioma>
-
-<Eslatma>
-Qattiq jism statikasida kuch — **sirpanuvchi vektor**: uni o'z ta'sir
-chizig'i bo'ylab ixtiyoriy nuqtaga ko'chirish mumkin, bunda jismning
-muvozanat holati o'zgarmaydi. Bu xossa quyidagi isbotlarda qo'llaniladi.
-</Eslatma>
-
-## Natijaviy kuch haqidagi teorema
-
-<Teorema nomi="Kesishuvchi kuchlar sistemasining natijaviy kuchi" raqam="2.1">
-
-Bir nuqtada kesishuvchi $n$ ta kuchdan iborat sistema shu nuqtaga qo'yilgan
-bitta kuchga — **natijaviy kuchga** ekvivalent. Natijaviy kuch sistemaga
-kiruvchi kuchlarning geometrik yig'indisiga teng:
+Sistemaga kiruvchi barcha kuchlarning geometrik yig'indisi **natijaviy
+kuch** deb ataladi:
 
 $$
 \overrightarrow{R} = \sum_{i=1}^{n} \overrightarrow{F}_i
 $$
 
+</Tarif>
+
+<Teorema nomi="Kesishuvchi kuchlar sistemasining natijaviy kuchi" raqam="2.1">
+
+Bir nuqtada kesishuvchi $n$ ta kuchdan iborat sistema shu nuqtaga
+qo'yilgan bitta natijaviy kuchga ekvivalent.
+
 </Teorema>
 
-<Isbot>
+<IsbotBlok>
 
-Barcha kuchlarni ta'sir chiziqlari bo'ylab kesishuv markaziga ko'chiramiz —
-kuch sirpanuvchi vektor bo'lgani uchun bu jismning holatini o'zgartirmaydi.
+**1.** Barcha kuchlarni ta'sir chiziqlari bo'ylab kesishuv markaziga
+ko'chiramiz. Kuch sirpanuvchi vektor bo'lgani uchun (1-mavzu) bu
+jismning holatini o'zgartirmaydi.
 
-Endi parallelogramm aksiomasini ketma-ket qo'llaymiz. Dastlab birinchi ikkita
-kuch qo'shiladi:
+**2.** Parallelogramm aksiomasini birinchi ikkita kuchga qo'llaymiz:
 
 $$
 \overrightarrow{R_2} = \overrightarrow{F_1} + \overrightarrow{F_2}
 $$
 
-Hosil bo'lgan $\overrightarrow{R_2}$ ham shu nuqtaga qo'yilgan, shuning uchun
-unga uchinchi kuchni qo'shish mumkin:
+**3.** Hosil bo'lgan $\overrightarrow{R_2}$ ham shu nuqtaga qo'yilgan,
+demak unga uchinchi kuchni qo'shish mumkin:
 
 $$
 \overrightarrow{R_3} = \overrightarrow{R_2} + \overrightarrow{F_3}
-= \overrightarrow{F_1} + \overrightarrow{F_2} + \overrightarrow{F_3}
 $$
 
-Jarayonni $n$ marta takrorlab, quyidagini olamiz:
+**4.** Jarayonni $n$ marta takrorlab, quyidagini olamiz:
 
 $$
-\overrightarrow{R} = \overrightarrow{R_n}
-= \overrightarrow{F_1} + \overrightarrow{F_2} + \dots + \overrightarrow{F_n}
-= \sum_{i=1}^{n} \overrightarrow{F}_i
+\overrightarrow{R} = \sum_{i=1}^{n} \overrightarrow{F}_i
 $$
 
-</Isbot>
+</IsbotBlok>
 
-<Tarif nomi="Kuch ko'pburchagi" raqam="2.2">
+## Kuchning koordinata o'qlariga proyeksiyasi
 
-Kuchlar ketma-ket, ya'ni har birining boshi oldingisining uchiga qo'yib
-chiqilganda hosil bo'ladigan siniq chiziq **kuch ko'pburchagi** deb ataladi.
-Natijaviy kuch birinchi kuchning boshini oxirgi kuchning uchi bilan
-tutashtiruvchi vektorga teng — u ko'pburchakni **yopuvchi tomon** deyiladi.
+<Tarif nomi="Kuchning o'qqa proyeksiyasi" raqam="2.3">
+
+Kuchning o'qqa proyeksiyasi deb, kuch moduli va kuch bilan o'q orasidagi
+burchak kosinusining ko'paytmasiga aytiladi. U **skalyar** kattalik
+bo'lib, ishoraga ega.
 
 </Tarif>
+
+Kuch vektori va uning proyeksiyalari to'g'ri burchakli uchburchak hosil
+qiladi: kuch — gipotenuza, proyeksiyalar — katetlar:
+
+$$
+F_x = F\cos\theta \qquad F_y = F\sin\theta
+$$
+
+Qaysi biri kosinus ekanini yodlash shart emas. Burchak **o'lchanayotgan
+o'q** — burchakka yondosh kateta, ya'ni **kosinus**. Ikkinchi o'q —
+qarshi kateta, ya'ni **sinus**. Bizda burchak $x$ o'qidan o'lchanadi,
+demak $F_x$ da kosinus turadi.
+
+<Eslatma>
+**Ishora konvensiyasi.** $x$ o'qi o'ngga musbat, $y$ o'qi yuqoriga
+musbat. Burchak $\theta$ musbat $x$ o'qidan soat strelkasiga teskari
+o'lchanadi. Bu kelishuv kurs davomida o'zgarmaydi.
+</Eslatma>
+
+Proyeksiyalarning ishorasi burchak qaysi chorakda ekaniga bog'liq va
+formuladan avtomatik kelib chiqadi.
+
+<ProjectionDiagram />
+
+<Tekshiruv
+  savol="Kuch F = 100 N, burchak 60°. Uning y o'qidagi proyeksiyasi qancha?"
+  variantlar="50 N | 86,6 N | 100 N"
+  togri={2}
+>
+
+Burchak $x$ o'qidan o'lchanadi, demak $y$ o'qi qarshi kateta — sinus:
+
+$$
+F_y = 100 \cdot \sin 60° = 86{,}6 \ \text{N}
+$$
+
+50 N javobi $\cos 60°$ dan chiqadi, bu esa $x$ o'qidagi proyeksiya.
+Ikkalasini chalkashtirmaslik uchun har doim chizma chizing va burchak
+qaysi o'qdan o'lchanayotganini belgilang.
+
+</Tekshiruv>
 
 ## Muvozanat sharti
 
 <Teorema nomi="Muvozanat sharti" raqam="2.2">
 
-Kesishuvchi kuchlar sistemasi ta'sirida jism muvozanatda bo'lishi uchun zarur
-va yetarli shart — natijaviy kuchning nolga teng bo'lishi:
+Kesishuvchi kuchlar sistemasi ta'sirida jism muvozanatda bo'lishi uchun
+zarur va yetarli shart — natijaviy kuchning nolga teng bo'lishi:
 
 $$
 \overrightarrow{R} = \sum_{i=1}^{n} \overrightarrow{F}_i = 0
@@ -110,169 +162,70 @@ $$
 
 </Teorema>
 
-<Isbot>
+<IsbotBlok>
 
-**Zarurligi.** Jism muvozanatda bo'lsin. 2.1-teoremaga ko'ra sistema bitta
-natijaviy kuchga ekvivalent. Agar $\overrightarrow{R} \neq 0$ bo'lsa, jismga
-kompensatsiyalanmagan kuch ta'sir qilib, u tinch holatdan chiqadi. Demak
-muvozanat holatida $\overrightarrow{R} = 0$ bo'lishi shart.
+**Zarurligi.** Jism muvozanatda bo'lsin. 2.1-teoremaga ko'ra sistema
+bitta natijaviy kuchga ekvivalent. Agar $\overrightarrow{R} \neq 0$
+bo'lsa, jismga kompensatsiyalanmagan kuch ta'sir qilib, u tinch holatdan
+chiqadi.
 
-**Yetarliligi.** Aksincha, $\overrightarrow{R} = 0$ bo'lsin. U holda sistema
-nol kuchga ekvivalent, ya'ni jismga ta'sir qiluvchi hech qanday kuch qolmaydi
-va u muvozanat holatida qoladi.
+**Yetarliligi.** Aksincha, $\overrightarrow{R} = 0$ bo'lsa, sistema nol
+kuchga ekvivalent — jismga ta'sir qiluvchi hech qanday kuch qolmaydi va
+u muvozanat holatida qoladi.
 
-</Isbot>
+</IsbotBlok>
 
-<Natija nomi="Geometrik shart">
+### Analitik shakl
 
-Kesishuvchi kuchlar sistemasi muvozanatda bo'lishi uchun uning kuch
-ko'pburchagi **yopiq** bo'lishi zarur va yetarli: oxirgi kuchning uchi
-birinchi kuchning boshi bilan ustma-ust tushadi.
-
-</Natija>
-
-Yopilmagan holda ochiq qolgan tomon aynan natijaviy kuchni ifodalaydi. Bu
-xossa grafik usulda masala yechishga imkon beradi: ko'pburchakni yopish
-sharti noma'lum kuchni geometrik yo'l bilan topishga olib keladi.
-
-## Kuchning koordinata o'qlariga proyeksiyasi
-
-<Tarif nomi="Kuchning o'qqa proyeksiyasi" raqam="2.3">
-
-Kuchning o'qqa proyeksiyasi deb, kuch moduli va kuch bilan o'q orasidagi
-burchak kosinusining ko'paytmasiga aytiladi. U **skalyar** kattalik bo'lib,
-ishoraga ega.
-
-</Tarif>
-
-Kuch vektori va uning proyeksiyalari to'g'ri burchakli uchburchak hosil
-qiladi: kuch vektori gipotenuza, proyeksiyalar esa katetlar vazifasini
-bajaradi. Shunga ko'ra:
-
-$$
-F_x = F\cos\theta \qquad F_y = F\sin\theta
-$$
-
-Kosinus va sinusning qay biri qaysi o'qqa tegishli ekanini yodlash shart
-emas — buni burchakning qayerdan o'lchanayotganidan keltirib chiqarish
-mumkin:
-
-- **Kosinus** — burchak o'lchanayotgan o'q bo'yicha proyeksiyaga tegishli;
-  bu o'q burchakka nisbatan **yondosh kateta** hisoblanadi.
-- **Sinus** — burchakka nisbatan **qarshi kateta**, ya'ni ikkinchi o'q
-  bo'yicha proyeksiyaga tegishli.
-
-Proyeksiyalarning ishorasi burchak joylashgan chorakka bog'liq. Quyidagi
-chizmada burchakni o'zgartirib, ishoralarning almashishini kuzatish mumkin.
-
-<ProjectionDiagram />
-
-<Natija nomi="Analitik shart">
-
-Vektor tenglamani koordinata o'qlariga proyeksiyalash natijasida muvozanat
-shartining analitik shakli hosil bo'ladi. Yassi sistema uchun:
+Vektor tenglamani koordinata o'qlariga proyeksiyalab, ikkita skalyar
+tenglama olamiz:
 
 $$
 \sum F_x = 0 \qquad \sum F_y = 0
 $$
 
-Fazoviy sistema uchun uchinchi tenglama qo'shiladi: $\sum F_z = 0$.
+<Natija nomi="Nechta noma'lumni topish mumkin">
+
+Ikkita mustaqil tenglama ikkitagacha noma'lumni aniqlashga imkon
+beradi. Noma'lumlar ko'proq bo'lsa, masala **statik aniqlanmas**
+bo'ladi. Fazoviy sistemada tenglamalar uchta bo'ladi.
 
 </Natija>
 
-<Eslatma>
-**Ishora konvensiyasi.** $x$ o'qining musbat yo'nalishi o'ngga, $y$ o'qiniki
-yuqoriga qabul qilinadi. Burchak $\theta$ musbat $x$ o'qidan soat strelkasiga
-teskari yo'nalishda o'lchanadi. Ushbu kelishuv kurs davomida o'zgarmaydi.
-</Eslatma>
+### Geometrik shakl
 
-Yassi masalada muvozanat tenglamalari ikkita mustaqil tenglamadan iborat,
-demak ular ikkitagacha noma'lumni aniqlashga imkon beradi. Noma'lumlar soni
-ikkitadan ortiq bo'lganda masala **statik aniqlanmas** deb yuritiladi va uni
-yechish uchun deformatsiyalarga oid qo'shimcha shartlar talab etiladi.
+<Tarif nomi="Kuch ko'pburchagi" raqam="2.4">
 
-## Uch kuch teoremasi
+Kuchlar ketma-ket, ya'ni har birining boshi oldingisining uchiga qo'yib
+chiqilganda hosil bo'ladigan siniq chiziq **kuch ko'pburchagi** deb
+ataladi.
 
-Amaliyotda uchta kuch ta'sirida muvozanatda bo'lgan jismlar tez-tez
-uchraydi: sterjen, ko'targich strelasi, kronshteyn. Bunday holatlar uchun
-maxsus va juda foydali xossa mavjud.
+</Tarif>
 
-<Teorema nomi="Uch kuch teoremasi" raqam="2.3">
+<Natija nomi="Geometrik muvozanat sharti">
 
-Agar qattiq jism uchta o'zaro parallel bo'lmagan kuch ta'sirida muvozanatda
-bo'lsa, bu kuchlarning ta'sir chiziqlari bitta tekislikda yotadi va bitta
-nuqtada kesishadi.
+Kesishuvchi kuchlar sistemasi muvozanatda bo'lishi uchun uning kuch
+ko'pburchagi **yopiq** bo'lishi zarur va yetarli: oxirgi kuchning uchi
+birinchi kuchning boshi bilan ustma-ust tushadi.
 
-</Teorema>
+Yopilmagan holda ochiq qolgan tomon natijaviy kuchni ifodalaydi.
 
-<Isbot>
-
-Jismga $\overrightarrow{F_1}$, $\overrightarrow{F_2}$ va
-$\overrightarrow{F_3}$ kuchlar ta'sir qilsin va jism muvozanatda bo'lsin.
-
-Shartga ko'ra $\overrightarrow{F_1}$ va $\overrightarrow{F_2}$ o'zaro
-parallel emas, demak ularning ta'sir chiziqlari biror $O$ nuqtada kesishadi.
-Har ikkala kuchni o'z ta'sir chiziqlari bo'ylab $O$ nuqtaga ko'chiramiz va
-parallelogramm aksiomasi bo'yicha qo'shamiz:
-
-$$
-\overrightarrow{R_{12}} = \overrightarrow{F_1} + \overrightarrow{F_2}
-$$
-
-Endi jismga faqat ikkita kuch ta'sir qiladi: $O$ nuqtaga qo'yilgan
-$\overrightarrow{R_{12}}$ va $\overrightarrow{F_3}$. Jism muvozanatda
-bo'lgani uchun ikki kuch aksiomasi qo'llaniladi: bu kuchlar bitta to'g'ri
-chiziq bo'ylab yotishi shart.
-
-Demak $\overrightarrow{F_3}$ ning ta'sir chizig'i $O$ nuqtadan o'tadi.
-Uchala kuchning ta'sir chiziqlari bitta nuqtada kesishdi. Kesishuvchi uchta
-to'g'ri chiziq esa doimo bitta tekislikda yotadi.
-
-</Isbot>
-
-<Eslatma>
-Teorema **zarur shart**ni beradi, yetarli shartni emas. Kuchlarning bir
-nuqtada kesishishi ularning muvozanatda ekanini kafolatlamaydi — buning
-uchun qo'shimcha ravishda $\overrightarrow{R} = 0$ sharti bajarilishi kerak.
-</Eslatma>
-
-Teoremaning amaliy qiymati katta: agar jismga uchta kuch ta'sir qilsa va
-ulardan ikkitasining yo'nalishi ma'lum bo'lsa, uchinchi kuchning yo'nalishi
-geometrik yo'l bilan darhol aniqlanadi — kesishuv nuqtasini topib, undan
-kuch qo'yilgan nuqtaga chiziq o'tkaziladi.
-
-## Kuchlar diagrammasi va kuch ko'pburchagi
-
-Chizmada uchta kuchning kattaligi va yo'nalishini o'zgartirish mumkin. Chap
-tomonda kuchlar kesishuv markaziga qo'yilgan, o'ng tomonda ular ketma-ket
-ulangan. Ko'pburchak yopilganda sistema muvozanatda bo'ladi.
+</Natija>
 
 <VectorDiagram />
 
-## Masala yechish tartibi
-
-1. Ko'rilayotgan jism yoki tugun ajratib olinadi va **erkin jism diagrammasi**
-   tuziladi: unga barcha aktiv kuchlar hamda bog'lanish reaksiyalari qo'yiladi.
-2. Koordinata sistemasi tanlanadi; noma'lum kuchlardan biri o'q bo'ylab
-   yo'nalganda hisob soddalashadi.
-3. Har bir kuch o'qlarga proyeksiyalanadi.
-4. Muvozanat tenglamalari tuziladi va noma'lumlarga nisbatan yechiladi.
-5. Natija tahlil qilinadi; manfiy qiymat kuchning haqiqiy yo'nalishi dastlab
-   qabul qilinganiga teskari ekanini bildiradi va xato hisoblanmaydi.
-
 ## Namunaviy masala: ikkita arqonga osilgan yuk
 
-Og'irligi $G$ bo'lgan yuk tugunda tutashuvchi ikkita arqon yordamida osilgan.
-Chap arqon gorizontal yo'nalishga nisbatan $\alpha_1$, o'ng arqon $\alpha_2$
-burchak tashkil etadi. Arqonlardagi tarangliklarni aniqlash talab etiladi.
+Og'irligi $G$ bo'lgan yuk tugunda tutashuvchi ikkita arqon yordamida
+osilgan. Chap arqon gorizontga $\alpha_1$, o'ng arqon $\alpha_2$
+burchak tashkil etadi.
 
-Tugun ajratib olinadi. Unga uchta kuch qo'yiladi: vertikal pastga yo'nalgan
-og'irlik $G$ hamda arqonlar bo'ylab tayanchlar tomon yo'nalgan $T_1$ va $T_2$
-tarangliklar. Ideal arqon faqat cho'zilishga ishlaydi, shu sababli taranglik
-har doim arqondan tashqariga yo'nalgan.
+**Tugunni ajratamiz** — unga uchala kuch ham bir nuqtada qo'yiladi.
+Yukning o'zini ajratsak, tarangliklar ko'rinmasdi.
 
-Diqqat qiling: bu aynan uch kuch teoremasi qo'llaniladigan holat — uchala
-kuchning ta'sir chiziqlari tugunda kesishadi.
+Erkin jism diagrammasi: $G$ pastga, $T_1$ va $T_2$ arqonlar bo'ylab
+tayanchlar tomon. Ideal arqon faqat cho'zilishga ishlaydi, shuning uchun
+taranglik har doim tashqariga yo'nalgan.
 
 Muvozanat tenglamalari:
 
@@ -284,7 +237,7 @@ $$
 \sum F_y = T_1\sin\alpha_1 + T_2\sin\alpha_2 - G = 0
 $$
 
-Sistemani yechib, quyidagi ifodalarni hosil qilamiz:
+Yechim:
 
 $$
 T_1 = \frac{G\cos\alpha_2}{\sin(\alpha_1+\alpha_2)}
@@ -292,74 +245,299 @@ T_1 = \frac{G\cos\alpha_2}{\sin(\alpha_1+\alpha_2)}
 T_2 = \frac{G\cos\alpha_1}{\sin(\alpha_1+\alpha_2)}
 $$
 
-Simmetrik holatda, ya'ni $\alpha_1 = \alpha_2 = \alpha$ bo'lganda ifoda
-soddalashadi:
+Simmetrik holatda, ya'ni $\alpha_1 = \alpha_2 = \alpha$:
 
 $$
 T = \frac{G}{2\sin\alpha}
 $$
 
+<Chiqarish nomi="Sistemani qanday yechamiz" qadamlar={7}>
+
+<Qadam nima="Gorizontal tenglamadan bitta taranglikni ikkinchisi orqali ifodalaymiz.">
+
+$$
+-T_1\cos\alpha_1 + T_2\cos\alpha_2 = 0
+$$
+
+$$
+T_2 = T_1 \frac{\cos\alpha_1}{\cos\alpha_2}
+$$
+
+</Qadam>
+
+<Qadam nima="Bu ifodani vertikal tenglamaga qo'yamiz — endi bitta noma'lum qoladi.">
+
+$$
+T_1\sin\alpha_1 + T_1 \frac{\cos\alpha_1}{\cos\alpha_2}\sin\alpha_2 = G
+$$
+
+</Qadam>
+
+<Qadam nima="Umumiy maxrajga keltiramiz va T₁ ni qavsdan tashqariga chiqaramiz.">
+
+$$
+T_1 \cdot
+\frac{\sin\alpha_1\cos\alpha_2 + \cos\alpha_1\sin\alpha_2}{\cos\alpha_2}
+= G
+$$
+
+</Qadam>
+
+<Qadam nima="Suratdagi ifoda — sinuslar yig'indisi formulasi. Uni yozib qo'yamiz, chunki aynan shu joyda ko'pchilik to'xtab qoladi.">
+
+Trigonometriyadan:
+
+$$
+\sin\alpha_1\cos\alpha_2 + \cos\alpha_1\sin\alpha_2
+= \sin(\alpha_1 + \alpha_2)
+$$
+
+Demak:
+
+$$
+T_1 \cdot \frac{\sin(\alpha_1+\alpha_2)}{\cos\alpha_2} = G
+$$
+
+</Qadam>
+
+<Qadam nima="T₁ ni ajratib olamiz.">
+
+$$
+T_1 = \frac{G\cos\alpha_2}{\sin(\alpha_1+\alpha_2)}
+$$
+
+</Qadam>
+
+<Qadam nima="T₂ ni birinchi qadamdagi bog'lanishdan topamiz — cos α₂ qisqaradi.">
+
+$$
+T_2 = \frac{G\cos\alpha_2}{\sin(\alpha_1+\alpha_2)} \cdot
+\frac{\cos\alpha_1}{\cos\alpha_2}
+= \frac{G\cos\alpha_1}{\sin(\alpha_1+\alpha_2)}
+$$
+
+</Qadam>
+
+<Qadam nima="Simmetrik holat uchun soddalashtiramiz: α₁ = α₂ = α qo'yamiz.">
+
+$$
+T = \frac{G\cos\alpha}{\sin 2\alpha}
+$$
+
+Ikkilangan burchak formulasini qo'llaymiz:
+
+$$
+\sin 2\alpha = 2\sin\alpha\cos\alpha
+$$
+
+$\cos\alpha$ qisqaradi:
+
+$$
+T = \frac{G\cos\alpha}{2\sin\alpha\cos\alpha} = \frac{G}{2\sin\alpha}
+$$
+
+</Qadam>
+
+</Chiqarish>
+
 ### Natijalarning tahlili
 
-Olingan ifodalarni taqqoslash muhim xulosaga olib keladi: $T_1$ ning suratida
-$\alpha_2$, $T_2$ ning suratida esa $\alpha_1$ qatnashadi. Demak, har bir
-arqondagi taranglik **qarama-qarshi** arqonning burchagi bilan belgilanadi.
-Amaliy jihatdan bu gorizontga nisbatan tikroq joylashgan arqon kattaroq kuch
-qabul qilishini anglatadi.
+Olingan ifodalarni taqqoslash muhim xulosaga olib keladi: $T_1$ ning
+suratida $\alpha_2$, $T_2$ ning suratida esa $\alpha_1$ qatnashadi.
+Demak har bir arqondagi taranglik **qarama-qarshi** arqonning burchagi
+bilan belgilanadi.
 
-Maxrajdagi $\sin\alpha$ burchak kamayganda nolga intiladi, natijada taranglik
-chegarasiz o'sadi. Shu sababli arqonni to'liq gorizontal holatda tarang
-tortish nazariy jihatdan ham imkonsizdir.
+Kosinus burchak o'sganda kamayadi, shuning uchun tikroq joylashgan arqon
+kattaroq kuch qabul qiladi.
 
-<FreeBodyDiagram />
+Maxrajdagi $\sin\alpha$ burchak kamayganda nolga intiladi, natijada
+taranglik chegarasiz o'sadi:
+
+| $\alpha$ | 90° | 45° | 30° | 10° | 5° | 1° |
+|---|---|---|---|---|---|---|
+| $T$, N | 50 | 71 | 100 | 288 | 574 | 2866 |
+
+Shu sababdan arqonni to'liq gorizontal holatda tarang tortish nazariy
+jihatdan ham imkonsiz.
+
+<Tekshiruv
+  savol="α₁ = 20°, α₂ = 70°. Qaysi arqonda taranglik katta?"
+  variantlar="Chap arqonda (20°) | O'ng arqonda (70°) | Teng"
+  togri={2}
+>
+
+Tikroq joylashgan o'ng arqon ko'proq oladi. $G = 100$ N uchun:
+
+$$
+T_1 = \frac{100\cos 70°}{\sin 90°} = 34{,}2 \ \text{N}
+\qquad
+T_2 = \frac{100\cos 20°}{\sin 90°} = 94{,}0 \ \text{N}
+$$
+
+O'ng arqon deyarli uch baravar ko'p yuk qabul qildi. Sabab: u
+vertikalga yaqin, demak uning tortish kuchining katta qismi yukni
+ushlashga ketadi.
+
+</Tekshiruv>
+
+<Chuqur sarlavha="Chegaraviy hollarni tekshirish" hajm="3 holat">
+
+Formulani ma'lum holatlarda sinash — natijani tekshirishning eng oson
+usuli.
+
+**Arqonlar vertikal** ($\alpha = 90°$):
+
+$$
+T = \frac{G}{2\sin 90°} = \frac{G}{2}
+$$
+
+Kutilgan javob. Boshidagi "yuk teng bo'linadi" fikri aynan shu holatda
+to'g'ri.
+
+**Biri vertikal, ikkinchisi gorizontal** ($\alpha_1 = 90°$,
+$\alpha_2 = 0$):
+
+$$
+T_1 = \frac{G\cos 0°}{\sin 90°} = G
+\qquad
+T_2 = \frac{G\cos 90°}{\sin 90°} = 0
+$$
+
+Vertikal arqon butun yukni ko'taradi, gorizontal arqonda kuch yo'q — u
+vertikal yukni ushlashda umuman ishtirok eta olmaydi.
+
+**Ikkalasi gorizontal** ($\alpha_1 = \alpha_2 = 0$):
+
+$$
+\sin(0+0) = 0 \quad \Rightarrow \quad T \to \infty
+$$
+
+Formula cheksizlik beradi, ya'ni bunday holat amalga oshmaydi.
+
+</Chuqur>
+
+## Uch kuch teoremasi
+
+Masalani yecha oldik, chunki uchala kuch bir nuqtada — tugunda —
+kesishardi. Bu tasodif emas.
+
+<Teorema nomi="Uch kuch teoremasi" raqam="2.3">
+
+Agar qattiq jism uchta o'zaro parallel bo'lmagan kuch ta'sirida
+muvozanatda bo'lsa, bu kuchlarning ta'sir chiziqlari bitta tekislikda
+yotadi va bitta nuqtada kesishadi.
+
+</Teorema>
+
+<IsbotBlok>
+
+Jismga $\overrightarrow{F_1}$, $\overrightarrow{F_2}$,
+$\overrightarrow{F_3}$ ta'sir qilsin va jism muvozanatda bo'lsin.
+
+**1.** $\overrightarrow{F_1}$ va $\overrightarrow{F_2}$ shartga ko'ra
+parallel emas, demak ularning ta'sir chiziqlari biror $O$ nuqtada
+kesishadi.
+
+**2.** Har ikkala kuchni ta'sir chizig'i bo'ylab $O$ ga ko'chiramiz —
+bu jismning holatini o'zgartirmaydi.
+
+**3.** Endi ular bir nuqtaga qo'yilgan, parallelogramm aksiomasi bo'yicha
+qo'shamiz:
+
+$$
+\overrightarrow{R_{12}} = \overrightarrow{F_1} + \overrightarrow{F_2}
+$$
+
+**4.** Jismga ikkita kuch qoldi: $O$ dagi $\overrightarrow{R_{12}}$ va
+$\overrightarrow{F_3}$. Muvozanat bo'lgani uchun ikki kuch aksiomasi
+qo'llaniladi — ular bitta to'g'ri chiziqda yotishi shart.
+
+**5.** Demak $\overrightarrow{F_3}$ ning ta'sir chizig'i $O$ dan o'tadi.
+Bitta nuqtada kesishuvchi uchta chiziq esa doimo bitta tekislikda
+yotadi.
+
+</IsbotBlok>
+
+Teoremaning amaliy qiymati: uchta kuchdan ikkitasining yo'nalishi ma'lum
+bo'lsa, uchinchisiniki geometrik yo'l bilan topiladi. Ularning kesishma
+nuqtasi topiladi va uchinchi kuch qo'yilgan nuqtadan shu nuqtaga chiziq
+o'tkaziladi.
+
+<Xato fikr="Uchta kuch bir nuqtada kesishsa, jism muvozanatda bo'ladi">
+
+Teorema faqat bir tomonga ishlaydi: *muvozanat bo'lsa — kesishadi.*
+Teskarisi to'g'ri emas.
+
+Kuchlar bir nuqtada kesishishi mumkin, lekin yig'indisi noldan farqli
+bo'lsa, natijaviy kuch qoladi va jism harakatga keladi.
+
+Muvozanat uchun **ikkala** shart kerak:
+
+1. Ta'sir chiziqlari bir nuqtada kesishishi — teoremadan;
+2. Kuchlarning geometrik yig'indisi nolga tengligi — muvozanat
+   shartidan.
+
+Teorema faqat birinchisini beradi. Shuning uchun u masalani
+**yechmaydi**, balki soddalashtiradi: noma'lum kuchning
+**yo'nalishini** topishga imkon beradi.
+
+</Xato>
+
+## Masala yechish tartibi
+
+1. **Qaysi jismni ajratish** kerakligini tanlang — noma'lum kuchlar
+   ko'proq kesishadigan nuqta qulayroq.
+2. **Erkin jism diagrammasi** chizing. Arqon uchun yo'nalish ma'lum,
+   sharnir uchun ikkita tashkil etuvchiga yoying.
+3. **O'qlarni tanlang**; noma'lum kuchlardan biri o'q bo'ylab tushsa,
+   tenglama soddalashadi.
+4. **Proyeksiyalarni** ishoralari bilan yozing.
+5. **Tenglamalarni yeching.**
+6. **Natijani tekshiring:** chegaraviy holatlarni qo'ying. Manfiy javob
+   xato emas — kuch yo'nalishi teskari ekanini bildiradi.
 
 ## Amaliy tatbiqlar
 
-Olingan xulosalar bir qator texnik va maishiy hodisalarni izohlaydi.
+**Elektr uzatish simlari** zaxira uzunlik bilan tortiladi. Qishda metall
+qisqaradi, osilish kamayadi, burchak kichrayadi — taranglik jadval
+bo'yicha keskin ortadi.
 
-**Tortilgan arqonning osilishi.** Arqon qanchalik tarang tortilmasin, u
-to'liq gorizontal holatga kelmaydi — bunday holatda taranglik chegarasiz
-o'sishi kerak bo'lar edi.
+**Yuk ko'tarish strop'lari** — arqonlar orasidagi burchak ortishi bilan
+har biridagi kuch ortadi. Xavfsizlik normativlarida bu burchak
+cheklanadi.
 
-**Elektr uzatish simlari.** Simlar zaxira uzunlik bilan tortiladi. Past
-haroratda metall qisqaradi, osilish kamayadi va burchak kichrayadi, natijada
-taranglik keskin ortadi.
-
-**Yuk ko'tarish arqonlari.** Ikkita arqon orasidagi burchak ortishi bilan har
-biridagi kuch ortadi. Shu sababli xavfsizlik normativlarida bu burchakka
-chegara qo'yiladi.
+**Kir arqoni** qanchalik tarang tortilmasin, osiladi. Bu formulaning
+bevosita oqibati, ehtiyotsizlik emas.
 
 <Eslatma>
-Keltirilgan model o'quv xarakteriga ega: arqonlarning massasi va cho'zilishi
-hisobga olinmagan, tugun ideal deb qabul qilingan. Real konstruksiyalar,
-ko'tarish moslamalari yoki xavfsizlik tizimlarini hisoblashda foydalanilmasin;
-bunday hisoblar sertifikatlangan muhandis tomonidan tekshirilishi va amaldagi
-normativ hujjatlarga muvofiq bajarilishi shart.
+Keltirilgan model o'quv xarakteriga ega: arqon massasi va cho'zilishi
+hisobga olinmagan, tugun ideal deb qabul qilingan. Real konstruksiyalar
+va ko'tarish moslamalarini hisoblashda foydalanilmasin; bunday hisoblar
+sertifikatlangan muhandis tomonidan, amaldagi normativ hujjatlarga
+muvofiq bajarilishi shart.
 </Eslatma>
 
 ## Mustahkamlash mashqlari
+
+<Reveal label="Mashqlarni ochish" note="4 ta mashq">
 
 <Exercise type="numeric" answer={50} tolerance={0.5} unit="N" label="1-mashq · natijaviy kuch">
 
 <Question>
 Bir nuqtaga ikkita kuch qo'yilgan: $F_1 = 40$ N ($\theta_1 = 0°$) va
-$F_2 = 30$ N ($\theta_2 = 90°$). Natijaviy kuchning kattaligini aniqlang.
+$F_2 = 30$ N ($\theta_2 = 90°$). Natijaviy kuchning kattaligini
+aniqlang.
 </Question>
 
 <Hint>
-Burchaklarga e'tibor bering: birinchi kuch $x$ o'qi bo'ylab, ikkinchisi
-$y$ o'qi bo'ylab yo'nalgan. Ular o'zaro perpendikulyar.
+Kuchlar o'qlar bo'ylab yo'nalgan, demak proyeksiyalar kuchlarning o'ziga
+teng.
 </Hint>
 
 <Solution>
-Kuchlar o'zaro perpendikulyar bo'lgani uchun proyeksiyalar bevosita
-kuchlarning o'ziga teng:
-
 $$
 \sum F_x = 40 \ \text{N}, \qquad \sum F_y = 30 \ \text{N}
 $$
-
-Natijaviy kuch Pifagor teoremasi bo'yicha topiladi:
 
 $$
 R = \sqrt{40^2 + 30^2} = \sqrt{2500} = 50{,}0 \ \text{N}
@@ -371,72 +549,114 @@ $$
 <Exercise type="numeric" answer={120} tolerance={1} unit="N" label="2-mashq · simmetrik osilma">
 
 <Question>
-Og'irligi $G = 120$ N bo'lgan yuk ikkita arqonga osilgan. Har bir arqon
-gorizontga nisbatan $30°$ burchak tashkil etadi. Bitta arqondagi taranglikni
-aniqlang.
+$G = 120$ N yuk ikkita arqonga osilgan, har biri gorizontga $30°$
+burchak tashkil etadi. Bitta arqondagi taranglikni aniqlang.
 </Question>
 
 <Hint>
-Simmetrik holat uchun $T = \dfrac{G}{2\sin\alpha}$ ifodasidan foydalaning.
-$\sin 30° = 0{,}5$ ekanini yodda tuting.
+Simmetrik holat: $T = \dfrac{G}{2\sin\alpha}$, va $\sin 30° = 0{,}5$.
 </Hint>
 
 <Solution>
-Simmetrik holatda ikkala arqondagi taranglik teng:
-
-$$
-T = \frac{G}{2\sin\alpha} = \frac{120}{2\sin 30°}
-$$
-
-$\sin 30° = 0{,}5$ bo'lgani uchun maxraj birga teng bo'ladi:
-
 $$
 T = \frac{120}{2 \cdot 0{,}5} = 120{,}0 \ \text{N}
 $$
 
-Diqqat qiling: bu holatda taranglik yuk og'irligiga **teng** chiqdi.
-Burchak $30°$ dan kichrayganda taranglik yukdan katta bo'la boshlaydi.
+Taranglik yuk og'irligiga **teng** chiqdi, yarmi emas. $30°$ —
+chegaraviy burchak: undan kichik burchaklarda taranglik yukdan katta
+bo'la boshlaydi.
 </Solution>
 
 </Exercise>
 
-<Exercise type="choice" label="3-mashq · nosimmetrik osilma">
+<Exercise type="numeric" answer={86.6} tolerance={1} unit="N" label="3-mashq · nosimmetrik osilma">
 
 <Question>
-Og'irligi $G = 100$ N bo'lgan yuk ikkita arqonga osilgan; $\alpha_1 = 30°$,
-$\alpha_2 = 60°$. Qaysi arqonda taranglik katta?
+$G = 100$ N, $\alpha_1 = 30°$, $\alpha_2 = 60°$. O'ng arqondagi
+taranglikni ($T_2$) aniqlang.
 </Question>
 
-<Choice why="Burchagi kichik arqon gorizontalga yaqinroq joylashgan va vertikal yukni ko'tarishda kamroq ishtirok etadi.">
-Chap arqonda, chunki uning burchagi kichik
+<Hint>
+$T_2$ formulasida **chap** arqonning burchagi turadi.
+</Hint>
+
+<Solution>
+$$
+T_2 = \frac{100\cos 30°}{\sin 90°} = 86{,}6 \ \text{N}
+$$
+
+Chap arqonda esa $T_1 = 100\cos 60° = 50{,}0$ N. Tikroq joylashgan
+arqon deyarli ikki baravar ko'p yuk oldi.
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="4-mashq · uch kuch teoremasi">
+
+<Question>
+Jismga uchta parallel bo'lmagan kuch ta'sir qiladi va ta'sir chiziqlari
+bir nuqtada kesishadi. Jism albatta muvozanatdami?
+</Question>
+
+<Choice why="Teorema faqat bir tomonga ishlaydi: muvozanat bo'lsa kesishadi.">
+Ha, teorema shuni kafolatlaydi
 </Choice>
 
 <Choice correct>
-O'ng arqonda, chunki u tikroq joylashgan
+Yo&apos;q, yig&apos;indi ham nolga teng bo&apos;lishi kerak
 </Choice>
 
-<Choice why="Tarangliklar faqat simmetrik holatda, ya'ni burchaklar teng bo'lgandagina teng bo'ladi.">
-Ikkalasida bir xil, chunki yuk bitta
+<Choice why="Uchta kuch muvozanatlashishi mumkin — masalan bizning arqonlar masalamizda.">
+Yo&apos;q, uchta kuch muvozanatlasha olmaydi
 </Choice>
 
 <Solution>
-Har bir taranglik **qarama-qarshi** arqonning burchagi bilan belgilanadi:
+Teorema **zarur** shartni beradi, **yetarli** shartni emas.
+
+Kuchlar bir nuqtada kesishib, lekin yig'indisi noldan farqli bo'lishi
+mumkin — u holda jism harakatga keladi.
+
+Muvozanat uchun ikkala shart ham kerak:
 
 $$
-T_1 = \frac{100 \cos 60°}{\sin 90°} = 50{,}0 \ \text{N}
+\text{chiziqlar kesishadi} \quad \text{va} \quad
+\sum \overrightarrow{F}_i = 0
 $$
-
-$$
-T_2 = \frac{100 \cos 30°}{\sin 90°} = 86{,}6 \ \text{N}
-$$
-
-Tikroq joylashgan o'ng arqon deyarli ikki baravar ko'p kuch qabul qiladi.
-Buni yuqoridagi chizmada $25° / 65°$ tugmasi orqali ham ko'rish mumkin.
 </Solution>
 
 </Exercise>
 
-## Atamalar
+</Reveal>
+
+<Malumotnoma>
+
+**Muvozanat sharti:**
+
+$$
+\sum F_x = 0, \qquad \sum F_y = 0
+\qquad \Longleftrightarrow \qquad
+\overrightarrow{R} = 0
+$$
+
+**Geometrik shart:** kuch ko'pburchagi yopiq.
+
+**Proyeksiyalar:** $F_x = F\cos\theta$, $F_y = F\sin\theta$
+
+**Ikkita arqonga osilgan yuk:**
+
+$$
+T_1 = \frac{G\cos\alpha_2}{\sin(\alpha_1+\alpha_2)},
+\qquad
+T_2 = \frac{G\cos\alpha_1}{\sin(\alpha_1+\alpha_2)}
+$$
+
+Simmetrik holatda: $T = \dfrac{G}{2\sin\alpha}$
+
+**Uch kuch teoremasi:** muvozanatdagi uchta parallel bo'lmagan kuchning
+ta'sir chiziqlari bir nuqtada kesishadi. Teskarisi o'rinli emas.
+
+**Ishora konvensiyasi:** $x$ o'ngga musbat, $y$ yuqoriga musbat,
+burchak $x$ o'qidan soat strelkasiga teskari.
 
 | O'zbekcha | Ruscha | Inglizcha |
 |---|---|---|
@@ -445,10 +665,9 @@ Buni yuqoridagi chizmada $25° / 65°$ tugmasi orqali ham ko'rish mumkin.
 | Natijaviy kuch | Равнодействующая | Resultant |
 | Kuch ko'pburchagi | Силовой многоугольник | Force polygon |
 | Uch kuch teoremasi | Теорема о трёх силах | Three-force theorem |
-| Sirpanuvchi vektor | Скользящий вектор | Sliding vector |
 | Erkin jism diagrammasi | Схема свободного тела | Free body diagram |
 | Proyeksiya | Проекция | Projection |
 | Taranglik | Натяжение | Tension |
-| Aktiv kuch | Активная сила | Active force |
-| Bog'lanish reaksiyasi | Реакция связи | Constraint reaction |
 | Statik aniqlanmas | Статически неопределимая | Statically indeterminate |
+
+</Malumotnoma>

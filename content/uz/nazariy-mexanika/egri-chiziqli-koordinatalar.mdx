@@ -1,16 +1,39 @@
 # Egri chiziqli koordinatalarda tezlik va tezlanish
 
-Dekart koordinatalari universal, lekin har doim ham qulay emas.
-Aylanma harakatda, markaziy kuch ta'siridagi harakatda yoki spiral
-traektoriyada boshqa koordinatalar ancha soddaroq ifodalar beradi.
+Aylanuvchi diskning radial yo'lakchasida tosh markazdan chekkaga
+**tekis** siljiydi. Disk ham **tekis** aylanadi.
+
+<Taxmin
+  savol="Ikkala harakat ham tekis. Toshning transversal (aylanma) tezlanishi qanday?"
+  variantlar="Nolga teng — ikkala harakat ham tekis | Noldan farqli va o'zgarmas | Noldan farqli va vaqt bilan ortadi"
+  togri={2}
+  izoh="Ikkita tekis harakat qo'shilganda kutilmagan had paydo bo'ladi. Tosh uzoqlashgan sari uning aylanma tezligi ωr ortishi kerak, va bu o'zgarish qo'shimcha tezlanish beradi. U Koriolis hadi deb ataladi."
+>
+
+<MotionDiagram initial="ellips" />
+
+</Taxmin>
+
+<Asos>
+
+Qutb koordinatalarida birlik vektorlar **harakatlanuvchi** bo'ladi:
+nuqta siljiganda ular ham buriladi.
+
+Aynan shu tufayli tezlanish ifodasida Dekart koordinatalarida
+ko'rinmaydigan qo'shimcha hadlar paydo bo'ladi.
+
+</Asos>
 
 ## Qutb koordinatalari
+
+Dekart koordinatalari universal, lekin har doim ham qulay emas. Aylanma
+harakatda, markaziy kuch ta'siridagi harakatda yoki spiral traektoriyada
+boshqa koordinatalar ancha soddaroq ifodalar beradi.
 
 <Tarif nomi="Qutb koordinatalari" raqam="13.1">
 
 Nuqtaning tekislikdagi holati qutb markazigacha bo'lgan masofa $r$ va
-qutb o'qidan o'lchangan burchak $\varphi$ bilan beriladi. Bu kattaliklar
-**qutb koordinatalari** deb ataladi.
+qutb o'qidan o'lchangan burchak $\varphi$ bilan beriladi.
 
 </Tarif>
 
@@ -19,10 +42,6 @@ Dekart koordinatalari bilan bog'lanish:
 $$
 x = r\cos\varphi, \qquad y = r\sin\varphi
 $$
-
-Bu sistemada birlik vektorlar **harakatlanuvchi** bo'ladi: nuqta
-siljiganda ular ham buriladi. Aynan shu jihat formulalarni Dekart
-holatidan farqli qiladi.
 
 <Tarif nomi="Radial va transversal yo'nalishlar" raqam="13.2">
 
@@ -33,7 +52,7 @@ o'sishi tomon yo'nalgan $\overrightarrow{e_\varphi}$ esa
 
 </Tarif>
 
-Ularning hosilalari o'zaro bog'langan:
+Ularning hosilalari o'zaro bog'langan — bu butun mavzuning kaliti:
 
 $$
 \dot{\overrightarrow{e_r}} = \dot{\varphi}\,\overrightarrow{e_\varphi},
@@ -41,11 +60,29 @@ $$
 \dot{\overrightarrow{e_\varphi}} = -\dot{\varphi}\,\overrightarrow{e_r}
 $$
 
+<Xato fikr="Birlik vektorlar o'zgarmas, demak ularning hosilasi nolga teng">
+
+Bu Dekart koordinatalari uchun to'g'ri, qutb koordinatalari uchun
+**noto'g'ri**.
+
+Dekartda $\overrightarrow{i}$ va $\overrightarrow{j}$ fazoda qat'iy
+qotirilgan — ular hech qachon burilmaydi.
+
+Qutbda esa $\overrightarrow{e_r}$ har doim radius-vektor bo'ylab
+yo'nalgan. Nuqta burilsa, radius-vektor ham buriladi, demak
+$\overrightarrow{e_r}$ ham buriladi.
+
+Vektorning **moduli** o'zgarmasligi uning **hosilasi nol** degani emas.
+Yo'nalish o'zgarsa, hosila noldan farqli bo'ladi — va u dastlabki
+vektorga perpendikulyar bo'ladi (12-mavzudagi isbotda ko'rilgan).
+
+Aynan shu hodisa keyingi barcha qo'shimcha hadlarni keltirib chiqaradi.
+
+</Xato>
+
 ## Tezlik qutb koordinatalarida
 
 <Teorema nomi="Tezlikning qutb tashkil etuvchilari" raqam="13.1">
-
-Qutb koordinatalarida tezlik ikkita tashkil etuvchiga yoyiladi:
 
 $$
 v_r = \dot{r}, \qquad v_\varphi = r\dot{\varphi}
@@ -57,33 +94,61 @@ $$
 
 </Teorema>
 
-<Isbot>
+<IsbotBlok>
 
-Radius-vektorni birlik vektor orqali yozamiz:
+**1.** Radius-vektorni birlik vektor orqali yozamiz:
 
 $$
 \overrightarrow{r} = r\,\overrightarrow{e_r}
 $$
 
-Vaqt bo'yicha differensiallaymiz — ko'paytmaning hosilasi:
+**2.** Vaqt bo'yicha differensiallaymiz. Bu **ko'paytmaning hosilasi**,
+chunki $r$ ham, $\overrightarrow{e_r}$ ham vaqtga bog'liq:
 
 $$
 \overrightarrow{v} = \dot{r}\,\overrightarrow{e_r}
 + r\,\dot{\overrightarrow{e_r}}
 $$
 
-Birlik vektor hosilasini o'rniga qo'yamiz:
+**3.** Birlik vektorning hosilasini o'rniga qo'yamiz:
+
+$$
+\dot{\overrightarrow{e_r}} = \dot{\varphi}\,\overrightarrow{e_\varphi}
+$$
+
+**4.** Natijada:
 
 $$
 \overrightarrow{v} = \dot{r}\,\overrightarrow{e_r}
 + r\dot{\varphi}\,\overrightarrow{e_\varphi}
 $$
 
-</Isbot>
+Birinchi had radial, ikkinchisi transversal yo'nalishda.
+
+</IsbotBlok>
 
 Tashkil etuvchilarning fizik ma'nosi aniq: $v_r$ nuqtaning markazdan
 uzoqlashish tezligi, $v_\varphi$ esa uning markaz atrofida aylanish
 tezligi.
+
+<Tekshiruv
+  savol="Nuqta r = 2 m radiusli aylana bo'ylab φ̇ = 3 rad/s burchak tezligi bilan harakatlanadi. Tezlik moduli qancha?"
+  variantlar="2 m/s | 3 m/s | 6 m/s"
+  togri={3}
+>
+
+Aylanada radius o'zgarmaydi: $\dot{r} = 0$, demak $v_r = 0$.
+
+Transversal tashkil etuvchi:
+
+$$
+v_\varphi = r\dot{\varphi} = 2 \cdot 3 = 6 \ \text{m/s}
+$$
+
+Radial tashkil etuvchi nolga teng bo'lgani uchun tezlik moduli
+transversal tashkil etuvchiga teng.
+
+</Tekshiruv>
 
 ## Tezlanish qutb koordinatalarida
 
@@ -99,19 +164,26 @@ $$
 
 </Teorema>
 
-<Isbot>
+<IsbotBlok>
 
-Tezlik ifodasini yana bir marta differensiallaymiz:
+**1.** Tezlik ifodasini yana bir marta differensiallaymiz. Ikkala hadda
+ham ko'paytmaning hosilasi qo'llaniladi:
 
 $$
-\overrightarrow{a} = \ddot{r}\,\overrightarrow{e_r}
-+ \dot{r}\,\dot{\overrightarrow{e_r}}
-+ \dot{r}\dot{\varphi}\,\overrightarrow{e_\varphi}
+\overrightarrow{a} = \underbrace{\ddot{r}\,\overrightarrow{e_r}
++ \dot{r}\,\dot{\overrightarrow{e_r}}}_{\text{birinchi haddan}}
++ \underbrace{\dot{r}\dot{\varphi}\,\overrightarrow{e_\varphi}
 + r\ddot{\varphi}\,\overrightarrow{e_\varphi}
-+ r\dot{\varphi}\,\dot{\overrightarrow{e_\varphi}}
++ r\dot{\varphi}\,\dot{\overrightarrow{e_\varphi}}}_{\text{ikkinchi haddan}}
 $$
 
-Birlik vektorlarning hosilalarini o'rniga qo'yamiz:
+**2.** Birlik vektorlarning hosilalarini o'rniga qo'yamiz:
+
+$$
+\dot{\overrightarrow{e_r}} = \dot{\varphi}\,\overrightarrow{e_\varphi},
+\qquad
+\dot{\overrightarrow{e_\varphi}} = -\dot{\varphi}\,\overrightarrow{e_r}
+$$
 
 $$
 \overrightarrow{a} = \ddot{r}\,\overrightarrow{e_r}
@@ -121,7 +193,10 @@ $$
 - r\dot{\varphi}^2\,\overrightarrow{e_r}
 $$
 
-O'xshash hadlarni guruhlaymiz:
+**3.** O'xshash hadlarni guruhlaymiz. Diqqat qiling:
+$\dot{r}\dot{\varphi}$ hadi **ikki marta** paydo bo'ldi — biri
+$\overrightarrow{e_r}$ ning hosilasidan, ikkinchisi $\dot{r}$ ning
+differensiallanishidan:
 
 $$
 \overrightarrow{a} =
@@ -130,11 +205,11 @@ $$
 \overrightarrow{e_\varphi}
 $$
 
-</Isbot>
+Ikkilangan koeffitsiyent aynan shu ikki manbadan kelib chiqadi.
+
+</IsbotBlok>
 
 ### Hadlarning ma'nosi
-
-Har bir had alohida fizik mazmunga ega.
 
 | Had | Ma'nosi |
 |---|---|
@@ -143,17 +218,61 @@ Har bir had alohida fizik mazmunga ega.
 | $r\ddot{\varphi}$ | Burchak tezlanishidan kelib chiqadigan had |
 | $2\dot{r}\dot{\varphi}$ | **Koriolis** hadi |
 
-<Eslatma>
-Koriolis hadi $2\dot{r}\dot{\varphi}$ faqat nuqta bir vaqtda ham
-uzoqlashib, ham burilganda paydo bo'ladi. Uni Dekart koordinatalarida
-alohida ko'rish qiyin — bu qutb koordinatalarining kuchli tomoni.
-Koriolis tezlanishi 17-mavzuda batafsil ko'riladi.
-</Eslatma>
+<Xato fikr="Ikkala harakat ham tekis bo'lsa, tezlanish nolga teng">
+
+Bu Dekart koordinatalarida to'g'ri, qutb koordinatalarida esa
+**noto'g'ri**.
+
+Boshidagi misolni ko'ring: $\ddot{r} = 0$ (radial harakat tekis) va
+$\ddot{\varphi} = 0$ (aylanish tekis). Shunga qaramay:
+
+$$
+a_r = -r\dot{\varphi}^2 \neq 0, \qquad
+a_\varphi = 2\dot{r}\dot{\varphi} \neq 0
+$$
+
+**Nima uchun.** Tosh markazdan uzoqlashgan sari uning aylanma tezligi
+$v_\varphi = r\dot{\varphi}$ **ortishi** kerak. Bu o'zgarish
+tezlanishni talab qiladi — u yo'lakchaning yon bosimi hisobiga
+ta'minlanadi.
+
+Ikkala harakat alohida tekis, lekin ularning **qo'shilishi** tezlanish
+beradi. Bu Koriolis hodisasining mohiyati.
+
+</Xato>
+
+<Chuqur sarlavha="Ikkilangan koeffitsiyent qayerdan keladi" hajm="qisqa">
+
+Koriolis hadida $2$ ko'paytuvchi bor. Bu tasodif emas — u ikkita turli
+manbadan keladi.
+
+**Birinchi manba.** Radius o'zgarganda transversal tezlik
+$v_\varphi = r\dot{\varphi}$ ham o'zgaradi:
+
+$$
+\frac{d(r\dot{\varphi})}{dt} \supset \dot{r}\dot{\varphi}
+$$
+
+**Ikkinchi manba.** Radial tezlik $v_r$ vektorining **yo'nalishi**
+buriladi, chunki $\overrightarrow{e_r}$ aylanmoqda:
+
+$$
+\dot{r}\,\dot{\overrightarrow{e_r}}
+= \dot{r}\dot{\varphi}\,\overrightarrow{e_\varphi}
+$$
+
+Ikkalasi bir xil kattalikda va bir xil yo'nalishda, shuning uchun
+qo'shilib $2\dot{r}\dot{\varphi}$ beradi.
+
+Bu tushuntirish 17-mavzudagi Koriolis teoremasiga tayyorlaydi: u yerda
+ham koeffitsiyent aynan shu sababdan ikkiga teng bo'ladi.
+
+</Chuqur>
 
 ## Xususiy hollar
 
-**Aylana bo'ylab harakat.** Radius o'zgarmas: $r = R$, demak
-$\dot{r} = 0$ va $\ddot{r} = 0$:
+**Aylana bo'ylab harakat.** Radius o'zgarmas: $\dot{r} = 0$,
+$\ddot{r} = 0$:
 
 $$
 v_r = 0, \qquad v_\varphi = R\dot{\varphi}
@@ -174,65 +293,105 @@ $$
 $\dot{\varphi} = 0$:
 
 $$
-v_r = \dot{r}, \qquad v_\varphi = 0, \qquad a_r = \ddot{r},
-\qquad a_\varphi = 0
+v_r = \dot{r}, \qquad a_r = \ddot{r}, \qquad
+v_\varphi = a_\varphi = 0
 $$
 
-Chizmada "Qutb koordinatalari" rejimini tanlab, radial va transversal
-tashkil etuvchilarni kuzatish mumkin.
+<Tekshiruv
+  savol="Qaysi holatda Koriolis hadi 2ṙφ̇ noldan farqli bo'ladi?"
+  variantlar="Aylana bo'ylab tekis harakatda | Markazdan to'g'ri chiziq bo'ylab uzoqlashganda | Nuqta bir vaqtda uzoqlashib, burilayotganda"
+  togri={3}
+>
 
-<MotionDiagram initial="ellips" />
+Had ikkita ko'paytuvchidan iborat va u noldan farqli bo'lishi uchun
+**ikkalasi ham** noldan farqli bo'lishi kerak:
 
-## Masala yechish tartibi
+- $\dot{r} \neq 0$ — nuqta markazdan uzoqlashmoqda yoki
+  yaqinlashmoqda;
+- $\dot{\varphi} \neq 0$ — nuqta markaz atrofida burilmoqda.
 
-1. Koordinata sistemasi tanlanadi. Traektoriya markazga nisbatan
-   simmetrik bo'lsa yoki markaziy kuch ta'sir qilsa, qutb koordinatalari
-   qulayroq.
-2. $r(t)$ va $\varphi(t)$ tenglamalari yoziladi.
-3. Birinchi va ikkinchi hosilalar topiladi.
-4. Formulalar bo'yicha tashkil etuvchilar hisoblanadi.
-5. Natija tabiiy o'qlardagi yoyilish bilan solishtirilib tekshiriladi —
-   to'liq tezlanish moduli ikkala usulda ham bir xil chiqishi kerak.
+Aylanada $\dot{r} = 0$, radial harakatda $\dot{\varphi} = 0$ — ikkala
+holatda ham had yo'qoladi.
+
+Faqat ikki harakat **bir vaqtda** sodir bo'lganda Koriolis hadi paydo
+bo'ladi.
+
+</Tekshiruv>
+
+## Fazoviy traektoriyalar
+
+Qutb koordinatalari tekislikda ishlaydi. Fazoda ular silindrik yoki
+sferik koordinatalarga kengaytiriladi.
+
+Quyidagi chizmada uch o'lchamli traektoriyalarni ko'rish mumkin.
+"Konus bo'ylab spiral" namunasi — bu aynan Koriolis hodisasi sodir
+bo'ladigan holat: nuqta bir vaqtda uzoqlashadi va buriladi.
+
+<SpatialMotion initial="konus" />
 
 ## Namunaviy masala
 
-Nuqta Arximed spirali bo'ylab harakatlanadi: $r = kt$, $\varphi = \omega t$,
-bunda $k$ va $\omega$ — o'zgarmas kattaliklar. Tezlik va tezlanish
-tashkil etuvchilarini toping.
+Nuqta Arximed spirali bo'ylab harakatlanadi: $r = kt$,
+$\varphi = \omega t$, bunda $k$ va $\omega$ — o'zgarmas kattaliklar.
+Tezlik va tezlanish tashkil etuvchilarini toping.
 
-**Hosilalar.**
+Natija:
 
 $$
-\dot{r} = k, \qquad \ddot{r} = 0, \qquad
+v_r = k, \quad v_\varphi = k\omega t, \quad
+a_r = -k\omega^2 t, \quad a_\varphi = 2k\omega
+$$
+
+<Chiqarish nomi="Hosilalarni topib formulaga qo'yamiz" qadamlar={3}>
+
+<Qadam nima="Barcha hosilalarni hisoblaymiz. Ikkalasi ham chiziqli funksiya, demak ikkinchi hosilalar nolga teng.">
+
+$$
+\dot{r} = k, \qquad \ddot{r} = 0
+$$
+
+$$
 \dot{\varphi} = \omega, \qquad \ddot{\varphi} = 0
 $$
 
-**Tezlik.**
+</Qadam>
+
+<Qadam nima="Tezlik tashkil etuvchilarini formulaga qo'yamiz.">
 
 $$
-v_r = k, \qquad v_\varphi = kt\omega
-$$
-
-$$
-v = \sqrt{k^2 + k^2t^2\omega^2} = k\sqrt{1 + \omega^2 t^2}
-$$
-
-**Tezlanish.**
-
-$$
-a_r = 0 - kt\omega^2 = -kt\omega^2
+v_r = \dot{r} = k
 $$
 
 $$
-a_\varphi = 0 + 2k\omega = 2k\omega
+v_\varphi = r\dot{\varphi} = kt \cdot \omega = k\omega t
 $$
+
+$$
+v = \sqrt{k^2 + k^2\omega^2 t^2} = k\sqrt{1 + \omega^2 t^2}
+$$
+
+</Qadam>
+
+<Qadam nima="Tezlanish tashkil etuvchilarini topamiz. Ikkinchi hosilalar nolga teng bo'lgani uchun har bir ifodadan bitta had qoladi.">
+
+$$
+a_r = \ddot{r} - r\dot{\varphi}^2 = 0 - kt\omega^2 = -k\omega^2 t
+$$
+
+$$
+a_\varphi = r\ddot{\varphi} + 2\dot{r}\dot{\varphi} = 0 + 2k\omega
+= 2k\omega
+$$
+
+</Qadam>
+
+</Chiqarish>
 
 ### Natijalarning tahlili
 
 Transversal tezlanish $a_\varphi = 2k\omega$ **o'zgarmas** bo'lib
 chiqdi, garchi $\ddot{\varphi} = 0$ bo'lsa ham. Bu butunlay Koriolis
-hadi hisobiga: nuqta bir vaqtda markazdan uzoqlashib, markaz atrofida
-burilmoqda.
+hadi hisobiga.
 
 Dekart koordinatalarida bu natijani olish uchun ancha uzun hisob kerak
 bo'lardi. Bu qutb koordinatalarining afzalligini yaxshi ko'rsatadi:
@@ -241,6 +400,17 @@ bo'lardi. Bu qutb koordinatalarining afzalligini yaxshi ko'rsatadi:
 Radial tezlanish esa vaqt bilan chiziqli ortadi va markazga yo'nalgan —
 nuqta uzoqlashgan sari uni traektoriyada ushlab turish uchun kattaroq
 markazga intilma tezlanish kerak bo'ladi.
+
+## Masala yechish tartibi
+
+1. **Koordinata sistemasi tanlanadi.** Traektoriya markazga nisbatan
+   simmetrik bo'lsa yoki markaziy kuch ta'sir qilsa, qutb koordinatalari
+   qulayroq.
+2. $r(t)$ va $\varphi(t)$ **tenglamalari** yoziladi.
+3. **Birinchi va ikkinchi hosilalar** topiladi.
+4. **Formulalar bo'yicha** tashkil etuvchilar hisoblanadi.
+5. **Tekshiriladi:** to'liq tezlanish moduli tabiiy o'qlardagi yoyilish
+   bilan bir xil chiqishi kerak.
 
 ## Amaliy tatbiqlar
 
@@ -252,13 +422,12 @@ sistemada ixcham ko'rinish oladi.
 o'lchanadi — bu tabiiy qutb koordinatalari. Tezlikni hisoblashda
 yuqoridagi formulalar bevosita qo'llaniladi.
 
-**Aylanuvchi mexanizmdagi sirpanuvchi tosh.** Kulisa mexanizmida tosh
-bir vaqtda ham kulisa bo'ylab siljiydi, ham u bilan birga buriladi.
-Koriolis hadi bu yerda hal qiluvchi ahamiyatga ega.
+**Kulisa mexanizmi.** Tosh kulisa bo'ylab siljiydi va u bilan birga
+buriladi. Koriolis hadi bu yerda hal qiluvchi ahamiyatga ega.
 
 ## Mustahkamlash mashqlari
 
-<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+<Reveal label="Mashqlarni ochish" note="4 ta mashq">
 
 <Exercise type="numeric" answer={6} tolerance={0.1} unit="m/s" label="1-mashq · transversal tezlik">
 
@@ -272,16 +441,11 @@ Aylanada radius o'zgarmaydi, demak radial tezlik nolga teng.
 </Hint>
 
 <Solution>
-Radius o'zgarmas: $\dot{r} = 0$, demak $v_r = 0$.
-
-Transversal tashkil etuvchi:
-
 $$
-v_\varphi = r\dot{\varphi} = 2 \cdot 3 = 6{,}0 \ \text{m/s}
+v_r = 0, \qquad v_\varphi = r\dot{\varphi} = 2 \cdot 3 = 6{,}0 \ \text{m/s}
 $$
 
-Radial tashkil etuvchi nolga teng bo'lgani uchun tezlik moduli
-transversal tashkil etuvchiga teng.
+Tezlik moduli transversal tashkil etuvchiga teng.
 </Solution>
 
 </Exercise>
@@ -289,40 +453,59 @@ transversal tashkil etuvchiga teng.
 <Exercise type="numeric" answer={18} tolerance={0.2} unit="m/s²" label="2-mashq · markazga intilma tezlanish">
 
 <Question>
-Xuddi shu holatda ($r = 2$ m, $\dot{\varphi} = 3$ rad/s, tekis aylanish)
-radial tezlanishning modulini aniqlang.
+Xuddi shu holatda ($r = 2$ m, $\dot{\varphi} = 3$ rad/s, tekis
+aylanish) radial tezlanishning modulini aniqlang.
 </Question>
 
 <Hint>
-Tekis aylanishda $\ddot{r} = 0$. Radial tashkil etuvchi formulasidan
-faqat bitta had qoladi.
+Tekis aylanishda $\ddot{r} = 0$.
 </Hint>
 
 <Solution>
-Radial tezlanish formulasi:
-
 $$
-a_r = \ddot{r} - r\dot{\varphi}^2
-$$
-
-Radius o'zgarmas bo'lgani uchun $\ddot{r} = 0$:
-
-$$
-a_r = -2 \cdot 3^2 = -18 \ \text{m/s}^2
+a_r = \ddot{r} - r\dot{\varphi}^2 = 0 - 2 \cdot 9 = -18 \ \text{m/s}^2
 $$
 
 Moduli $18{,}0$ m/s², minus ishora tezlanish **markazga** yo'nalganini
-bildiradi. Bu markazga intilma tezlanish va u normal tezlanish bilan
-bir xil kattalik:
+bildiradi.
+
+Tekshirish tabiiy o'qlar orqali:
 
 $$
 a_n = \frac{v^2}{r} = \frac{36}{2} = 18 \ \text{m/s}^2
 $$
+
+Bir xil natija — ikkala usul ham to'g'ri.
 </Solution>
 
 </Exercise>
 
-<Exercise type="choice" label="3-mashq · Koriolis hadi">
+<Exercise type="numeric" answer={12} tolerance={0.2} unit="m/s²" label="3-mashq · Koriolis hadi">
+
+<Question>
+Nuqta $\dot{r} = 2$ m/s tezlik bilan markazdan uzoqlashadi, ayni paytda
+$\dot{\varphi} = 3$ rad/s burchak tezligi bilan buriladi. Aylanish tekis
+($\ddot{\varphi} = 0$). Transversal tezlanishni aniqlang.
+</Question>
+
+<Hint>
+Burchak tezlanishi nolga teng, demak formuladan faqat Koriolis hadi
+qoladi.
+</Hint>
+
+<Solution>
+$$
+a_\varphi = r\ddot{\varphi} + 2\dot{r}\dot{\varphi}
+= 0 + 2 \cdot 2 \cdot 3 = 12{,}0 \ \text{m/s}^2
+$$
+
+Diqqat qiling: ikkala harakat ham **tekis**, shunga qaramay tezlanish
+noldan farqli. Bu Koriolis hodisasi.
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="4-mashq · Koriolis hadining sharti">
 
 <Question>
 Qaysi holatda tezlanishning $2\dot{r}\dot{\varphi}$ hadi noldan farqli
@@ -342,39 +525,71 @@ Markazdan to&apos;g&apos;ri chiziq bo&apos;ylab uzoqlashganda
 </Choice>
 
 <Solution>
-Had ikkita ko'paytuvchidan iborat:
+Had noldan farqli bo'lishi uchun **ikkala** ko'paytuvchi ham noldan
+farqli bo'lishi kerak:
 
-$$
-2\dot{r}\dot{\varphi}
-$$
-
-U noldan farqli bo'lishi uchun **ikkalasi ham** noldan farqli bo'lishi
-kerak:
-
-- $\dot{r} \neq 0$ — nuqta markazdan uzoqlashmoqda yoki yaqinlashmoqda;
-- $\dot{\varphi} \neq 0$ — nuqta markaz atrofida burilmoqda.
-
-Aylanada $\dot{r} = 0$, radial harakatda $\dot{\varphi} = 0$ — ikkala
-holatda ham had yo'qoladi.
+- $\dot{r} \neq 0$ — uzoqlashish yoki yaqinlashish;
+- $\dot{\varphi} \neq 0$ — burilish.
 
 Bu **Koriolis tezlanishining** ko'rinishi. U ikki harakatning
 qo'shilishidan paydo bo'ladi va faqat ikkalasi bir vaqtda sodir
 bo'lgandagina mavjud bo'ladi.
+
+17-mavzuda bu had umumiy holatda ko'riladi.
 </Solution>
 
 </Exercise>
 
 </Reveal>
 
-## Atamalar
+<Malumotnoma>
+
+<Tarif nomi="Qutb koordinatalari" raqam="13.1">
+Nuqtaning holati masofa $r$ va burchak $\varphi$ bilan beriladi.
+$x = r\cos\varphi$, $y = r\sin\varphi$
+</Tarif>
+
+**Birlik vektorlarning hosilalari — barcha hadlarning manbai:**
+
+$$
+\dot{\overrightarrow{e_r}} = \dot{\varphi}\,\overrightarrow{e_\varphi},
+\qquad
+\dot{\overrightarrow{e_\varphi}} = -\dot{\varphi}\,\overrightarrow{e_r}
+$$
+
+**Tezlik:**
+
+$$
+v_r = \dot{r}, \qquad v_\varphi = r\dot{\varphi}
+$$
+
+**Tezlanish:**
+
+$$
+a_r = \ddot{r} - r\dot{\varphi}^2, \qquad
+a_\varphi = r\ddot{\varphi} + 2\dot{r}\dot{\varphi}
+$$
+
+**Hadlarning ma'nosi:**
+
+| Had | Nima |
+|---|---|
+| $\ddot{r}$ | Radial tezlanish |
+| $-r\dot{\varphi}^2$ | Markazga intilma |
+| $r\ddot{\varphi}$ | Burchak tezlanishidan |
+| $2\dot{r}\dot{\varphi}$ | Koriolis hadi |
+
+**Koriolis hadi sharti:** $\dot{r} \neq 0$ **va** $\dot{\varphi} \neq 0$
+
+**Aylana uchun:** $|a_r| = R\omega^2 = v^2/R$
 
 | O'zbekcha | Ruscha | Inglizcha |
 |---|---|---|
 | Qutb koordinatalari | Полярные координаты | Polar coordinates |
-| Qutb radiusi | Полярный радиус | Radial distance |
-| Qutb burchagi | Полярный угол | Polar angle |
 | Radial tashkil etuvchi | Радиальная составляющая | Radial component |
 | Transversal tashkil etuvchi | Трансверсальная составляющая | Transverse component |
 | Markazga intilma tezlanish | Центростремительное ускорение | Centripetal acceleration |
 | Koriolis hadi | Кориолисов член | Coriolis term |
 | Arximed spirali | Спираль Архимеда | Archimedean spiral |
+
+</Malumotnoma>

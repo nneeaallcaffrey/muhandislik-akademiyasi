@@ -1,9 +1,66 @@
 "use client";
 
-import { ReactNode, useId, useState } from "react";
+import { ReactNode, useId, useMemo, useState } from "react";
+import katex from "katex";
 
 /* ============================================================
-   TAXMIN — simulyatsiyadan oldin keladi
+   PROP ICHIDAGI FORMULALAR
+
+   MDX faqat matn ichidagi $...$ ni qayta ishlaydi. Prop sifatida
+   uzatilgan satrlar unga tushmaydi, shuning uchun ularni bu yerda
+   o'zimiz render qilamiz.
+
+   katex allaqachon bog'liqlik sifatida o'rnatilgan (rehype-katex
+   uni ishlatadi), demak yangi paket kerak emas.
+   ============================================================ */
+
+function renderMath(src: string, display: boolean): string {
+  try {
+    return katex.renderToString(src, {
+      displayMode: display,
+      output: "html",
+      throwOnError: false,
+      strict: false,
+    });
+  } catch {
+    return src;
+  }
+}
+
+/**
+ * Matndagi $...$ va $$...$$ bo'laklarini formulaga aylantiradi.
+ * Qolgan qismi oddiy matn bo'lib qoladi.
+ */
+export function MathText({ children }: { children: string }) {
+  const html = useMemo(() => {
+    if (!children || children.indexOf("$") === -1) return null;
+
+    // $$...$$ va $...$ bo'laklarini ajratamiz
+    const parts = children.split(/(\$\$[^$]+\$\$|\$[^$]+\$)/g);
+
+    return parts
+      .map((p) => {
+        if (p.startsWith("$$") && p.endsWith("$$")) {
+          return renderMath(p.slice(2, -2), true);
+        }
+        if (p.startsWith("$") && p.endsWith("$") && p.length > 2) {
+          return renderMath(p.slice(1, -1), false);
+        }
+        // oddiy matn — HTML belgilarini xavfsizlantiramiz
+        return p
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      })
+      .join("");
+  }, [children]);
+
+  if (html === null) return <>{children}</>;
+  return <span dangerouslySetInnerHTML={{ __html: html }} />;
+}
+
+/* ============================================================
+   TAXMIN
    ============================================================ */
 
 export function Taxmin({
@@ -29,7 +86,9 @@ export function Taxmin({
       <p className="guess-kind" id={`${uid}-t`}>
         Avval taxmin qiling
       </p>
-      <p className="guess-q">{savol}</p>
+      <p className="guess-q">
+        <MathText>{savol}</MathText>
+      </p>
 
       <div className="guess-opts">
         {opts.map((o, i) => {
@@ -50,7 +109,7 @@ export function Taxmin({
               aria-pressed={chosen}
               onClick={() => setPick(n)}
             >
-              {o}
+              <MathText>{o}</MathText>
             </button>
           );
         })}
@@ -63,7 +122,11 @@ export function Taxmin({
               ? "Taxminingiz to'g'ri chiqdi."
               : "Taxmin noto'g'ri — bu normal, mavzu aynan shu haqda."}
           </p>
-          {izoh && <p className="guess-note">{izoh}</p>}
+          {izoh && (
+            <p className="guess-note">
+              <MathText>{izoh}</MathText>
+            </p>
+          )}
           {children && <div className="guess-body">{children}</div>}
         </>
       )}
@@ -79,10 +142,6 @@ export function Taxmin({
 
 /* ============================================================
    OCHILADIGAN BLOK — umumiy asos
-
-   Yopiq turadi va o'zini o'zi tanishtiradi: sarlavha ichida
-   nima borligini va taxminan qancha ekanini aytadi. Shunda
-   talaba ochish yoki ochmaslikni ongli tanlaydi.
    ============================================================ */
 
 function Disclosure({
@@ -115,7 +174,9 @@ function Disclosure({
         </span>
         <span className="deep-text">
           <span className="deep-kind">{kind}</span>
-          <span className="deep-title">{sarlavha}</span>
+          <span className="deep-title">
+            <MathText>{sarlavha}</MathText>
+          </span>
         </span>
         {hajm && !open && <span className="deep-size">{hajm}</span>}
       </button>
@@ -129,7 +190,6 @@ function Disclosure({
   );
 }
 
-/** Umumiy chuqurlashtirish bloki */
 export function Chuqur({
   sarlavha,
   hajm,
@@ -146,10 +206,6 @@ export function Chuqur({
   );
 }
 
-/* ============================================================
-   TIPIK XATO — yopiq, sarlavhada xato fikrning o'zi turadi
-   ============================================================ */
-
 export function Xato({
   fikr,
   children,
@@ -164,17 +220,12 @@ export function Xato({
   );
 }
 
-/* ============================================================
-   QADAMLI CHIQARISH — yopiq, qadamlar soni sarlavhada
-   ============================================================ */
-
 export function Chiqarish({
   nomi = "To'liq chiqarish",
   qadamlar,
   children,
 }: {
   nomi?: string;
-  /** Qadamlar soni — talaba ochishdan oldin bilsin */
   qadamlar?: number;
   children: ReactNode;
 }) {
@@ -199,15 +250,13 @@ export function Qadam({
 }) {
   return (
     <li className="derive-step">
-      <p className="derive-why">{nima}</p>
+      <p className="derive-why">
+        <MathText>{nima}</MathText>
+      </p>
       <div className="derive-math">{children}</div>
     </li>
   );
 }
-
-/* ============================================================
-   ISBOT — yopiq
-   ============================================================ */
 
 export function IsbotBlok({
   nomi = "Isbot",
@@ -226,10 +275,6 @@ export function IsbotBlok({
   );
 }
 
-/* ============================================================
-   MA'LUMOTNOMA — ta'rif va teoremalar ixcham to'plamda
-   ============================================================ */
-
 export function Malumotnoma({
   sarlavha = "Ta'riflar va teoremalar",
   children,
@@ -245,7 +290,7 @@ export function Malumotnoma({
 }
 
 /* ============================================================
-   TEKSHIRUV — doim ko'rinadi, qisqa
+   TEKSHIRUV
    ============================================================ */
 
 export function Tekshiruv({
@@ -268,7 +313,9 @@ export function Tekshiruv({
       className={`check${pick !== null ? (ok ? " is-ok" : " is-wrong") : ""}`}
     >
       <p className="check-kind">Tekshiruv</p>
-      <p className="check-q">{savol}</p>
+      <p className="check-q">
+        <MathText>{savol}</MathText>
+      </p>
       <div className="check-opts">
         {opts.map((o, i) => {
           const n = i + 1;
@@ -288,7 +335,7 @@ export function Tekshiruv({
               aria-pressed={chosen}
               onClick={() => setPick(n)}
             >
-              {o}
+              <MathText>{o}</MathText>
             </button>
           );
         })}
@@ -299,7 +346,7 @@ export function Tekshiruv({
 }
 
 /* ============================================================
-   ASOSIY G'OYA — darsning o'zagi, ko'zga tashlanadi
+   ASOSIY G'OYA
    ============================================================ */
 
 export function Asos({ children }: { children: ReactNode }) {

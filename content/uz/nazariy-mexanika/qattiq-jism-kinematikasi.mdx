@@ -1,12 +1,34 @@
 # Qattiq jism kinematikasi. Ilgarilanma va aylanma harakat
 
-Moddiy nuqta uchun holatni aniqlash uchun uchta koordinata yetarli edi.
-Qattiq jism esa fazoda **oltita** erkinlik darajasiga ega, shuning uchun
-uning harakati murakkabroq. Bu mavzuda eng sodda ikki tur ko'riladi.
+Chambarak g'ildiragi aylanmoqda. Kabinaning poli har doim gorizontal
+qoladi.
+
+<Taxmin
+  savol="Kabina aylana bo'ylab harakatlanmoqda. U qanday harakat qiladi?"
+  variantlar="Aylanma — traektoriyasi aylana | Ilgarilanma — kabina burilmaydi | Tekis-parallel — ham siljiydi, ham buriladi"
+  togri={2}
+  izoh="Ilgarilanma harakatning ta'rifi traektoriyaga emas, jismning BURILISHIGA tegishli. Kabina pol doim gorizontal qoladi, ya'ni kabina o'z-o'ziga parallel ko'chadi. Chizmada ikkala harakat turini solishtiring."
+>
+
+<RotationDiagram initial="aylanma" />
+
+</Taxmin>
+
+<Asos>
+
+Ilgarilanma harakatda **traektoriya shakli ahamiyatsiz** — u aylana,
+parabola yoki ixtiyoriy egri chiziq bo'lishi mumkin. Muhimi jismning
+**burilmasligi**: uning har bir kesmasi o'z-o'ziga parallel qoladi.
+
+</Asos>
 
 ## Qattiq jism harakatining turlari
 
-Qattiq jismning harakati beshta asosiy turga bo'linadi:
+Moddiy nuqta uchun uchta koordinata yetarli edi. Qattiq jism esa fazoda
+**oltita** erkinlik darajasiga ega, shuning uchun uning harakati
+murakkabroq.
+
+Qattiq jismning harakati beshta turga bo'linadi:
 
 1. **Ilgarilanma** harakat
 2. **Qo'zg'almas o'q atrofida aylanma** harakat
@@ -14,16 +36,16 @@ Qattiq jismning harakati beshta asosiy turga bo'linadi:
 4. **Qo'zg'almas nuqta atrofida** harakat
 5. **Erkin** harakat
 
-Dastlabki ikkitasi eng sodda va ular **asosiy** harakatlar deb ataladi:
-qolgan turlar shu ikkitasining kombinatsiyasi sifatida qaraladi.
+Dastlabki ikkitasi **asosiy** harakatlar deb ataladi: qolgan turlar shu
+ikkitasining kombinatsiyasi sifatida qaraladi.
 
 ## Ilgarilanma harakat
 
 <Tarif nomi="Ilgarilanma harakat" raqam="14.1">
 
 Jismning ixtiyoriy ikkita nuqtasini tutashtiruvchi kesma harakat
-davomida o'z-o'ziga parallel qoladigan harakat **ilgarilanma harakat**
-deb ataladi.
+davomida **o'z-o'ziga parallel** qoladigan harakat **ilgarilanma
+harakat** deb ataladi.
 
 </Tarif>
 
@@ -35,49 +57,70 @@ tezlanishga ega bo'ladi.
 
 </Teorema>
 
-<Isbot>
+<IsbotBlok>
 
-Jismning $A$ va $B$ nuqtalari uchun radius-vektorlar bog'lanishi:
+**1.** Jismning $A$ va $B$ nuqtalari uchun radius-vektorlar
+bog'lanishini yozamiz:
 
 $$
 \overrightarrow{r_B} = \overrightarrow{r_A} + \overrightarrow{AB}
 $$
 
-Ilgarilanma harakat ta'rifiga ko'ra $\overrightarrow{AB}$ vektor
-o'zgarmas: uning moduli qattiq jism xossasidan, yo'nalishi esa harakat
-ta'rifidan kelib chiqadi.
+**2.** $\overrightarrow{AB}$ vektor **o'zgarmas** ekanini
+ko'rsatamiz:
 
-Vaqt bo'yicha differensiallaymiz. O'zgarmas vektorning hosilasi nolga
-teng:
+- uning **moduli** o'zgarmas — bu qattiq jism ta'rifidan;
+- uning **yo'nalishi** o'zgarmas — bu ilgarilanma harakat ta'rifidan.
+
+Moduli ham, yo'nalishi ham o'zgarmasa, vektorning o'zi o'zgarmas.
+
+**3.** Vaqt bo'yicha differensiallaymiz. O'zgarmas vektorning hosilasi
+nolga teng:
 
 $$
-\overrightarrow{v_B} = \overrightarrow{v_A}
+\overrightarrow{v_B} = \overrightarrow{v_A} + 0 = \overrightarrow{v_A}
 $$
 
-Yana bir marta differensiallaymiz:
+**4.** Yana bir marta differensiallaymiz:
 
 $$
 \overrightarrow{a_B} = \overrightarrow{a_A}
 $$
 
-Traektoriyalar esa bir-biriga $\overrightarrow{AB}$ vektorga parallel
-ko'chirish orqali ustma-ust tushadi.
+**5.** Traektoriyalar esa bir-biriga $\overrightarrow{AB}$ vektorga
+parallel ko'chirish orqali ustma-ust tushadi — demak ular bir xil
+shaklda.
 
-</Isbot>
+</IsbotBlok>
 
 <Natija nomi="Amaliy xulosa">
 
-Ilgarilanma harakat qilayotgan jismni bitta moddiy nuqta bilan
+Ilgarilanma harakat qilayotgan jismni **bitta moddiy nuqta** bilan
 almashtirish mumkin. Shuning uchun uning kinematikasi nuqta
 kinematikasidan farq qilmaydi.
 
 </Natija>
 
-<Eslatma>
-Ilgarilanma harakatda traektoriyalar to'g'ri chiziq bo'lishi shart
-emas. Chambarak g'ildiragi kabinasi aylana bo'ylab harakatlanadi, lekin
-kabina pol doim gorizontal qoladi — bu ham ilgarilanma harakat.
-</Eslatma>
+<Xato fikr="Ilgarilanma harakat — bu to'g'ri chiziq bo'ylab harakat">
+
+Ta'rifda traektoriya haqida hech narsa aytilmagan. Shart faqat bitta:
+jismning kesmasi **o'z-o'ziga parallel** qolishi.
+
+Traektoriya ixtiyoriy bo'lishi mumkin:
+
+- **Chambarak kabinasi** — traektoriya aylana, lekin pol doim
+  gorizontal;
+- **Lift kabinasi** — traektoriya to'g'ri chiziq;
+- **Parallelogramm mexanizmining o'rta sterjeni** — traektoriya
+  aylana yoyi.
+
+Uchalasi ham ilgarilanma harakat.
+
+**Tekshirish usuli:** jismga ikkita nuqta belgilang va ularni chiziq
+bilan tutashtiring. Harakat davomida bu chiziq burilsa — harakat
+ilgarilanma emas.
+
+</Xato>
 
 ## Aylanma harakat
 
@@ -101,7 +144,7 @@ o'lchanadi, musbat yo'nalish soat strelkasiga teskari qabul qilinadi.
 <Tarif nomi="Burchak tezligi va burchak tezlanishi" raqam="14.3">
 
 Burilish burchagining vaqt bo'yicha birinchi hosilasi **burchak
-tezligi**, ikkinchi hosilasi esa **burchak tezlanishi** deb ataladi:
+tezligi**, ikkinchi hosilasi **burchak tezlanishi** deb ataladi:
 
 $$
 \omega = \dot{\varphi}, \qquad \varepsilon = \dot{\omega} = \ddot{\varphi}
@@ -109,9 +152,8 @@ $$
 
 </Tarif>
 
-Burchak tezligining o'lchov birligi rad/s, burchak tezlanishiniki
-rad/s². Texnikada aylanish chastotasi $n$ ayl/min bilan ham beriladi,
-bog'lanish quyidagicha:
+O'lchov birliklari: $\omega$ — rad/s, $\varepsilon$ — rad/s². Texnikada
+aylanish chastotasi $n$ ayl/min bilan ham beriladi:
 
 $$
 \omega = \frac{\pi n}{30}
@@ -131,7 +173,7 @@ $$
 <Teorema nomi="Nuqta tezligi" raqam="14.2">
 
 Aylanuvchi jism nuqtasining tezligi aylanish o'qigacha bo'lgan masofaga
-proportsional va aylana bo'ylab urinma yo'nalgan:
+proportsional va aylanaga urinma yo'nalgan:
 
 $$
 v = \omega \cdot r
@@ -139,22 +181,30 @@ $$
 
 </Teorema>
 
-<Isbot>
+<IsbotBlok>
 
-Nuqta radiusi $r$ bo'lgan aylana bo'ylab harakatlanadi. Yoy koordinatasi
-burchak orqali ifodalanadi:
+**1.** Nuqta radiusi $r$ bo'lgan aylana bo'ylab harakatlanadi. Yoy
+koordinatasi burchak orqali ifodalanadi — bu yoy uzunligining ta'rifi:
 
 $$
 s = r\varphi
 $$
 
-Vaqt bo'yicha differensiallaymiz; $r$ o'zgarmas:
+**2.** Vaqt bo'yicha differensiallaymiz. Nuqta qat'iy jismda joylashgan,
+demak $r$ **o'zgarmas** va uni hosila belgisidan tashqariga chiqarish
+mumkin:
 
 $$
-v = \dot{s} = r\dot{\varphi} = \omega r
+v = \dot{s} = r\dot{\varphi}
 $$
 
-</Isbot>
+**3.** Burchak tezligi ta'rifiga ko'ra $\dot{\varphi} = \omega$:
+
+$$
+v = \omega r
+$$
+
+</IsbotBlok>
 
 Tezlanish tabiiy o'qlarga yoyiladi:
 
@@ -170,49 +220,131 @@ $$
 <Natija nomi="Tezliklarning chiziqli taqsimoti">
 
 Tezlik radiusga chiziqli bog'liq bo'lgani uchun tezlik vektorlarining
-uchlari bitta to'g'ri chiziqda yotadi. Bu xossa chizmada tezliklarni
+uchlari bitta **to'g'ri chiziqda** yotadi. Bu xossa chizmada tezliklarni
 grafik yo'l bilan aniqlashga imkon beradi.
 
 </Natija>
 
-Quyidagi chizmada ikkala harakat turini solishtirish mumkin.
+<Tekshiruv
+  savol="G'ildirak ω = 10 rad/s bilan tekis aylanadi. r = 0,2 m masofadagi nuqtaning tezligi va tezlanishi?"
+  variantlar="v = 2 m/s, a = 0 | v = 2 m/s, a = 20 m/s² | v = 20 m/s, a = 2 m/s²"
+  togri={2}
+>
 
-<RotationDiagram initial="aylanma" />
+Tezlik:
 
-## Masala yechish tartibi
+$$
+v = \omega r = 10 \cdot 0{,}2 = 2 \ \text{m/s}
+$$
 
-1. Harakat turi aniqlanadi.
-2. Aylanma harakat uchun $\varphi(t)$ tenglamasi yoziladi.
-3. Differensiallash orqali $\omega$ va $\varepsilon$ topiladi.
-4. Nuqtaning aylanish o'qigacha bo'lgan masofasi $r$ aniqlanadi.
-5. Tezlik va tezlanish tashkil etuvchilari hisoblanadi.
+Aylanish tekis, demak $\varepsilon = 0$ va urinma tezlanish yo'q. Faqat
+normal tashkil etuvchi qoladi:
+
+$$
+a_n = \omega^2 r = 100 \cdot 0{,}2 = 20 \ \text{m/s}^2
+$$
+
+Diqqat qiling: tezlik 2 m/s, tezlanish esa 20 m/s². Sabab — tezlanish
+burchak tezligining **kvadratiga** bog'liq.
+
+</Tekshiruv>
+
+<Xato fikr="Tekis aylanishda tezlanish nolga teng">
+
+Bu 12-mavzudagi xatoning takrori: tezlik **vektor** kattalik.
+
+Tekis aylanishda tezlik **moduli** o'zgarmaydi, demak urinma tezlanish
+nolga teng:
+
+$$
+a_\tau = \frac{dv}{dt} = 0
+$$
+
+Lekin tezlik **yo'nalishi** doim o'zgaradi — u aylana bo'ylab buriladi.
+Bu o'zgarish normal tezlanish bilan o'lchanadi:
+
+$$
+a_n = \omega^2 r \neq 0
+$$
+
+Amaliy oqibati katta: aynan shu tezlanish markazdan qochma kuchlarni
+keltirib chiqaradi. Yuqori aylanishlarda u detal parchalanishiga sabab
+bo'lishi mumkin.
+
+</Xato>
+
+<Chuqur sarlavha="Nima uchun normal tezlanish urinmadan katta bo'ladi" hajm="qisqa">
+
+Namunaviy masalada normal tezlanish urinmadan 15 baravar katta chiqadi.
+Bu tasodif emas.
+
+Formulalarni solishtiring:
+
+$$
+a_\tau = \varepsilon r, \qquad a_n = \omega^2 r
+$$
+
+$a_\tau$ burchak tezlanishiga **chiziqli**, $a_n$ esa burchak tezligining
+**kvadratiga** bog'liq.
+
+Texnik qurilmalarda $\omega$ odatda katta bo'ladi. Masalan $\omega = 100$
+rad/s (~1000 ayl/min) bo'lsa, $\omega^2 = 10\,000$. Burchak tezlanishi
+esa kamdan-kam shunday kattalikka chiqadi.
+
+**Amaliy xulosa:** tez aylanuvchi detallarda to'liq tezlanish deyarli
+butunlay markazga yo'nalgan bo'ladi. Ishga tushirish va to'xtatish
+paytidagina $a_\tau$ sezilarli bo'ladi.
+
+Shu sababdan rotor va g'ildiraklar hisobida asosiy e'tibor markazdan
+qochma kuchlarga qaratiladi.
+
+</Chuqur>
 
 ## Namunaviy masala
 
-Val $\varphi = 2t^3 - 5t$ tenglama bo'yicha aylanadi ($\varphi$ radianda,
-$t$ sekundda). Radiusi $r = 0{,}2$ m bo'lgan g'ildirak chekkasidagi
-nuqta uchun $t = 2$ s dagi tezlik va tezlanishni toping.
+Val $\varphi = 2t^3 - 5t$ tenglama bo'yicha aylanadi ($\varphi$
+radianda, $t$ sekundda). Radiusi $r = 0{,}2$ m bo'lgan g'ildirak
+chekkasidagi nuqta uchun $t = 2$ s dagi tezlik va tezlanishni toping.
 
-**Burchak kattaliklar.**
+Natija:
 
 $$
-\omega = \dot{\varphi} = 6t^2 - 5, \qquad \varepsilon = \dot{\omega} = 12t
+v = 3{,}8 \ \text{m/s}, \qquad
+a_\tau = 4{,}8, \qquad
+a_n = 72{,}2, \qquad
+a \approx 72{,}4 \ \text{m/s}^2
+$$
+
+<Chiqarish nomi="Bosqichma-bosqich hisoblaymiz" qadamlar={4}>
+
+<Qadam nima="Burilish tenglamasini differensiallab burchak tezligi va tezlanishini topamiz.">
+
+$$
+\omega = \dot{\varphi} = 6t^2 - 5
+$$
+
+$$
+\varepsilon = \dot{\omega} = 12t
 $$
 
 $t = 2$ s da:
 
 $$
-\omega = 24 - 5 = 19 \ \text{rad/s}, \qquad
+\omega = 6 \cdot 4 - 5 = 19 \ \text{rad/s}, \qquad
 \varepsilon = 24 \ \text{rad/s}^2
 $$
 
-**Tezlik.**
+</Qadam>
+
+<Qadam nima="Nuqtaning tezligini topamiz.">
 
 $$
 v = \omega r = 19 \cdot 0{,}2 = 3{,}8 \ \text{m/s}
 $$
 
-**Tezlanish tashkil etuvchilari.**
+</Qadam>
+
+<Qadam nima="Tezlanish tashkil etuvchilarini hisoblaymiz.">
 
 $$
 a_\tau = \varepsilon r = 24 \cdot 0{,}2 = 4{,}8 \ \text{m/s}^2
@@ -222,38 +354,53 @@ $$
 a_n = \omega^2 r = 361 \cdot 0{,}2 = 72{,}2 \ \text{m/s}^2
 $$
 
+</Qadam>
+
+<Qadam nima="Tashkil etuvchilar perpendikulyar, demak Pifagor teoremasi bilan to'liq tezlanishni topamiz.">
+
 $$
-a = \sqrt{4{,}8^2 + 72{,}2^2} \approx 72{,}4 \ \text{m/s}^2
+a = \sqrt{4{,}8^2 + 72{,}2^2} = \sqrt{23 + 5213} \approx 72{,}4 \ \text{m/s}^2
 $$
+
+</Qadam>
+
+</Chiqarish>
 
 ### Natijalarning tahlili
 
 Normal tezlanish urinma tezlanishdan **15 baravar** katta chiqdi.
-Sabab: $a_n$ burchak tezligining **kvadratiga** proportsional, $a_\tau$
-esa burchak tezlanishiga chiziqli bog'langan.
+Sabab: $a_n$ burchak tezligining kvadratiga proportsional, $a_\tau$ esa
+burchak tezlanishiga chiziqli bog'langan.
 
-Amaliy xulosa: tez aylanuvchi detallarda to'liq tezlanish deyarli butunlay
-markazga yo'nalgan bo'ladi. Aynan shu tezlanish markazdan qochma
-kuchlarni keltirib chiqaradi va yuqori aylanishlarda detal parchalanishiga
-sabab bo'lishi mumkin.
+To'liq tezlanish deyarli butunlay normal tashkil etuvchiga teng
+(72,4 va 72,2 farqi 0,3 % dan kam). Amalda bunday hollarda $a_\tau$ ni
+umuman hisobga olmaslik ham mumkin.
+
+## Masala yechish tartibi
+
+1. **Harakat turi** aniqlanadi.
+2. Aylanma harakat uchun $\varphi(t)$ **tenglamasi** yoziladi.
+3. **Differensiallash** orqali $\omega$ va $\varepsilon$ topiladi.
+4. Nuqtaning **aylanish o'qigacha masofasi** $r$ aniqlanadi.
+5. **Tezlik va tezlanish** tashkil etuvchilari hisoblanadi.
 
 ## Amaliy tatbiqlar
 
-**Aylanma harakat uzatmalari.** Tishli g'ildiraklarda tegish
-nuqtasidagi tezlik ikkala g'ildirak uchun bir xil bo'ladi:
-$\omega_1 r_1 = \omega_2 r_2$. Shundan uzatish nisbati kelib chiqadi.
+**Tishli uzatma.** Tegish nuqtasidagi tezlik ikkala g'ildirak uchun bir
+xil: $\omega_1 r_1 = \omega_2 r_2$. Shundan uzatish nisbati kelib
+chiqadi.
 
-**Chambarak g'ildiragi kabinasi.** Kabina maxsus osma orqali biriktiriladi
-va u ilgarilanma harakat qiladi — pol doim gorizontal qoladi. Aks holda
+**Chambarak kabinasi.** Kabina maxsus osma orqali biriktiriladi va u
+ilgarilanma harakat qiladi — pol doim gorizontal qoladi. Aks holda
 yo'lovchilar ag'darilib ketardi.
 
-**Lift kabinasi.** To'g'ri chiziqli ilgarilanma harakat. Kabinaning
-barcha nuqtalari bir xil tezlik va tezlanishga ega, shuning uchun uni
-bitta nuqta bilan hisoblash mumkin.
+**Lift kabinasi.** To'g'ri chiziqli ilgarilanma harakat. Barcha
+nuqtalari bir xil tezlik va tezlanishga ega, shuning uchun uni bitta
+nuqta bilan hisoblash mumkin.
 
 ## Mustahkamlash mashqlari
 
-<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+<Reveal label="Mashqlarni ochish" note="4 ta mashq">
 
 <Exercise type="numeric" answer={2} tolerance={0.05} unit="m/s" label="1-mashq · nuqta tezligi">
 
@@ -264,8 +411,7 @@ aniqlang.
 </Question>
 
 <Hint>
-Aylanuvchi jism nuqtasining tezligi burchak tezligi va radius
-ko'paytmasiga teng.
+Tezlik burchak tezligi va radius ko'paytmasiga teng.
 </Hint>
 
 <Solution>
@@ -274,8 +420,6 @@ v = \omega r = 10 \cdot 0{,}2 = 2{,}0 \ \text{m/s}
 $$
 
 Tezlik radiusga perpendikulyar, ya'ni aylanaga urinma yo'nalgan.
-Radiusdan ikki baravar uzoq nuqtada tezlik ham ikki baravar katta
-bo'lardi.
 </Solution>
 
 </Exercise>
@@ -283,32 +427,55 @@ bo'lardi.
 <Exercise type="numeric" answer={20} tolerance={0.5} unit="m/s²" label="2-mashq · normal tezlanish">
 
 <Question>
-Xuddi shu holatda ($\omega = 10$ rad/s, $r = 0{,}2$ m) tekis aylanish
-uchun nuqtaning tezlanishini aniqlang.
+Xuddi shu holatda tekis aylanish uchun nuqtaning tezlanishini aniqlang.
 </Question>
 
 <Hint>
-Aylanish tekis, demak burchak tezlanishi nolga teng va urinma
-tezlanish yo'q.
+Aylanish tekis, demak burchak tezlanishi nolga teng.
 </Hint>
 
 <Solution>
-Aylanish tekis: $\varepsilon = 0$, demak $a_\tau = 0$.
-
-Normal tezlanish:
+$$
+\varepsilon = 0 \quad \Rightarrow \quad a_\tau = 0
+$$
 
 $$
 a_n = \omega^2 r = 100 \cdot 0{,}2 = 20{,}0 \ \text{m/s}^2
 $$
 
-To'liq tezlanish normal tashkil etuvchiga teng va aylanish o'qiga
-yo'nalgan. Diqqat qiling: tezlik 2 m/s bo'lsa ham, tezlanish 20 m/s² —
-tezlanish burchak tezligining kvadratiga bog'liq.
+Tezlik 2 m/s bo'lsa ham, tezlanish 20 m/s² — u burchak tezligining
+kvadratiga bog'liq.
 </Solution>
 
 </Exercise>
 
-<Exercise type="choice" label="3-mashq · harakat turi">
+<Exercise type="numeric" answer={104.7} tolerance={1} unit="rad/s" label="3-mashq · aylanish chastotasi">
+
+<Question>
+Dvigatel $n = 1000$ ayl/min chastota bilan aylanadi. Burchak tezligini
+rad/s da aniqlang.
+</Question>
+
+<Hint>
+Bir aylanish $2\pi$ radian, bir daqiqa 60 sekund.
+</Hint>
+
+<Solution>
+$$
+\omega = \frac{\pi n}{30} = \frac{3{,}1416 \cdot 1000}{30}
+\approx 104{,}7 \ \text{rad/s}
+$$
+
+Tekshirish: $1000$ ayl/min $= 16{,}67$ ayl/s, har biri $2\pi$ radian:
+
+$$
+16{,}67 \cdot 6{,}283 \approx 104{,}7 \ \text{rad/s}
+$$
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="4-mashq · harakat turi">
 
 <Question>
 Chambarak g'ildiragi kabinasining poli aylanish davomida doim
@@ -344,7 +511,46 @@ traektoriya to'g'ri chiziq bo'lishi shart emas.
 
 </Reveal>
 
-## Atamalar
+<Malumotnoma>
+
+<Tarif nomi="Ilgarilanma harakat" raqam="14.1">
+Jismning ixtiyoriy kesmasi o'z-o'ziga parallel qoladigan harakat.
+Traektoriya shakli ixtiyoriy.
+</Tarif>
+
+<Tarif nomi="Aylanma harakat" raqam="14.2">
+Jismning ikkita nuqtasi qo'zg'almas qoladigan harakat.
+</Tarif>
+
+**Ilgarilanma harakat:** barcha nuqtalarda
+$\overrightarrow{v}$ va $\overrightarrow{a}$ bir xil. Jismni bitta
+nuqta bilan almashtirish mumkin.
+
+**Aylanma harakat:**
+
+$$
+\omega = \dot{\varphi}, \qquad \varepsilon = \ddot{\varphi}, \qquad
+\omega = \frac{\pi n}{30}
+$$
+
+$$
+v = \omega r, \qquad
+a_\tau = \varepsilon r, \qquad
+a_n = \omega^2 r, \qquad
+a = r\sqrt{\varepsilon^2 + \omega^4}
+$$
+
+**Aylanish turlari:**
+
+| $\varepsilon$ | Aylanish |
+|---|---|
+| 0 | Tekis |
+| const | Tekis o'zgaruvchan |
+| $\omega$ bilan bir ishorada | Tezlanuvchan |
+| qarama-qarshi ishorada | Sekinlanuvchan |
+
+**Muhim:** tezlik radiusga chiziqli bog'liq, vektorlar uchlari bitta
+to'g'ri chiziqda yotadi.
 
 | O'zbekcha | Ruscha | Inglizcha |
 |---|---|---|
@@ -355,3 +561,5 @@ traektoriya to'g'ri chiziq bo'lishi shart emas.
 | Burchak tezligi | Угловая скорость | Angular velocity |
 | Burchak tezlanishi | Угловое ускорение | Angular acceleration |
 | Aylanish chastotasi | Частота вращения | Rotational speed |
+
+</Malumotnoma>

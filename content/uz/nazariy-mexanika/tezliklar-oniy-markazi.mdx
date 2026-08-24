@@ -1,10 +1,33 @@
 # Tekis shakl nuqtalarining tezligi. Tezliklarning oniy markazi
 
-Ilgarilanma va aylanma harakat sodda edi. Amalda esa jism ko'pincha bir
-vaqtda ham siljiydi, ham buriladi: g'ildirak, shatun, kran strelasi.
-Bunday harakat tekis-parallel deb ataladi.
+Avtomobil g'ildiragi sirpanmasdan dumalaydi. Markazining tezligi
+$v_C$.
+
+<Taxmin
+  savol="G'ildirakning eng yuqori nuqtasi qanday tezlik bilan harakatlanadi?"
+  variantlar="v_C ga teng — hamma nuqta bir xil | 2v_C — ikki baravar tez | v_C/2 — ikki baravar sekin"
+  togri={2}
+  izoh="Sirpanish yo'q, demak TEGISH nuqtasining tezligi nolga teng. Bu nuqta atrofida g'ildirak aylanayotgandek qaraladi: markaz undan R masofada, yuqori nuqta esa 2R masofada. Tezlik masofaga proportsional, demak yuqori nuqta ikki baravar tez."
+>
+
+<MechanismAnimator initial="tezlik" />
+
+</Taxmin>
+
+<Asos>
+
+Har bir lahzada tekis shaklda tezligi **nolga teng** bo'lgan nuqta
+mavjud — u **tezliklarning oniy markazi** deb ataladi.
+
+Shu markaz topilgach, murakkab vektor qo'shish o'rniga oddiy aylanma
+harakat formulasi ishlatiladi: $v = \omega \cdot Pr$.
+
+</Asos>
 
 ## Tekis-parallel harakat
+
+Ilgarilanma va aylanma harakat sodda edi. Amalda jism ko'pincha bir
+vaqtda ham siljiydi, ham buriladi: g'ildirak, shatun, kran strelasi.
 
 <Tarif nomi="Tekis-parallel harakat" raqam="15.1">
 
@@ -22,8 +45,7 @@ $$
 x_A = x_A(t), \qquad y_A = y_A(t), \qquad \varphi = \varphi(t)
 $$
 
-Bu yerda $A$ — ixtiyoriy tanlangan **qutb**, $\varphi$ — shaklning
-burilish burchagi.
+Bu yerda $A$ — ixtiyoriy tanlangan **qutb**.
 
 <Teorema nomi="Harakatning yoyilishi" raqam="15.1">
 
@@ -37,11 +59,12 @@ mumkin: qutb bilan birga **ilgarilanma** harakat va qutb atrofida
 
 Qutbni boshqa nuqtaga ko'chirsak, ilgarilanma tashkil etuvchi
 o'zgaradi, lekin burchak tezligi $\omega$ va burchak tezlanishi
-$\varepsilon$ **o'zgarmaydi**. Ular butun shakl uchun umumiy kattaliklar.
+$\varepsilon$ **o'zgarmaydi**. Ular butun shakl uchun umumiy
+kattaliklar.
 
 </Natija>
 
-## Tezliklarni taqsimlash teoremasi
+## Tezliklarni taqsimlash
 
 <Teorema nomi="Nuqta tezligi haqidagi teorema" raqam="15.2">
 
@@ -56,27 +79,36 @@ bu yerda $v_{BA} = \omega \cdot AB$ va u $AB$ kesmaga perpendikulyar.
 
 </Teorema>
 
-<Isbot>
+<IsbotBlok>
 
-Radius-vektorlarni bog'laymiz:
+**1.** Radius-vektorlarni bog'laymiz:
 
 $$
 \overrightarrow{r_B} = \overrightarrow{r_A} + \overrightarrow{AB}
 $$
 
-Vaqt bo'yicha differensiallaymiz:
+**2.** Vaqt bo'yicha differensiallaymiz:
 
 $$
 \overrightarrow{v_B} = \overrightarrow{v_A}
 + \frac{d\overrightarrow{AB}}{dt}
 $$
 
-$\overrightarrow{AB}$ vektorning moduli o'zgarmas (qattiq jism), faqat
-yo'nalishi buriladi. Shuning uchun uning hosilasi shu vektorga
-perpendikulyar va moduli $\omega \cdot AB$ ga teng — bu $B$ nuqtaning
-$A$ atrofidagi aylanish tezligi.
+**3.** $\overrightarrow{AB}$ vektorning **moduli o'zgarmas** — bu
+qattiq jism xossasi. Faqat yo'nalishi buriladi.
 
-</Isbot>
+**4.** 12-mavzuda isbotlangan edi: o'zgarmas modulli vektorning
+hosilasi unga **perpendikulyar** bo'ladi. Uning moduli esa aylanish
+tezligiga teng:
+
+$$
+\left| \frac{d\overrightarrow{AB}}{dt} \right| = \omega \cdot AB
+$$
+
+**5.** Demak ikkinchi had — $B$ nuqtaning $A$ atrofidagi aylanish
+tezligi.
+
+</IsbotBlok>
 
 <Natija nomi="Proyeksiyalar teoremasi">
 
@@ -92,9 +124,8 @@ zid.
 
 </Natija>
 
-Bu natija masala yechishning eng tez usullaridan biri: agar bir
-nuqtaning tezligi va ikkinchisining yo'nalishi ma'lum bo'lsa, modulni
-darhol topish mumkin.
+Bu masala yechishning eng tez usullaridan biri: bir nuqtaning tezligi va
+ikkinchisining yo'nalishi ma'lum bo'lsa, modulni darhol topish mumkin.
 
 ## Tezliklarning oniy markazi
 
@@ -125,9 +156,6 @@ Tezlik vektori $PB$ kesmaga perpendikulyar bo'ladi.
 
 </Natija>
 
-Bu usulning afzalligi shundaki, murakkab vektor qo'shish o'rniga oddiy
-aylanma harakat formulasi ishlatiladi.
-
 ### Oniy markazni topish usullari
 
 | Berilgan | Oniy markaz |
@@ -137,27 +165,62 @@ aylanma harakat formulasi ishlatiladi.
 | Ikki tezlik parallel va $AB$ ga perpendikulyar | Vektor uchlarini tutashtiruvchi chiziqda |
 | Ikki tezlik teng va parallel | Cheksizlikda, $\omega = 0$ |
 
-<Eslatma>
+<Xato fikr="Oniy markaz — jismning qat'iy nuqtasi">
+
 Oniy markaz **har lahzada o'z joyini o'zgartiradi**. U jismning
-qat'iy nuqtasi emas va uning tezlanishi nolga teng bo'lishi shart emas.
-Bu keyingi mavzuda muhim bo'ladi.
-</Eslatma>
+belgilangan nuqtasi emas.
 
-Quyidagi chizmada krivoship-polzun mexanizmi keltirilgan. Krivoshipni
-burang va oniy markaz qanday siljishini kuzating.
+Chizmada krivoshipni burang: $P$ nuqta butun ekran bo'ylab siljiydi va
+o'lik nuqtalarda umuman cheksizlikka ketadi.
 
-<MechanismAnimator initial="tezlik" />
+Dumalayotgan g'ildirakda ham shunday: har lahzada **boshqa** obod
+nuqtasi sirtga tegadi va o'sha nuqta oniy markaz bo'ladi.
 
-## Masala yechish tartibi
+**Yana bir muhim jihat:** oniy markazning **tezlanishi nolga teng
+emas**. U faqat tezlik uchun markaz. Bu 16-mavzuda hal qiluvchi
+bo'ladi.
 
-1. Qaysi nuqtalarning tezliklari yoki yo'nalishlari ma'lumligi
-   aniqlanadi.
-2. Ikkita nuqtadagi tezlikka perpendikulyar chiziqlar o'tkaziladi;
-   ularning kesishmasi oniy markaz bo'ladi.
-3. Burchak tezligi topiladi: $\omega = v_A / PA$.
-4. Qolgan nuqtalarning tezliklari $v = \omega \cdot Pr$ formulasi bilan
-   hisoblanadi.
-5. Tezlik vektorlari mos radiuslarga perpendikulyar qo'yiladi.
+</Xato>
+
+<Tekshiruv
+  savol="Tekis shaklning A nuqtasining tezligi 2 m/s. Oniy markaz P undan 0,5 m masofada. Burchak tezligi qancha?"
+  variantlar="1 rad/s | 4 rad/s | 2,5 rad/s"
+  togri={2}
+>
+
+Oniy markaz atrofida shakl aylanma harakat qilayotgandek qaraladi:
+
+$$
+v_A = \omega \cdot PA
+\quad \Rightarrow \quad
+\omega = \frac{v_A}{PA} = \frac{2}{0{,}5} = 4 \ \text{rad/s}
+$$
+
+Endi shaklning istalgan nuqtasining tezligini topish mumkin — faqat
+uning oniy markazdan masofasini bilish kifoya.
+
+</Tekshiruv>
+
+<Chuqur sarlavha="Nima uchun o'lik nuqtada oniy markaz yo'qoladi" hajm="qisqa">
+
+Krivoship-polzun mexanizmida $\varphi = 0°$ yoki $180°$ bo'lganda
+shatunning tezliklar oniy markazi cheksizlikka ketadi.
+
+**Nima uchun.** Oniy markaz ikkita perpendikulyarning kesishmasi
+sifatida topiladi. O'lik nuqtada $A$ va $B$ nuqtalarning tezliklari
+**parallel** bo'lib qoladi, demak ularga o'tkazilgan perpendikulyarlar
+ham parallel — ular kesishmaydi.
+
+**Fizik ma'nosi.** Parallel perpendikulyarlar $\omega_{AB} = 0$
+ekanini bildiradi. Shu lahzada shatun **ilgarilanma** harakat qiladi:
+uning barcha nuqtalari bir xil tezlikka ega.
+
+Bu tasodifiy holat emas. Dvigatelda o'lik nuqtalar porshenning
+yo'nalish o'zgartiradigan joyi bo'lib, ular hisobda alohida ko'riladi.
+
+Chizmada 0° va 180° tugmalarini bosib tekshiring.
+
+</Chuqur>
 
 ## Namunaviy masala
 
@@ -165,48 +228,89 @@ Radiusi $R$ bo'lgan g'ildirak gorizontal sirtda sirpanmasdan dumalaydi.
 Markazining tezligi $v_C$. G'ildirakning yuqori va tegish nuqtalarining
 tezliklarini toping.
 
-**Oniy markaz.** Sirpanish yo'q, demak tegish nuqtasi $P$ da tezlik
-nolga teng — bu aynan oniy markaz.
-
-**Burchak tezligi.** Markaz $C$ oniy markazdan $R$ masofada:
+Natija:
 
 $$
+v_{\text{yuqori}} = 2 v_C, \qquad v_P = 0
+$$
+
+<Chiqarish nomi="Oniy markaz orqali yechamiz" qadamlar={3}>
+
+<Qadam nima="Oniy markazni aniqlaymiz. Sirpanish yo'q — bu shartning matematik ma'nosi nima?">
+
+Sirpanmaslik sharti tegish nuqtasining sirtga nisbatan tezligi nolga
+teng ekanini bildiradi:
+
+$$
+v_P = 0
+$$
+
+Bu esa tezliklar oniy markazining ta'rifi. Demak $P$ — oniy markaz.
+
+</Qadam>
+
+<Qadam nima="Burchak tezligini topamiz. Markaz C oniy markazdan R masofada joylashgan.">
+
+$$
+v_C = \omega \cdot R
+\quad \Rightarrow \quad
 \omega = \frac{v_C}{R}
 $$
 
-**Yuqori nuqta.** U oniy markazdan $2R$ masofada joylashgan:
+</Qadam>
+
+<Qadam nima="Yuqori nuqtaning tezligini topamiz. U oniy markazdan 2R masofada.">
 
 $$
-v_{\text{yuqori}} = \omega \cdot 2R = \frac{v_C}{R} \cdot 2R = 2 v_C
+v_{\text{yuqori}} = \omega \cdot 2R
+= \frac{v_C}{R} \cdot 2R = 2 v_C
 $$
 
-**Tegish nuqtasi.**
+</Qadam>
 
-$$
-v_P = \omega \cdot 0 = 0
-$$
+</Chiqarish>
 
 ### Natijalarning tahlili
 
 G'ildirakning yuqori nuqtasi markazdan **ikki baravar tez**
-harakatlanadi, tegish nuqtasi esa umuman qimirlamaydi. Bu kutilmagan
-natijadek tuyuladi, lekin uni kuzatish oson: harakatlanayotgan
-avtomobil g'ildiragining yuqori qismi rasmda ko'proq xiralashgan
-bo'ladi.
+harakatlanadi, tegish nuqtasi esa umuman qimirlamaydi.
+
+Bu kutilmagan natijadek tuyuladi, lekin uni kuzatish oson:
+harakatlanayotgan avtomobil g'ildiragining yuqori qismi rasmda ko'proq
+xiralashgan bo'ladi.
+
+Tezliklar taqsimoti chiziqli:
+
+| Nuqta | $P$ dan masofa | Tezlik |
+|---|---|---|
+| Tegish nuqtasi | 0 | 0 |
+| Markaz | $R$ | $v_C$ |
+| Yon nuqtalar | $R\sqrt{2}$ | $1{,}41 v_C$ |
+| Yuqori nuqta | $2R$ | $2 v_C$ |
 
 Tegish nuqtasining tezligi nolga teng bo'lishi sirpanmaslikning
 matematik ifodasi. Aynan shu sababdan g'ildirak sirt bilan ishqalanmaydi
 va energiya isrof bo'lmaydi.
 
+## Masala yechish tartibi
+
+1. Qaysi nuqtalarning **tezliklari yoki yo'nalishlari** ma'lumligi
+   aniqlanadi.
+2. Ikkita nuqtadagi tezlikka **perpendikulyar chiziqlar** o'tkaziladi;
+   ularning kesishmasi oniy markaz.
+3. **Burchak tezligi** topiladi: $\omega = v_A / PA$.
+4. Qolgan nuqtalarning tezliklari $v = \omega \cdot Pr$ formulasi bilan
+   hisoblanadi.
+5. Tezlik vektorlari mos radiuslarga **perpendikulyar** qo'yiladi.
+
 ## Amaliy tatbiqlar
 
-**Avtomobil g'ildiragi.** Sirpanmasdan dumalash sharti $v_C = \omega R$
-tormozlanish va tezlanishda buziladi. ABS tizimi aynan shu holatni
-kuzatib turadi.
+**Avtomobil g'ildiragi.** Sirpanmasdan dumalash sharti
+$v_C = \omega R$ tormozlanish va tezlanishda buziladi. ABS tizimi aynan
+shu holatni kuzatib turadi.
 
 **Shatun mexanizmi.** Dvigatelda shatunning burchak tezligi doim
-o'zgarib turadi. O'lik nuqtalarda u nolga aylanadi — shu lahzada shatun
-ilgarilanma harakat qiladi.
+o'zgarib turadi. O'lik nuqtalarda u nolga aylanadi.
 
 **Sayyorali reduktor.** Sayyora g'ildiraklarining oniy markazi quyosh
 g'ildiragi bilan tegish nuqtasida bo'ladi. Uzatish nisbati aynan shu
@@ -214,7 +318,7 @@ geometriyadan kelib chiqadi.
 
 ## Mustahkamlash mashqlari
 
-<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+<Reveal label="Mashqlarni ochish" note="4 ta mashq">
 
 <Exercise type="numeric" answer={10} tolerance={0.2} unit="m/s" label="1-mashq · dumalayotgan g'ildirak">
 
@@ -224,13 +328,10 @@ G'ildirakning eng yuqori nuqtasining tezligini aniqlang.
 </Question>
 
 <Hint>
-Sirpanish yo'q, demak oniy markaz tegish nuqtasida. Yuqori nuqta undan
-qanday masofada joylashgan?
+Oniy markaz tegish nuqtasida. Yuqori nuqta undan qanday masofada?
 </Hint>
 
 <Solution>
-Oniy markaz tegish nuqtasi $P$ da. Markaz $C$ undan $R$ masofada:
-
 $$
 \omega = \frac{v_C}{R} = \frac{5}{R}
 $$
@@ -238,10 +339,8 @@ $$
 Yuqori nuqta oniy markazdan $2R$ masofada:
 
 $$
-v = \omega \cdot 2R = \frac{5}{R} \cdot 2R = 10{,}0 \ \text{m/s}
+v = \omega \cdot 2R = 10{,}0 \ \text{m/s}
 $$
-
-G'ildirakning yuqori nuqtasi markazdan ikki baravar tez harakatlanadi.
 </Solution>
 
 </Exercise>
@@ -259,21 +358,45 @@ Oniy markaz atrofida shakl aylanma harakat qilayotgandek qaraladi.
 </Hint>
 
 <Solution>
-Oniy markaz atrofida aylanish formulasidan:
-
 $$
-v_A = \omega \cdot PA
-\quad \Rightarrow \quad
 \omega = \frac{v_A}{PA} = \frac{2}{0{,}5} = 4{,}0 \ \text{rad/s}
 $$
-
-Endi shaklning istalgan nuqtasining tezligini topish mumkin — faqat
-uning oniy markazdan masofasini bilish kifoya.
 </Solution>
 
 </Exercise>
 
-<Exercise type="choice" label="3-mashq · oniy markazning o'rni">
+<Exercise type="numeric" answer={7.07} tolerance={0.2} unit="m/s" label="3-mashq · yon nuqta">
+
+<Question>
+Sirpanmasdan dumalayotgan g'ildirak markazining tezligi $v_C = 5$ m/s.
+G'ildirakning **yon** nuqtasining (markaz bilan bir balandlikda)
+tezligini aniqlang.
+</Question>
+
+<Hint>
+Yon nuqtadan oniy markazgacha bo'lgan masofani Pifagor teoremasi bilan
+toping.
+</Hint>
+
+<Solution>
+Oniy markaz tegish nuqtasida. Yon nuqta undan gorizontal $R$ va
+vertikal $R$ masofada:
+
+$$
+Pr = \sqrt{R^2 + R^2} = R\sqrt{2}
+$$
+
+$$
+v = \omega \cdot R\sqrt{2} = \frac{5}{R} \cdot R\sqrt{2}
+= 5\sqrt{2} \approx 7{,}07 \ \text{m/s}
+$$
+
+Tezlik markaznikidan $\sqrt{2} \approx 1{,}41$ baravar katta.
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="4-mashq · oniy markazning o'rni">
 
 <Question>
 Sirpanmasdan dumalayotgan g'ildirakning tezliklar oniy markazi qayerda
@@ -303,25 +426,59 @@ $$
 Bu esa tezliklar oniy markazining ta'rifi.
 
 Shu asosda qolgan nuqtalarning tezliklari topiladi: har biri oniy
-markazdan masofaga proportsional. Markaz uchun $R$, yuqori nuqta uchun
-$2R$, demak tezliklar nisbati $1:2$.
+markazdan masofaga proportsional.
 
 Diqqat qiling: tegish nuqtasining **tezlanishi** nolga teng emas — u
-markazga yo'nalgan va $\omega^2 R$ ga teng. Bu keyingi mavzuda
-ko'riladi.
+markazga yo'nalgan va $\omega^2 R$ ga teng. Bu 16-mavzuda ko'riladi.
 </Solution>
 
 </Exercise>
 
 </Reveal>
 
-## Atamalar
+<Malumotnoma>
+
+<Tarif nomi="Tekis-parallel harakat" raqam="15.1">
+Barcha nuqtalar qo'zg'almas tekislikka parallel tekisliklarda
+harakatlanadi.
+</Tarif>
+
+<Tarif nomi="Tezliklarning oniy markazi" raqam="15.2">
+Berilgan lahzada tezligi nolga teng bo'lgan nuqta.
+</Tarif>
+
+**Tezliklar teoremasi:**
+
+$$
+\overrightarrow{v_B} = \overrightarrow{v_A} + \overrightarrow{v_{BA}},
+\qquad v_{BA} = \omega \cdot AB
+$$
+
+**Oniy markaz orqali:**
+
+$$
+v_B = \omega \cdot PB
+$$
+
+**Proyeksiyalar teoremasi:** $v_A \cos\alpha = v_B \cos\beta$
+
+**Oniy markazni topish:**
+
+| Berilgan | Markaz |
+|---|---|
+| Ikki tezlik yo'nalishi | Perpendikulyarlar kesishmasi |
+| Sirpanmasdan dumalash | Tegish nuqtasida |
+| Ikki tezlik teng va parallel | Cheksizlikda, $\omega = 0$ |
+
+**Muhim:** oniy markaz har lahzada joyini o'zgartiradi, va uning
+**tezlanishi nolga teng emas**.
 
 | O'zbekcha | Ruscha | Inglizcha |
 |---|---|---|
 | Tekis-parallel harakat | Плоскопараллельное движение | Plane motion |
-| Tekis shakl | Плоская фигура | Plane figure |
-| Qutb | Полюс | Pole, reference point |
+| Qutb | Полюс | Pole |
 | Tezliklarning oniy markazi | Мгновенный центр скоростей | Instantaneous centre of velocity |
 | Proyeksiyalar teoremasi | Теорема о проекциях скоростей | Projection theorem |
 | Sirpanmasdan dumalash | Качение без скольжения | Rolling without slipping |
+
+</Malumotnoma>

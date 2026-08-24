@@ -74,24 +74,6 @@ export const subjects: Subject[] = [
         prerequisites: ["boglanishlar-va-reaksiyalar"],
       },
       {
-        slug: "kesishuvchi-kuchlar-muvozanati-v2",
-        title: {
-          uz: "TM-02 — yangi variant (solishtirish uchun)",
-          ru: "TM-02 — новый вариант",
-          en: "TM-02 — new version",
-        },
-        published: true,
-      },
-      {
-        slug: "kesishuvchi-kuchlar-muvozanati-v3",
-        title: {
-          uz: "TM-02 — yangi variant (solishtirish uchun)",
-          ru: "TM-02 — новый вариант",
-          en: "TM-02 — new version",
-        },
-        published: true,
-      },
-      {
         slug: "kuch-momenti",
         title: {
           uz: "Kuchning nuqtaga va o'qqa nisbatan momenti",
@@ -143,7 +125,7 @@ export const subjects: Subject[] = [
           ru: "Центр параллельных сил; центр тяжести",
           en: "Centre of parallel forces; centre of gravity",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "sirpanishdagi-ishqalanish",
@@ -152,7 +134,7 @@ export const subjects: Subject[] = [
           ru: "Трение скольжения; закон Кулона",
           en: "Sliding friction; Coulomb's law",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "fermalar-hisobi",
@@ -161,7 +143,7 @@ export const subjects: Subject[] = [
           ru: "Расчёт ферм: методы вырезания узлов и Риттера",
           en: "Analysis of trusses: method of joints and Ritter's method",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "nuqta-kinematikasi",
@@ -170,7 +152,7 @@ export const subjects: Subject[] = [
           ru: "Кинематика точки; способы задания движения; траектория",
           en: "Kinematics of a particle; methods of describing motion; trajectory",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "tezlik-va-tezlanish",
@@ -179,7 +161,7 @@ export const subjects: Subject[] = [
           ru: "Скорость и ускорение материальной точки",
           en: "Velocity and acceleration of a particle",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "egri-chiziqli-koordinatalar",
@@ -188,7 +170,7 @@ export const subjects: Subject[] = [
           ru: "Скорость и ускорение в криволинейных координатах",
           en: "Velocity and acceleration in curvilinear coordinates",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "qattiq-jism-kinematikasi",
@@ -197,7 +179,7 @@ export const subjects: Subject[] = [
           ru: "Кинематика твёрдого тела; поступательное и вращательное движение",
           en: "Kinematics of a rigid body; translation and rotation",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "tezliklar-oniy-markazi",
@@ -206,7 +188,7 @@ export const subjects: Subject[] = [
           ru: "Скорости точек плоской фигуры; мгновенный центр скоростей",
           en: "Velocities in plane motion; instantaneous centre of velocity",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "tezlanishlar-oniy-markazi",
@@ -215,7 +197,7 @@ export const subjects: Subject[] = [
           ru: "Ускорения точек плоской фигуры; мгновенный центр ускорений",
           en: "Accelerations in plane motion; instantaneous centre of acceleration",
         },
-        published: false,
+        published: true,
       },
       {
         slug: "qozgalmas-nuqta-atrofida-harakat",
@@ -224,7 +206,7 @@ export const subjects: Subject[] = [
           ru: "Движение твёрдого тела вокруг неподвижной точки; ускорение Кориолиса",
           en: "Motion of a rigid body about a fixed point; Coriolis acceleration",
         },
-        published: false,
+        published: true,
       },
     ],
   },

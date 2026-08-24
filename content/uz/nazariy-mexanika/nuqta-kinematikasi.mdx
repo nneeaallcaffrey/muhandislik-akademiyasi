@@ -1,11 +1,34 @@
 # Nuqta kinematikasi. Harakatning berilish usullari. Traektoriya
 
-Statikada jismlar harakatsiz edi va biz kuchlar muvozanatini
-o'rgandik. Kinematika esa harakatning **geometriyasini** o'rganadi:
-jism qayerda, qanday tez va qaysi yo'nalishda harakat qiladi. Bunda
-harakatning sabablari — kuchlar — hisobga olinmaydi.
+Tekis uchayotgan samolyotdan yuk tashlandi.
+
+<Taxmin
+  savol="Uchuvchi va yerdagi kuzatuvchi yukning traektoriyasini qanday ko'radi?"
+  variantlar="Ikkalasi ham vertikal chiziq | Ikkalasi ham parabola | Uchuvchi vertikal chiziq, yerdagi kuzatuvchi parabola"
+  togri={3}
+  izoh="Traektoriya sanoq sistemasiga bog'liq. Yuk tashlangan lahzada samolyotning gorizontal tezligini saqlaydi: uchuvchi uchun bu tezlik nolga teng, yerdagi kuzatuvchi uchun esa yo'q. Chizmada turli harakat turlarining traektoriyasini ko'ring."
+>
+
+<MotionDiagram initial="parabola" />
+
+</Taxmin>
+
+<Asos>
+
+Harakat har doim **nisbiy**: traektoriya ham, tezlik ham, tezlanish ham
+qaysi sanoq sistemasida kuzatilayotganiga bog'liq.
+
+Shuning uchun har bir masalada sanoq sistemasi aniq ko'rsatiladi —
+bu shartning ajralmas qismi.
+
+</Asos>
 
 ## Asosiy tushunchalar
+
+Statikada jismlar harakatsiz edi. Kinematika esa harakatning
+**geometriyasini** o'rganadi: jism qayerda, qanday tez va qaysi
+yo'nalishda harakatlanadi. Harakatning sabablari — kuchlar — bu yerda
+hisobga olinmaydi.
 
 <Tarif nomi="Moddiy nuqta" raqam="11.1">
 
@@ -25,13 +48,6 @@ hamda vaqt hisoblagichi birgalikda **sanoq sistemasi** deb ataladi.
 
 </Tarif>
 
-<Eslatma>
-Harakat har doim **nisbiy**: u qaysi sanoq sistemasida kuzatilayotganiga
-bog'liq. Vagonda o'tirgan yo'lovchi vagonga nisbatan tinch holatda,
-perronga nisbatan esa harakatda bo'ladi. Shu sababdan har bir masalada
-sanoq sistemasi aniq ko'rsatiladi.
-</Eslatma>
-
 <Tarif nomi="Traektoriya" raqam="11.3">
 
 Harakatlanuvchi nuqta fazoda chizadigan chiziq **traektoriya** deb
@@ -40,9 +56,25 @@ ataladi. Traektoriya shakliga qarab harakat **to'g'ri chiziqli** va
 
 </Tarif>
 
-Traektoriya ham sanoq sistemasiga bog'liq. Uchayotgan samolyotdan
-tashlangan yuk uchuvchi uchun vertikal chiziq bo'ylab, yerdagi
-kuzatuvchi uchun esa parabola bo'ylab tushadi.
+<Xato fikr="Traektoriya jismning o'zgarmas xossasi">
+
+Traektoriya sanoq sistemasiga bog'liq va uni jismning xossasi deb
+qarash mumkin emas.
+
+Klassik misol: g'ildirak obodining nuqtasi.
+
+- **G'ildirak markazi bilan bog'langan** sanoq sistemasida u aylana
+  chizadi;
+- **Yer bilan bog'langan** sistemada esa u **sikloida** — cho'zilgan
+  yoy chizadi.
+
+Ikkala tavsif ham to'g'ri. Ular bir-biriga zid emas, chunki turli
+sistemalarda olingan.
+
+Amaliy oqibati: masala shartida sanoq sistemasi ko'rsatilmagan bo'lsa,
+savol to'liq qo'yilmagan hisoblanadi.
+
+</Xato>
 
 ## Harakatni berish usullari
 
@@ -58,7 +90,7 @@ $$
 \overrightarrow{r} = \overrightarrow{r}(t)
 $$
 
-Bu usul nazariy mulohazalar uchun eng qulay, chunki formulalar ixcham
+Bu usul nazariy mulohazalar uchun eng qulay — formulalar ixcham
 chiqadi.
 
 ### Koordinata usuli
@@ -70,8 +102,8 @@ x = x(t), \qquad y = y(t), \qquad z = z(t)
 $$
 
 Bu tenglamalar **harakat tenglamalari** deb ataladi. Ular
-traektoriyaning parametrik tenglamalari bo'lib xizmat qiladi:
-$t$ ni yo'qotsak, traektoriya tenglamasi hosil bo'ladi.
+traektoriyaning parametrik tenglamalari bo'lib xizmat qiladi: $t$ ni
+yo'qotsak, traektoriya tenglamasi hosil bo'ladi.
 
 ### Tabiiy usul
 
@@ -86,42 +118,77 @@ $$
 Bu usul poyezd, lift, konveyer kabi traektoriyasi qat'iy belgilangan
 harakatlarni tavsiflashda qulay.
 
-<Eslatma>
-Yoy koordinatasi $s$ va **bosib o'tilgan yo'l** har xil kattaliklar.
-Nuqta ortga qaytsa, yo'l o'sishda davom etadi, $s$ esa kamayadi.
-</Eslatma>
+<Xato fikr="Yoy koordinatasi — bu bosib o'tilgan yo'l">
 
-## Traektoriya tenglamasini topish
+Bu ikkalasi har xil kattalik.
 
-Harakat tenglamalaridan traektoriya tenglamasini olish uchun vaqtni
-yo'qotish kerak.
+**Yoy koordinatasi** $s$ — nuqtaning traektoriyadagi **holati**. U
+manfiy ham bo'lishi mumkin va nuqta ortga qaytsa **kamayadi**.
 
-**Misol.** Harakat tenglamalari berilgan:
+**Bosib o'tilgan yo'l** — nuqta o'tgan masofaning to'liq uzunligi. U
+hech qachon kamaymaydi.
 
-$$
-x = 2t, \qquad y = 4t - t^2
-$$
+Misol: nuqta $s = 0$ dan $s = 5$ m gacha bordi, keyin $s = 2$ m ga
+qaytdi.
 
-Birinchi tenglamadan $t = x/2$. Uni ikkinchisiga qo'yamiz:
+- Yoy koordinatasi: $s = 2$ m
+- Bosib o'tilgan yo'l: $5 + 3 = 8$ m
+
+Ular faqat bir yo'nalishdagi harakatda ustma-ust tushadi.
+
+</Xato>
+
+<Tekshiruv
+  savol="Harakat tenglamalari: x = 2t, y = 4t − t². Traektoriya qanday chiziq?"
+  variantlar="To'g'ri chiziq | Parabola | Aylana"
+  togri={2}
+>
+
+Birinchi tenglamadan vaqtni ifodalaymiz: $t = x/2$.
+
+Uni ikkinchisiga qo'yamiz:
 
 $$
 y = 4 \cdot \frac{x}{2} - \left(\frac{x}{2}\right)^2 = 2x - \frac{x^2}{4}
 $$
 
-Traektoriya — parabola. Diqqat qiling: traektoriya tenglamasi vaqtni
-o'z ichiga olmaydi, ya'ni u faqat **geometriyani** beradi, harakat
-qanday tez sodir bo'lishini emas.
+$x$ ning ikkinchi darajasi bor, demak bu **parabola**.
 
-<MotionDiagram initial="parabola" />
+Diqqat qiling: traektoriya tenglamasi vaqtni o'z ichiga olmaydi. U faqat
+**geometriyani** beradi, harakat qanday tez sodir bo'lishini emas.
 
-## Masala yechish tartibi
+</Tekshiruv>
 
-1. Sanoq sistemasi tanlanadi va chizmada ko'rsatiladi.
-2. Harakatni berish usuli aniqlanadi.
-3. Traektoriya tenglamasi topiladi — vaqt yo'qotiladi.
-4. Traektoriyaning haqiqiy qismi ajratiladi: harakat tenglamalari
-   ko'pincha egri chiziqning faqat bir qismini qamraydi.
-5. Boshlang'ich holat belgilanadi: $t = 0$ dagi koordinatalar.
+## Traektoriya tenglamasini topish
+
+Harakat tenglamalaridan traektoriya tenglamasini olish uchun vaqtni
+yo'qotish kerak. Usul har safar boshqacha bo'ladi.
+
+| Tenglamalar turi | Vaqtni yo'qotish usuli |
+|---|---|
+| Chiziqli | Bittasidan $t$ ni ifodalab, ikkinchisiga qo'yish |
+| Trigonometrik | Kvadratga ko'tarib qo'shish, ayniyatni qo'llash |
+| Aralash | Logarifm yoki ildiz orqali |
+
+<Chuqur sarlavha="Traektoriyaning haqiqiy qismi" hajm="qisqa">
+
+Traektoriya tenglamasi ko'pincha egri chiziqning **butun** shaklini
+beradi, harakat esa uning faqat bir qismida sodir bo'ladi.
+
+Misol: $x = 3\cos\dfrac{\pi t}{6}$, $y = 3\sin\dfrac{\pi t}{6}$.
+
+Traektoriya tenglamasi $x^2 + y^2 = 9$ — bu to'liq aylana. Agar harakat
+$t \in [0; 3]$ oralig'ida ko'rilsa, nuqta faqat **chorak aylana**
+bo'ylab harakatlanadi.
+
+Shuning uchun traektoriyani topgandan keyin har doim uning **haqiqiy
+qismini** ajratish kerak: $t$ ning boshlang'ich va oxirgi qiymatlarini
+qo'yib, chegaralarni topish.
+
+Bu xato masala yechishda tez-tez uchraydi va javobning mantiqsiz
+chiqishiga olib keladi.
+
+</Chuqur>
 
 ## Namunaviy masala
 
@@ -131,23 +198,50 @@ $$
 x = 3\cos\frac{\pi t}{6}, \qquad y = 3\sin\frac{\pi t}{6}
 $$
 
-Traektoriyani aniqlang va harakatning davrini toping.
+Traektoriyani aniqlang va harakat davrini toping.
 
-**Traektoriya.** Ikkala tenglamani kvadratga ko'taramiz va qo'shamiz:
+Natija: traektoriya — radiusi $R = 3$ bo'lgan aylana, davri $T = 12$ s.
 
-$$
-x^2 + y^2 = 9\cos^2\frac{\pi t}{6} + 9\sin^2\frac{\pi t}{6} = 9
-$$
+<Chiqarish nomi="Vaqtni yo'qotamiz" qadamlar={3}>
 
-Trigonometrik ayniyatga ko'ra vaqt yo'qoldi. Traektoriya — markazi
-koordinata boshida bo'lgan, radiusi $R = 3$ ga teng **aylana**.
-
-**Davr.** Argument $2\pi$ ga o'zgarganda nuqta boshlang'ich holatga
-qaytadi:
+<Qadam nima="Bu yerda oddiy o'rniga qo'yish ishlamaydi — trigonometrik funksiyadan t ni ajratish noqulay. Buning o'rniga ayniyatdan foydalanamiz. Ikkala tenglamani kvadratga ko'taramiz.">
 
 $$
-\frac{\pi T}{6} = 2\pi \quad \Rightarrow \quad T = 12 \ \text{s}
+x^2 = 9\cos^2\frac{\pi t}{6}, \qquad y^2 = 9\sin^2\frac{\pi t}{6}
 $$
+
+</Qadam>
+
+<Qadam nima="Qo'shamiz va asosiy trigonometrik ayniyatni qo'llaymiz.">
+
+$$
+x^2 + y^2 = 9\left(\cos^2\frac{\pi t}{6} + \sin^2\frac{\pi t}{6}\right)
+$$
+
+Ayniyat: $\cos^2\varphi + \sin^2\varphi = 1$, demak:
+
+$$
+x^2 + y^2 = 9
+$$
+
+Vaqt yo'qoldi. Bu markazi koordinata boshida, radiusi $R = 3$ bo'lgan
+**aylana**.
+
+</Qadam>
+
+<Qadam nima="Davrni topamiz. Nuqta boshlang'ich holatga qaytishi uchun argument 2π ga o'zgarishi kerak.">
+
+$$
+\frac{\pi T}{6} = 2\pi
+$$
+
+$$
+T = \frac{6 \cdot 2\pi}{\pi} = 12 \ \text{s}
+$$
+
+</Qadam>
+
+</Chiqarish>
 
 ### Natijalarning tahlili
 
@@ -156,8 +250,16 @@ qanday tez harakatlanishi haqida hech narsa aytmadi. Bu ma'lumot faqat
 harakat tenglamalarida saqlangan.
 
 Aynan shu sababdan traektoriya va harakat tenglamalari o'zaro
-almashtirilmaydi: **bitta traektoriya bo'ylab cheksiz ko'p turli
-harakat sodir bo'lishi mumkin.**
+almashtirilmaydi: **bitta traektoriya bo'ylab cheksiz ko'p turli harakat
+sodir bo'lishi mumkin.**
+
+## Masala yechish tartibi
+
+1. **Sanoq sistemasi** tanlanadi va chizmada ko'rsatiladi.
+2. **Harakatni berish usuli** aniqlanadi.
+3. **Traektoriya tenglamasi** topiladi — vaqt yo'qotiladi.
+4. **Traektoriyaning haqiqiy qismi** ajratiladi.
+5. **Boshlang'ich holat** belgilanadi: $t = 0$ dagi koordinatalar.
 
 ## Amaliy tatbiqlar
 
@@ -169,15 +271,14 @@ alohida harakat tenglamalari yoziladi.
 undagi holati esa vaqtga bog'liq. Aloqa seansini rejalashtirish uchun
 ikkalasi ham kerak.
 
-**Stanok yo'li.** CNC dastgohida kesuvchi asbob traektoriyasi dastur
-bilan beriladi. Ishlov sifati traektoriyaga ham, undagi tezlik
-taqsimotiga ham bog'liq.
+**CNC dastgoh.** Kesuvchi asbob traektoriyasi dastur bilan beriladi.
+Ishlov sifati traektoriyaga ham, undagi tezlik taqsimotiga ham bog'liq.
 
 ## Mustahkamlash mashqlari
 
-<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+<Reveal label="Mashqlarni ochish" note="4 ta mashq">
 
-<Exercise type="numeric" answer={5} tolerance={0.1} unit="m" label="1-mashq · traektoriya">
+<Exercise type="numeric" answer={5} tolerance={0.1} unit="m" label="1-mashq · radius-vektor">
 
 <Question>
 Nuqtaning harakat tenglamalari: $x = 3t$, $y = 4t$. Nuqta $t = 1$ s da
@@ -190,19 +291,13 @@ hisoblang.
 </Hint>
 
 <Solution>
-$t = 1$ s da koordinatalar:
+$t = 1$ s da: $x = 3$ m, $y = 4$ m.
 
 $$
-x = 3 \ \text{m}, \qquad y = 4 \ \text{m}
+r = \sqrt{3^2 + 4^2} = 5{,}0 \ \text{m}
 $$
 
-Radius-vektorning moduli:
-
-$$
-r = \sqrt{x^2 + y^2} = \sqrt{9 + 16} = 5{,}0 \ \text{m}
-$$
-
-Traektoriyani topsak: $t = x/3$, demak $y = 4x/3$ — to'g'ri chiziq.
+Traektoriya: $t = x/3$, demak $y = 4x/3$ — to'g'ri chiziq.
 </Solution>
 
 </Exercise>
@@ -220,17 +315,11 @@ argumenti $2\pi$ ga o'zgarishi kerak.
 </Hint>
 
 <Solution>
-Argument $2\pi$ ga o'zgarganda nuqta boshlang'ich holatga qaytadi:
-
 $$
 \frac{\pi T}{2} = 2\pi \quad \Rightarrow \quad T = 4{,}0 \ \text{s}
 $$
 
-Traektoriya esa radiusi $R = 2$ m bo'lgan aylana:
-
-$$
-x^2 + y^2 = 4
-$$
+Traektoriya esa radiusi $R = 2$ m bo'lgan aylana: $x^2 + y^2 = 4$.
 </Solution>
 
 </Exercise>
@@ -255,14 +344,13 @@ Aylana yoyi
 </Choice>
 
 <Solution>
-Yuk tashlangan lahzada samolyotning gorizontal tezligini saqlaydi. Yerga
-nisbatan uning harakat tenglamalari:
+Yuk tashlangan lahzada samolyotning gorizontal tezligini saqlaydi:
 
 $$
 x = v_0 t, \qquad y = h - \frac{g t^2}{2}
 $$
 
-Birinchi tenglamadan $t = x/v_0$, uni ikkinchisiga qo'yamiz:
+$t = x/v_0$ ni qo'yamiz:
 
 $$
 y = h - \frac{g x^2}{2 v_0^2}
@@ -270,16 +358,77 @@ $$
 
 Bu parabola tenglamasi.
 
-Samolyot bilan birga uchayotgan kuzatuvchi uchun esa gorizontal tezlik
-nolga teng va traektoriya vertikal chiziq bo'lib ko'rinadi. Ikkala
-kuzatuv ham to'g'ri — bu **harakatning nisbiyligi**.
+Samolyot bilan birga uchayotgan kuzatuvchi uchun gorizontal tezlik nolga
+teng va traektoriya vertikal chiziq bo'lib ko'rinadi. Ikkala kuzatuv ham
+to'g'ri — bu **harakatning nisbiyligi**.
+</Solution>
+
+</Exercise>
+
+<Exercise type="choice" label="4-mashq · yoy koordinatasi">
+
+<Question>
+Nuqta $s = 0$ dan $s = 5$ m gacha bordi, keyin $s = 2$ m ga qaytdi.
+Bosib o'tilgan yo'l qancha?
+</Question>
+
+<Choice why="2 m — bu yoy koordinatasining oxirgi qiymati, bosib o'tilgan yo'l emas.">
+2 m
+</Choice>
+
+<Choice why="5 m — bu faqat birinchi bosqichda bosib o'tilgan masofa.">
+5 m
+</Choice>
+
+<Choice correct>
+8 m
+</Choice>
+
+<Solution>
+Bosib o'tilgan yo'l ikkita bosqichning yig'indisi:
+
+$$
+S = 5 + 3 = 8 \ \text{m}
+$$
+
+Yoy koordinatasi esa $s = 2$ m.
+
+**Farqi:** yoy koordinatasi nuqtaning **holatini** ko'rsatadi va
+kamayishi mumkin; bosib o'tilgan yo'l esa hech qachon kamaymaydi.
+
+Ular faqat bir yo'nalishdagi harakatda ustma-ust tushadi.
 </Solution>
 
 </Exercise>
 
 </Reveal>
 
-## Atamalar
+<Malumotnoma>
+
+<Tarif nomi="Moddiy nuqta" raqam="11.1">
+O'lchamlari masala doirasida hisobga olinmaydigan jism.
+</Tarif>
+
+<Tarif nomi="Traektoriya" raqam="11.2">
+Harakatlanuvchi nuqta fazoda chizadigan chiziq.
+</Tarif>
+
+**Harakatni berish usullari:**
+
+| Usul | Berilish |
+|---|---|
+| Vektor | $\overrightarrow{r} = \overrightarrow{r}(t)$ |
+| Koordinata | $x(t), \ y(t), \ z(t)$ |
+| Tabiiy | $s = s(t)$, traektoriya ma'lum |
+
+**Traektoriya tenglamasi** — harakat tenglamalaridan vaqt yo'qotilgan
+natija. U faqat geometriyani beradi.
+
+**Muhim farqlar:**
+
+- Traektoriya sanoq sistemasiga bog'liq
+- Yoy koordinatasi ≠ bosib o'tilgan yo'l
+- Bitta traektoriya bo'ylab cheksiz ko'p harakat mumkin
 
 | O'zbekcha | Ruscha | Inglizcha |
 |---|---|---|
@@ -290,4 +439,6 @@ kuzatuv ham to'g'ri — bu **harakatning nisbiyligi**.
 | Radius-vektor | Радиус-вектор | Position vector |
 | Harakat tenglamalari | Уравнения движения | Equations of motion |
 | Yoy koordinatasi | Дуговая координата | Arc coordinate |
-| Tabiiy usul | Естественный способ | Path coordinate method |
+| Sikloida | Циклоида | Cycloid |
+
+</Malumotnoma>

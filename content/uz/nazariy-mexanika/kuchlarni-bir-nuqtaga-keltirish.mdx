@@ -1,59 +1,94 @@
 # Kuchlarni bir nuqtaga keltirish. Keltirish invariantlari
 
-Kesishuvchi kuchlar sistemasi bitta natijaviy kuchga keltirilishini
-ko'rdik. Amalda esa kuchlar bir nuqtada kesishmaydi: balkaga turli
-joylarda yuklar tushadi, konstruksiyaga har xil tomondan kuchlar ta'sir
-qiladi. Bunday sistemani qanday soddalashtirish mumkin?
+Eshikni chekkasidan itarasiz — u ochiladi. Xuddi shu kuchni ilgak
+yonida qo'ysangiz, eshik deyarli qimirlamaydi. Kuch bir xil, natija
+boshqacha.
+
+<Taxmin
+  savol="Kuchni boshqa nuqtaga PARALLEL ko'chirdik — moduli va yo'nalishi o'zgarmadi. Jismga ta'sir o'zgaradimi?"
+  variantlar="Yo'q, kuch o'sha kuch | Ha, va uni tuzatish uchun juft kuch qo'shish kerak | Ha, lekin tuzatib bo'lmaydi"
+  togri={2}
+  izoh="Kuchni ta'sir chizig'idan chetga ko'chirish jismning holatini o'zgartiradi. Yo'qolgan aylantiruvchi ta'sirni qo'shimcha juft kuch qoplaydi. Chizmada keltirish markazini suring."
+>
+
+<ReductionDiagram />
+<SpatialForce />
+</Taxmin>
+
+<Asos>
+
+Kuchni ta'sir chizig'idan chetga ko'chirish uchun unga **qo'shimcha juft
+kuch** qo'shish kerak. Shu tufayli ixtiyoriy kuchlar sistemasi bitta
+kuchga (**bosh vektor**) va bitta juft kuchga (**bosh moment**)
+keltiriladi.
+
+</Asos>
 
 ## Kuchni parallel ko'chirish
+
+1-mavzuda kuchni ta'sir chizig'i **bo'ylab** ko'chirish mumkinligini
+ko'rdik. Chizig'idan **chetga** ko'chirish uchun esa alohida teorema
+kerak.
 
 <Teorema nomi="Puanso teoremasi" raqam="5.1">
 
 Qattiq jismga qo'yilgan kuchni uning ta'sir chizig'ida yotmaydigan
 ixtiyoriy nuqtaga parallel ko'chirish mumkin, bunda ko'chirilgan kuchga
-momenti dastlabki kuchning yangi markazga nisbatan momentiga teng bo'lgan
-juft kuch qo'shiladi.
+momenti dastlabki kuchning yangi markazga nisbatan momentiga teng
+bo'lgan juft kuch qo'shiladi.
 
 </Teorema>
 
-<Isbot>
+<IsbotBlok>
 
-$A$ nuqtaga qo'yilgan $\overrightarrow{F}$ kuch berilgan bo'lsin. Uni $O$
-nuqtaga ko'chirish talab etiladi.
+$A$ nuqtaga qo'yilgan $\overrightarrow{F}$ kuch berilgan bo'lsin. Uni
+$O$ nuqtaga ko'chirish talab etiladi.
 
-$O$ nuqtaga ikkita muvozanatlashgan kuchni qo'yamiz:
+**1.** $O$ nuqtaga ikkita muvozanatlashgan kuchni qo'yamiz:
 
 $$
 \overrightarrow{F'} = \overrightarrow{F}, \qquad
 \overrightarrow{F''} = -\overrightarrow{F}
 $$
 
-Ikkinchi aksiomaga ko'ra bu jismning holatini o'zgartirmaydi. Endi hosil
-bo'lgan uchta kuchni ikki guruhga ajratamiz:
+II aksiomaga ko'ra bu jismning holatini o'zgartirmaydi.
+
+**2.** Endi hosil bo'lgan uchta kuchni ikki guruhga ajratamiz:
 
 - $O$ nuqtadagi $\overrightarrow{F'}$ — bu ko'chirilgan kuch;
 - $A$ dagi $\overrightarrow{F}$ va $O$ dagi $\overrightarrow{F''}$ —
-  ular teng, parallel va qarama-qarshi, ya'ni **juft kuch** tashkil etadi.
+  ular teng, parallel va qarama-qarshi, ya'ni **juft kuch** tashkil
+  etadi.
 
-Hosil bo'lgan juft kuchning yelkasi $O$ dan $\overrightarrow{F}$ ning
-ta'sir chizig'igacha bo'lgan masofaga, ya'ni $d$ ga teng. Demak uning
-momenti:
+**3.** Hosil bo'lgan juft kuchning yelkasi $O$ dan
+$\overrightarrow{F}$ ning ta'sir chizig'igacha bo'lgan masofaga, ya'ni
+$d$ ga teng. Demak uning momenti:
 
 $$
 M = F \cdot d = M_O(\overrightarrow{F})
 $$
 
-</Isbot>
+</IsbotBlok>
 
-<Eslatma>
-Hosil bo'ladigan juft kuch **qo'shimcha juft kuch** deb ataladi. Uni
-unutish eng ko'p uchraydigan xatolardan biri: kuchni shunchaki ko'chirish
-jismning holatini o'zgartiradi.
-</Eslatma>
+<Xato fikr="Kuchni ko'chirdik, endi jismga faqat shu kuch ta'sir qiladi">
+
+Ko'chirishda hosil bo'ladigan **qo'shimcha juft kuchni** unutish eng
+ko'p uchraydigan xatolardan biri.
+
+Kuchni shunchaki ko'chirish jismning holatini o'zgartiradi: dastlabki
+kuch jismni burardi, ko'chirilgani esa burmaydi. Bu farqni aynan
+qo'shimcha juft kuch qoplaydi.
+
+Tekshirish oson: dastlabki holatda kuchning $O$ ga nisbatan momenti
+$F \cdot d$ edi. Ko'chirgandan keyin kuchning momenti nolga aylandi —
+demak $F \cdot d$ ga teng moment boshqa joydan kelishi kerak. U aynan
+qo'shimcha juft kuchdan keladi.
+
+</Xato>
 
 ## Bosh vektor va bosh moment
 
-Endi Puanso teoremasini sistemadagi har bir kuchga qo'llaymiz. Barcha
+Puanso teoremasini sistemadagi **har bir** kuchga qo'llaymiz. Barcha
 kuchlarni bitta $O$ markazga ko'chirsak, natijada kesishuvchi kuchlar
 sistemasi va juft kuchlar sistemasi hosil bo'ladi. Ularning har birini
 alohida yig'ish mumkin.
@@ -88,19 +123,29 @@ momenti esa bosh momentga teng bo'ladi.
 
 </Teorema>
 
-<Eslatma>
-Bosh vektor — **natijaviy kuch emas**. Natijaviy kuch sistemaga to'liq
-ekvivalent bitta kuch bo'ladi; bosh vektor esa faqat juft kuch bilan
-birgalikda sistemani almashtiradi. Ular faqat bosh moment nolga teng
-bo'lgandagina ustma-ust tushadi.
-</Eslatma>
+<Xato fikr="Bosh vektor — bu natijaviy kuch">
+
+Bu ikkalasi har xil tushuncha.
+
+**Natijaviy kuch** sistemaga to'liq ekvivalent bo'lgan bitta kuch: uni
+qo'ysangiz, butun sistemani olib tashlash mumkin.
+
+**Bosh vektor** esa faqat juft kuch bilan **birgalikda** sistemani
+almashtiradi. Uning o'zi sistemaga ekvivalent emas.
+
+Ular faqat bitta holatda ustma-ust tushadi: bosh moment nolga teng
+bo'lganda.
+
+Yana bir farq: natijaviy kuchning aniq ta'sir chizig'i bor. Bosh vektor
+esa keltirish markaziga qo'yiladi va markazni o'zgartirsangiz, u boshqa
+nuqtaga ko'chadi — moduli va yo'nalishi esa o'zgarmaydi.
+
+</Xato>
 
 ## Keltirish invariantlari
 
 Keltirish markazini o'zgartirsak nima o'zgaradi? Chizmada $O$ nuqtani
 surib, javobni bevosita ko'rish mumkin.
-
-<ReductionDiagram />
 
 <Natija nomi="Birinchi invariant">
 
@@ -110,8 +155,8 @@ $$
 \overrightarrow{R} = \text{const}
 $$
 
-Sabab oddiy: bosh vektor faqat kuchlarning modullari va yo'nalishlariga
-bog'liq, ularning qo'yilish nuqtalariga emas.
+Sabab oddiy: bosh vektor faqat kuchlarning modullari va
+yo'nalishlariga bog'liq, ularning qo'yilish nuqtalariga emas.
 
 </Natija>
 
@@ -125,8 +170,8 @@ $$
 
 <Natija nomi="Ikkinchi invariant">
 
-Bosh vektor va bosh momentning skalyar ko'paytmasi ham markazdan bog'liq
-emas:
+Bosh vektor va bosh momentning skalyar ko'paytmasi ham markazdan
+bog'liq emas:
 
 $$
 \overrightarrow{R} \cdot \overrightarrow{M_O} = \text{const}
@@ -137,9 +182,36 @@ tekislikka perpendikulyar, bosh vektor esa tekislikda yotadi.
 
 </Natija>
 
+<Tekshiruv
+  savol="Keltirish markazini boshqa nuqtaga ko'chirdik. Nima o'zgaradi?"
+  variantlar="Faqat bosh vektor | Faqat bosh moment | Ikkalasi ham"
+  togri={2}
+>
+
+Bosh vektor **o'zgarmaydi** — u birinchi invariant. Uning qiymati faqat
+kuchlarning o'ziga bog'liq.
+
+Bosh moment esa **o'zgaradi**, chunki har bir kuchning yelkasi yangi
+markazga nisbatan boshqacha bo'ladi:
+
+$$
+\overrightarrow{M_{O_1}} = \overrightarrow{M_O}
++ \overrightarrow{O_1 O} \times \overrightarrow{R}
+$$
+
+Chizmada buni ko'rish oson: $O$ ni suring, $R$ raqami qotib qoladi,
+$M_O$ esa doim o'zgaradi.
+
+Diqqat qiling: **juft kuch momenti** markazdan bog'liq emas edi
+(4-mavzu), **bosh moment** esa bog'liq. Farq sababi: bosh moment
+kuchlarni ko'chirishdan hosil bo'ladi, juft kuch esa allaqachon juft.
+
+</Tekshiruv>
+
 ## Keltirishning xususiy hollari
 
-Bosh vektor va bosh momentning qiymatlariga qarab beshta holat farqlanadi.
+Bosh vektor va bosh momentning qiymatlariga qarab beshta holat
+farqlanadi.
 
 | Holat | $\overrightarrow{R}$ | $\overrightarrow{M_O}$ | Sistema nimaga keltiriladi |
 |---|---|---|---|
@@ -158,9 +230,11 @@ $$
 d = \frac{M_O}{R}
 $$
 
-**Yassi sistemada bosh moment har doim tekislikka perpendikulyar**, demak
-u bosh vektorga ham perpendikulyar. Shuning uchun yassi sistemada faqat
-1, 2 va 4-holatlar uchraydi — dinama hosil bo'lmaydi.
+<Eslatma>
+**Yassi sistemada** bosh moment har doim tekislikka perpendikulyar,
+demak bosh vektorga ham perpendikulyar. Shuning uchun yassi sistemada
+faqat 1, 2 va 4-holatlar uchraydi — dinama hosil bo'lmaydi.
+</Eslatma>
 
 <Tarif nomi="Dinama" raqam="5.3">
 
@@ -171,65 +245,118 @@ o'xshab.
 
 </Tarif>
 
+<Tekshiruv
+  savol="Keltirish natijasida R = 0, lekin M ≠ 0 bo'lib chiqdi. Sistema nimaga ekvivalent?"
+  variantlar="Bitta natijaviy kuchga | Juft kuchga | Sistema muvozanatlashgan"
+  togri={2}
+>
+
+Bosh vektor nolga teng bo'lsa, jismni siljitadigan kuch qolmaydi. Bosh
+moment esa noldan farqli — aylantiruvchi ta'sir saqlanadi.
+
+Aynan shunday xossaga ega sistema — **juft kuch**: natijaviy kuchi nolga
+teng, momenti esa noldan farqli.
+
+Bu holatda keltirish markazini o'zgartirish ham hech narsani
+o'zgartirmaydi, chunki juft kuch momenti markazdan bog'liq emas.
+
+</Tekshiruv>
+
+## Namunaviy masala
+
+Kvadrat plastinaning tomoni $a$. Uning uchta uchiga bir xil $F$ kuch
+qo'yilgan: $A$ va $B$ uchlarida gorizontal (bir tomonga), $C$ uchida
+vertikal pastga. Sistemani $A$ nuqtaga keltiring.
+
+Natija:
+
+$$
+R = F\sqrt{5} \approx 2{,}24 F, \qquad M_A = -2Fa
+$$
+
+<Chiqarish nomi="Hisobni qadam-baqadam bajaramiz" qadamlar={5}>
+
+<Qadam nima="Koordinata sistemasini tanlaymiz. Boshini A ga joylashtiramiz, x o'qi AB bo'ylab.">
+
+Shunday tanlash qulay, chunki $A$ dagi kuchning momenti darhol nolga
+aylanadi.
+
+</Qadam>
+
+<Qadam nima="Bosh vektorning proyeksiyalarini topamiz — kuchlarni oddiy qo'shamiz.">
+
+Ikkita gorizontal kuch bir tomonga yo'nalgan:
+
+$$
+R_x = F + F = 2F
+$$
+
+Bitta vertikal kuch pastga:
+
+$$
+R_y = -F
+$$
+
+</Qadam>
+
+<Qadam nima="Bosh vektorning modulini hisoblaymiz.">
+
+$$
+R = \sqrt{(2F)^2 + (-F)^2} = \sqrt{4F^2 + F^2}
+= F\sqrt{5} \approx 2{,}24 F
+$$
+
+</Qadam>
+
+<Qadam nima="Bosh momentni topamiz. A dagi kuchning momenti nolga teng — u markazdan o'tadi.">
+
+Qolgan ikkita kuch uchun yelkalar plastinaning tomoniga teng:
+
+$$
+M_A = -F \cdot a + (-F \cdot a) = -2Fa
+$$
+
+Ishora manfiy — sistema soat strelkasi bo'ylab buradi.
+
+</Qadam>
+
+<Qadam nima="Xususiy holatni aniqlaymiz va sistemani soddalashtiramiz.">
+
+$R \neq 0$ va $M_A \neq 0$, sistema yassi — demak 4-holat. Bosh
+vektorni ko'chirib, sistemani bitta natijaviy kuchga keltirish mumkin:
+
+$$
+d = \frac{|M_A|}{R} = \frac{2Fa}{2{,}24F} \approx 0{,}89\,a
+$$
+
+</Qadam>
+
+</Chiqarish>
+
+### Natijalarning tahlili
+
+Natijada $F$ **qisqargani** muhim: keltirish masofasi kuchning
+kattaligiga emas, faqat geometriyaga bog'liq.
+
+Bu kuchlar bir necha baravar oshirilganda ham natijaviy kuchning **ta'sir
+chizig'i o'z joyida qolishini** bildiradi. Konstruksiyada bu qulay: yuk
+ortsa ham, xavfli kesim joyi o'zgarmaydi.
+
 ## Masala yechish tartibi
 
-1. Keltirish markazi tanlanadi. Ko'p noma'lum kuchlar o'tadigan nuqta
-   qulayroq.
-2. Koordinata o'qlari va ishora konvensiyasi belgilanadi.
-3. Bosh vektor proyeksiyalar orqali topiladi:
+1. **Keltirish markazini tanlang.** Ko'p noma'lum kuchlar o'tadigan
+   nuqta qulayroq.
+2. **Koordinata o'qlari** va ishora konvensiyasini belgilang.
+3. **Bosh vektorni** proyeksiyalar orqali toping:
 
 $$
 R_x = \sum F_{ix}, \qquad R_y = \sum F_{iy},
 \qquad R = \sqrt{R_x^2 + R_y^2}
 $$
 
-4. Bosh moment hisoblanadi: $M_O = \sum M_O(\overrightarrow{F}_i)$.
-5. Xususiy holat aniqlanadi va sistema soddalashtirilgan ko'rinishga
-   keltiriladi.
-
-## Namunaviy masala
-
-Kvadrat plastinaning tomoni $a$. Uning uchta uchiga bir xil $F$ kuch
-qo'yilgan: $A$ va $B$ uchlarida gorizontal, $C$ uchida vertikal. Sistemani
-$A$ nuqtaga keltiring.
-
-Koordinata boshini $A$ ga joylashtiramiz, $x$ o'qi $AB$ bo'ylab.
-
-**Bosh vektor.** Proyeksiyalarni yig'amiz. Ikkita gorizontal kuch bir
-tomonga yo'nalgan bo'lsa:
-
-$$
-R_x = F + F = 2F, \qquad R_y = -F
-$$
-
-$$
-R = \sqrt{(2F)^2 + F^2} = F\sqrt{5} \approx 2{,}24 F
-$$
-
-**Bosh moment.** $A$ dagi kuchning momenti nolga teng — u markazdan
-o'tadi. Qolgan ikkitasi uchun yelkalarni topamiz:
-
-$$
-M_A = -F \cdot a + (-F \cdot a) = -2Fa
-$$
-
-Ishora manfiy, demak sistema soat strelkasi bo'ylab buradi.
-
-**Xususiy holat.** $R \neq 0$ va $M_A \neq 0$, sistema yassi — demak
-4-holat. Bosh vektorni ko'chirib, sistemani bitta natijaviy kuchga
-keltirish mumkin:
-
-$$
-d = \frac{|M_A|}{R} = \frac{2Fa}{2{,}24F} \approx 0{,}89\,a
-$$
-
-### Natijalarning tahlili
-
-Natijada $F$ qisqargani muhim: keltirish masofasi kuchning kattaligiga
-emas, faqat geometriyaga bog'liq. Bu kuchlar bir necha baravar
-oshirilganda ham natijaviy kuchning **ta'sir chizig'i o'z joyida
-qolishini** bildiradi. Konstruksiyada bu qulay: yuk ortsa ham, xavfli
-kesim joyi o'zgarmaydi.
+4. **Bosh momentni** hisoblang: $M_O = \sum M_O(\overrightarrow{F}_i)$.
+5. **Xususiy holatni aniqlang** va sistemani soddalashtirilgan
+   ko'rinishga keltiring.
 
 ## Amaliy tatbiqlar
 
@@ -237,9 +364,9 @@ kesim joyi o'zgarmaydi.
 podshipnik markaziga keltiriladi. Natijada podshipnikka kuch va val
 o'qiga buraydigan moment tushadi — ikkalasi ham alohida hisoblanadi.
 
-**Kran strelasi.** Yukdan kelgan kuch minora asosiga keltirilganda kuch va
-ag'daruvchi moment hosil bo'ladi. Kranning ustuvorligi aynan shu momentga
-qarab tekshiriladi.
+**Kran minorasi.** Yukdan kelgan kuch minora asosiga keltirilganda kuch
+va ag'daruvchi moment hosil bo'ladi. Kranning ustuvorligi aynan shu
+momentga qarab tekshiriladi.
 
 **Vint biriktirish.** Vintni burash paytida unga dinama ta'sir qiladi:
 o'q bo'ylab bosish kuchi va o'sha o'q atrofidagi buraydigan moment. Bu
@@ -253,7 +380,7 @@ tomonidan, amaldagi normativ hujjatlarga muvofiq bajarilishi shart.
 
 ## Mustahkamlash mashqlari
 
-<Reveal label="Mashqlarni ochish" note="3 ta mashq">
+<Reveal label="Mashqlarni ochish" note="4 ta mashq">
 
 <Exercise type="numeric" answer={50} tolerance={0.5} unit="N" label="1-mashq · bosh vektor">
 
@@ -268,8 +395,6 @@ alohida yig'ing, keyin Pifagor teoremasini qo'llang.
 </Hint>
 
 <Solution>
-Proyeksiyalarni yig'amiz:
-
 $$
 R_x = 30 \ \text{N}, \qquad R_y = 40 \ \text{N}
 $$
@@ -288,13 +413,12 @@ emas — bu birinchi invariant.
 
 <Question>
 Yassi sistemani keltirish natijasida $R = 60$ N bosh vektor va
-$M_O = 24$ N·m bosh moment hosil bo'ldi. Sistemani bitta natijaviy kuchga
-keltirish uchun bosh vektorni qanday masofaga ko'chirish kerak?
+$M_O = 24$ N·m bosh moment hosil bo'ldi. Sistemani bitta natijaviy
+kuchga keltirish uchun bosh vektorni qanday masofaga ko'chirish kerak?
 </Question>
 
 <Hint>
-Yassi sistemada bosh moment bosh vektorga perpendikulyar. Ko'chirilgan
-kuchning momenti bosh momentni qoplashi kerak.
+Ko'chirilgan kuchning momenti bosh momentni qoplashi kerak.
 </Hint>
 
 <Solution>
@@ -303,10 +427,8 @@ moment bosh momentga teng bo'lishi kerak:
 
 $$
 R \cdot d = M_O
-$$
-
-$$
-d = \frac{M_O}{R} = \frac{24}{60} = 0{,}40 \ \text{m}
+\quad \Rightarrow \quad
+d = \frac{24}{60} = 0{,}40 \ \text{m}
 $$
 
 Shundan keyin bosh moment nolga aylanadi va sistema bitta natijaviy
@@ -322,7 +444,7 @@ Kuchlar sistemasini keltirish natijasida $\overrightarrow{R} = 0$, lekin
 $\overrightarrow{M_O} \neq 0$ bo'lib chiqdi. Sistema nimaga ekvivalent?
 </Question>
 
-<Choice why="Natijaviy kuch bo'lishi uchun bosh vektor noldan farqli bo'lishi kerak. Bu yerda u nolga teng.">
+<Choice why="Natijaviy kuch bo'lishi uchun bosh vektor noldan farqli bo'lishi kerak.">
 Bitta natijaviy kuchga
 </Choice>
 
@@ -330,16 +452,15 @@ Bitta natijaviy kuchga
 Juft kuchga
 </Choice>
 
-<Choice why="Muvozanat uchun ikkala kattalik ham nolga teng bo'lishi shart. Bu yerda bosh moment noldan farqli.">
+<Choice why="Muvozanat uchun ikkala kattalik ham nolga teng bo'lishi shart.">
 Sistema muvozanatlashgan
 </Choice>
 
 <Solution>
 Bosh vektor nolga teng bo'lsa, jismni siljitadigan kuch qolmaydi. Bosh
-moment esa noldan farqli — demak aylantiruvchi ta'sir saqlanadi.
+moment esa noldan farqli — aylantiruvchi ta'sir saqlanadi.
 
-Aynan shunday xossaga ega sistema — **juft kuch**: natijaviy kuchi nolga
-teng, momenti esa noldan farqli.
+Aynan shunday xossaga ega sistema — **juft kuch**.
 
 Bu holatda keltirish markazini o'zgartirish ham hech narsani
 o'zgartirmaydi, chunki juft kuch momenti markazdan bog'liq emas.
@@ -347,9 +468,88 @@ o'zgartirmaydi, chunki juft kuch momenti markazdan bog'liq emas.
 
 </Exercise>
 
+<Exercise type="choice" label="4-mashq · Puanso teoremasi">
+
+<Question>
+Kuchni ta'sir chizig'idan chetga parallel ko'chirdik. Jismga ta'sir
+o'zgarmasligi uchun nima qo'shish kerak?
+</Question>
+
+<Choice why="Ikkinchi kuch qo'shish bosh vektorni o'zgartiradi — bu ko'chirish emas, boshqa sistema bo'lardi.">
+Yana bitta shunday kuch
+</Choice>
+
+<Choice correct>
+Qo&apos;shimcha juft kuch
+</Choice>
+
+<Choice why="Hech narsa qo'shmasak, jismning holati o'zgaradi: yo'qolgan aylantiruvchi ta'sir qoplanmaydi.">
+Hech narsa \u2014 kuch o&apos;sha kuch
+</Choice>
+
+<Solution>
+Puanso teoremasiga ko'ra ko'chirilgan kuchga **qo'shimcha juft kuch**
+qo'shiladi. Uning momenti dastlabki kuchning yangi markazga nisbatan
+momentiga teng:
+
+$$
+M = F \cdot d
+$$
+
+Tekshirish: dastlabki holatda kuchning $O$ ga nisbatan momenti
+$F \cdot d$ edi. Ko'chirgandan keyin kuchning momenti nolga aylandi —
+demak yo'qolgan moment boshqa joydan kelishi kerak. U aynan qo'shimcha
+juft kuchdan keladi.
+
+Bu had sistemani keltirishda **bosh moment** ga aylanadi.
+</Solution>
+
+</Exercise>
+
 </Reveal>
 
-## Atamalar
+<Malumotnoma>
+
+<Tarif nomi="Bosh vektor" raqam="5.1">
+Sistemadagi barcha kuchlarning geometrik yig'indisi.
+</Tarif>
+
+<Tarif nomi="Bosh moment" raqam="5.2">
+Barcha kuchlarning keltirish markaziga nisbatan momentlari yig'indisi.
+</Tarif>
+
+**Puanso teoremasi:** kuchni parallel ko'chirganda qo'shimcha juft kuch
+paydo bo'ladi, momenti $M = F \cdot d$.
+
+**Keltirish natijasi:**
+
+$$
+\overrightarrow{R} = \sum \overrightarrow{F}_i
+\qquad
+\overrightarrow{M_O} = \sum M_O(\overrightarrow{F}_i)
+$$
+
+**Invariantlar:**
+
+- Birinchi: $\overrightarrow{R} = \text{const}$
+- Ikkinchi: $\overrightarrow{R} \cdot \overrightarrow{M_O} = \text{const}$
+
+**Markazni ko'chirish:**
+
+$$
+\overrightarrow{M_{O_1}} = \overrightarrow{M_O}
++ \overrightarrow{O_1 O} \times \overrightarrow{R}
+$$
+
+**Xususiy hollar:**
+
+| $R$ | $M_O$ | Natija |
+|---|---|---|
+| 0 | 0 | Muvozanat |
+| 0 | ≠0 | Juft kuch |
+| ≠0 | 0 | Natijaviy kuch |
+| ≠0 | ⊥ R | Natijaviy kuch, $d = M_O/R$ |
+| ≠0 | ∥ R | Dinama |
 
 | O'zbekcha | Ruscha | Inglizcha |
 |---|---|---|
@@ -360,3 +560,5 @@ o'zgartirmaydi, chunki juft kuch momenti markazdan bog'liq emas.
 | Keltirish markazi | Центр приведения | Centre of reduction |
 | Invariant | Инвариант | Invariant |
 | Dinama, kuch vinti | Динама, силовой винт | Wrench |
+
+</Malumotnoma>
