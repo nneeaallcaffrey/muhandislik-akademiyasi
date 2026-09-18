@@ -23,5 +23,35 @@
     "topic": "mavzu",
     "notTranslated": "Ushbu mavzu hozircha faqat o'zbek tilida mavjud. Tarjima tayyorlanmoqda.",
     "readInUzbek": "O'zbek tilida o'qish"
+  },
+  "tutor": {
+    "open": "Murabbiydan so'rash",
+    "eyebrow": "SUN'IY INTELLEKT MURABBIY",
+    "title": "Muhandislik murabbiysi",
+    "close": "Panelni yopish",
+    "reset": "Yangi suhbat",
+    "levelLabel": "Daraja",
+    "level": {
+      "beginner": "Boshlang'ich",
+      "student": "Talaba",
+      "researcher": "Tadqiqotchi"
+    },
+    "intro": "Shu dars bo'yicha savol bering — murabbiy avvalo dars matniga tayanadi. Darajani tanlasangiz, javob shunga moslanadi.",
+    "suggestion": {
+      "explain": "Bu mavzuni sodda tushuntir",
+      "solve": "Namunaviy masalani bosqichma-bosqich yech",
+      "derive": "Asosiy formulani keltirib chiqar"
+    },
+    "placeholder": "Savolingizni yozing…",
+    "send": "Yuborish",
+    "stop": "To'xtatish",
+    "disclaimer": "Javoblar o'quv maqsadida. Real konstruksiya va tizim hisoblarini sertifikatlangan muhandis tekshirishi shart.",
+    "error": {
+      "no_api_key": "Murabbiy sozlanmagan: ANTHROPIC_API_KEY kaliti yo'q yoki noto'g'ri.",
+      "invalid_request": "So'rov qabul qilinmadi — suhbat juda uzun bo'lishi mumkin. Yangi suhbat boshlang.",
+      "rate_limit": "So'rovlar chegarasiga yetildi. Bir oz kutib, qayta urinib ko'ring.",
+      "refusal": "Murabbiy bu so'rovga javob bera olmadi. Savolni boshqacha ifodalab ko'ring.",
+      "upstream": "Aloqada nosozlik. Qayta urinib ko'ring."
+    }
   }
 }
